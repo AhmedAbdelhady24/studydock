@@ -12,7 +12,13 @@ dist/
 .env*.local
 
 # Backups & dumps
-backups/*.sql
+backups/
+files/
+
+# Local agent tooling / scratch captures
+.agents/
+studio-*.png
+studio-*.yml
 
 # Logs
 npm-debug.log*
