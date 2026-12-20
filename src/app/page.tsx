@@ -7,6 +7,7 @@ import {
   UploadCloud,
   LayoutGrid,
   List,
+  Filter,
 } from "lucide-react";
 import { TaskItem } from "@/components/TaskItem";
 import { KanbanBoard } from "@/components/KanbanBoard";
@@ -20,7 +21,8 @@ import { cn } from "@/lib/utils";
 export default function TodayPage() {
   const [data, setData] = useState<any>(null);
   const [loading, setLoading] = useState(true);
-  const [taskFilter, setTaskFilter] = useState<"all" | "required" | "dsa">("all");
+  const [selectedCategory, setSelectedCategory] = useState<string>("all");
+  const [onlyRequired, setOnlyRequired] = useState(false);
   const [viewMode, setViewMode] = useState<"kanban" | "list">("kanban");
   const [selectedTask, setSelectedTask] = useState<any | null>(null);
   const [isDrawerOpen, setIsDrawerOpen] = useState(false);
@@ -102,12 +104,25 @@ export default function TodayPage() {
     requiredTasks.length > 0 &&
     requiredTasks.every((t: any) => t.status === "done");
 
-  const filteredTasks =
-    taskFilter === "required"
-      ? activeWeekTasks.filter((t: any) => t.required)
-      : taskFilter === "dsa"
-      ? activeWeekTasks.filter((t: any) => t.category === "dsa")
-      : activeWeekTasks;
+  const filteredTasks = activeWeekTasks.filter((t: any) => {
+    if (onlyRequired && !t.required) return false;
+    if (selectedCategory === "all") return true;
+    if (selectedCategory === "dsa") return t.category === "dsa";
+    if (selectedCategory === "architecture") return t.category === "design";
+    if (selectedCategory === "course") return t.category === "course";
+    if (selectedCategory === "coding") return t.category === "implementation";
+    if (selectedCategory === "checkpoint") return t.category === "checkpoint";
+    return true;
+  });
+
+  const categoryFilters = [
+    { id: "all", label: "All Tasks", count: activeWeekTasks.length },
+    { id: "course", label: "Courses", count: activeWeekTasks.filter((t: any) => t.category === "course").length },
+    { id: "dsa", label: "DSA", count: activeWeekTasks.filter((t: any) => t.category === "dsa").length },
+    { id: "architecture", label: "Architecture", count: activeWeekTasks.filter((t: any) => t.category === "design").length },
+    { id: "coding", label: "Coding Labs", count: activeWeekTasks.filter((t: any) => t.category === "implementation").length },
+    { id: "checkpoint", label: "Checkpoints", count: activeWeekTasks.filter((t: any) => t.category === "checkpoint").length },
+  ].filter((f) => f.id === "all" || f.count > 0);
 
   const handleOpenTask = (task: any) => {
     setSelectedTask(task);
@@ -123,88 +138,128 @@ export default function TodayPage() {
       <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
         {/* Left: Active Tasks & Verification (Span 2) */}
         <div className="lg:col-span-2 space-y-6">
-          {/* Action Items List Header with Kanban / List Switcher */}
-          <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pb-2 border-b border-black/[0.06] dark:border-white/[0.06]">
-            <div className="flex items-center gap-2">
-              <h2 className="text-sm font-bold text-zinc-900 dark:text-zinc-200">
-                Week {activeWeek?.weekNumber} Tasks
-              </h2>
-              <span className="text-xs font-mono text-zinc-500 font-semibold">
-                ({activeWeekTasks.filter((t: any) => t.status === "done").length}/{activeWeekTasks.length} done)
-              </span>
+          {/* Action Items List Header with Kanban / List Switcher & Category Toolbar */}
+          <div className="space-y-3 pb-3 border-b border-black/[0.06] dark:border-white/[0.06]">
+            {/* Top row: Week header title + Required Toggle + View Mode Switcher */}
+            <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+              <div className="flex items-center gap-2">
+                <h2 className="text-sm sm:text-base font-bold text-zinc-900 dark:text-zinc-100 tracking-tight">
+                  Week {activeWeek?.weekNumber} Tasks
+                </h2>
+                <span className="text-xs font-mono text-zinc-500 font-semibold tabular-nums">
+                  ({activeWeekTasks.filter((t: any) => t.status === "done").length}/{activeWeekTasks.length} done)
+                </span>
+              </div>
+
+              <div className="flex flex-wrap items-center gap-2">
+                {/* Required Only Toggle Pill */}
+                <button
+                  type="button"
+                  onClick={() => setOnlyRequired(!onlyRequired)}
+                  aria-pressed={onlyRequired}
+                  className={cn(
+                    "px-3 py-1.5 rounded-full text-xs font-semibold flex items-center gap-1.5 transition-all duration-150 cursor-pointer border",
+                    onlyRequired
+                      ? "bg-zinc-900 text-white dark:bg-white dark:text-zinc-950 border-transparent shadow-xs font-bold"
+                      : "bg-zinc-100 dark:bg-white/[0.04] text-zinc-600 dark:text-zinc-400 border-black/[0.06] dark:border-white/[0.08] hover:text-black dark:hover:text-white"
+                  )}
+                  title={onlyRequired ? "Showing required tasks only" : "Filter to required tasks only"}
+                >
+                  <span className={cn("w-1.5 h-1.5 rounded-full shrink-0", onlyRequired ? "bg-emerald-400" : "bg-zinc-400")} />
+                  <span>Required only</span>
+                  <span className="font-mono text-[10px] opacity-75">
+                    ({requiredTasks.filter((t: any) => t.status === "done").length}/{requiredTasks.length})
+                  </span>
+                </button>
+
+                {/* View Switcher: Board (Kanban) vs List */}
+                <div className="flex items-center p-1 rounded-full bg-zinc-100 dark:bg-white/[0.04] border border-black/[0.08] dark:border-white/[0.08] text-xs">
+                  <button
+                    type="button"
+                    onClick={() => setViewMode("kanban")}
+                    aria-pressed={viewMode === "kanban"}
+                    className={cn(
+                      "px-3 py-1 rounded-full font-semibold flex items-center gap-1.5 transition-all duration-150",
+                      viewMode === "kanban"
+                        ? "bg-zinc-900 text-white dark:bg-white dark:text-zinc-950 shadow-xs font-bold"
+                        : "text-zinc-600 dark:text-zinc-400 hover:text-black dark:hover:text-white"
+                    )}
+                    title="Switch to Kanban board view"
+                    aria-label="Kanban board view"
+                  >
+                    <LayoutGrid className="w-3.5 h-3.5" />
+                    <span>Board</span>
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => setViewMode("list")}
+                    aria-pressed={viewMode === "list"}
+                    className={cn(
+                      "px-3 py-1 rounded-full font-semibold flex items-center gap-1.5 transition-all duration-150",
+                      viewMode === "list"
+                        ? "bg-zinc-900 text-white dark:bg-white dark:text-zinc-950 shadow-xs font-bold"
+                        : "text-zinc-600 dark:text-zinc-400 hover:text-black dark:hover:text-white"
+                    )}
+                    title="Switch to List view"
+                    aria-label="List view"
+                  >
+                    <List className="w-3.5 h-3.5" />
+                    <span>List</span>
+                  </button>
+                </div>
+              </div>
             </div>
 
-            <div className="flex items-center gap-2.5">
-              {/* Filter Pills */}
-              <div className="flex items-center gap-1.5 p-1 rounded-full bg-zinc-100 dark:bg-white/[0.04] border border-black/[0.08] dark:border-white/[0.08]">
+            {/* Bottom row: Category Filter Pills (Unified across Board and List) */}
+            <div className="flex items-center gap-1.5 overflow-x-auto py-1 scrollbar-none">
+              {categoryFilters.map((f) => (
                 <button
+                  key={f.id}
                   type="button"
-                  onClick={() => setTaskFilter("all")}
+                  onClick={() => setSelectedCategory(f.id)}
+                  aria-pressed={selectedCategory === f.id}
                   className={cn(
-                    "px-3.5 py-1 rounded-full text-xs font-semibold transition-all duration-200",
-                    taskFilter === "all" ? "bg-zinc-900 text-white dark:bg-white dark:text-zinc-950 shadow-sm font-bold" : "text-zinc-600 dark:text-zinc-400 hover:text-black dark:hover:text-white"
+                    "px-3 py-1 rounded-full text-xs font-semibold transition-all duration-150 flex items-center gap-1.5 shrink-0 cursor-pointer border",
+                    selectedCategory === f.id
+                      ? "bg-zinc-900 text-white dark:bg-white dark:text-zinc-950 border-transparent shadow-xs font-bold"
+                      : "bg-black/[0.03] dark:bg-white/[0.03] text-zinc-600 dark:text-zinc-400 border-black/[0.06] dark:border-white/[0.06] hover:text-black dark:hover:text-white hover:bg-black/[0.06] dark:hover:bg-white/[0.06]"
                   )}
                 >
-                  All
+                  <span>{f.label}</span>
+                  <span className={cn("text-[11px] font-mono", selectedCategory === f.id ? "text-zinc-300 dark:text-zinc-700 font-bold" : "text-zinc-500 dark:text-zinc-400")}>
+                    ({f.count})
+                  </span>
                 </button>
-                <button
-                  type="button"
-                  onClick={() => setTaskFilter("required")}
-                  className={cn(
-                    "px-3.5 py-1 rounded-full text-xs font-semibold transition-all duration-200",
-                    taskFilter === "required" ? "bg-zinc-900 text-white dark:bg-white dark:text-zinc-950 shadow-sm font-bold" : "text-zinc-600 dark:text-zinc-400 hover:text-black dark:hover:text-white"
-                  )}
-                >
-                  Required
-                </button>
-                <button
-                  type="button"
-                  onClick={() => setTaskFilter("dsa")}
-                  className={cn(
-                    "px-3.5 py-1 rounded-full text-xs font-semibold transition-all duration-200",
-                    taskFilter === "dsa" ? "bg-zinc-900 text-white dark:bg-white dark:text-zinc-950 shadow-sm font-bold" : "text-zinc-600 dark:text-zinc-400 hover:text-black dark:hover:text-white"
-                  )}
-                >
-                  DSA
-                </button>
-              </div>
-
-              {/* View Switcher: Board (Kanban) vs List */}
-              <div className="flex items-center gap-1 p-1 rounded-full bg-zinc-100 dark:bg-white/[0.04] border border-black/[0.08] dark:border-white/[0.08] text-xs">
-                <button
-                  type="button"
-                  onClick={() => setViewMode("kanban")}
-                  className={cn(
-                    "px-3 py-1 rounded-full font-semibold flex items-center gap-1.5 transition-all duration-200",
-                    viewMode === "kanban"
-                      ? "bg-zinc-900 text-white dark:bg-white dark:text-zinc-950 shadow-sm font-bold"
-                      : "text-zinc-600 dark:text-zinc-400 hover:text-black dark:hover:text-white"
-                  )}
-                  title="Switch to Kanban board view"
-                >
-                  <LayoutGrid className="w-3.5 h-3.5" />
-                  <span>Board</span>
-                </button>
-                <button
-                  type="button"
-                  onClick={() => setViewMode("list")}
-                  className={cn(
-                    "px-3 py-1 rounded-full font-semibold flex items-center gap-1.5 transition-all duration-200",
-                    viewMode === "list"
-                      ? "bg-zinc-900 text-white dark:bg-white dark:text-zinc-950 shadow-sm font-bold"
-                      : "text-zinc-600 dark:text-zinc-400 hover:text-black dark:hover:text-white"
-                  )}
-                  title="Switch to List view"
-                >
-                  <List className="w-3.5 h-3.5" />
-                  <span>List</span>
-                </button>
-              </div>
+              ))}
             </div>
           </div>
 
-          {/* Tasks Display: Kanban Board or List */}
-          {viewMode === "kanban" ? (
+          {/* Tasks Display: Kanban Board or List, with complete empty state */}
+          {filteredTasks.length === 0 ? (
+            <div className="rounded-3xl border border-dashed border-black/[0.1] dark:border-white/[0.1] bg-zinc-50/50 dark:bg-white/[0.02] p-8 text-center space-y-3">
+              <div className="w-10 h-10 mx-auto rounded-full bg-zinc-100 dark:bg-zinc-800 flex items-center justify-center text-zinc-500">
+                <Filter className="w-4 h-4" />
+              </div>
+              <div className="space-y-1">
+                <h3 className="text-sm font-bold text-zinc-900 dark:text-zinc-100">
+                  No matching tasks found
+                </h3>
+                <p className="text-xs text-zinc-500 dark:text-zinc-400 max-w-sm mx-auto">
+                  No tasks match the active filters for Week {activeWeek?.weekNumber}. Try selecting &quot;All Tasks&quot; or turning off the Required filter.
+                </p>
+              </div>
+              <button
+                type="button"
+                onClick={() => {
+                  setSelectedCategory("all");
+                  setOnlyRequired(false);
+                }}
+                className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full text-xs font-semibold bg-zinc-900 text-white dark:bg-white dark:text-zinc-950 shadow-xs hover:opacity-90 transition-opacity cursor-pointer"
+              >
+                <span>Reset filters</span>
+              </button>
+            </div>
+          ) : viewMode === "kanban" ? (
             <KanbanBoard
               tasks={filteredTasks}
               onUpdate={handleSilentUpdate}
@@ -235,8 +290,8 @@ export default function TodayPage() {
           />
         </div>
 
-        {/* Right Column: Progress Checklist Stepper & Focus Timer */}
-        <div className="space-y-6">
+        {/* Right Column: Progress Checklist Stepper & Focus Timer (Sticky on large screens) */}
+        <div className="space-y-6 lg:sticky lg:top-20 self-start">
           <ProgressTimeline
             tasks={activeWeekTasks}
             weekNumber={activeWeek?.weekNumber}
@@ -258,7 +313,7 @@ export default function TodayPage() {
                 href="/roadmap"
                 className="text-[11px] font-semibold text-zinc-500 hover:text-zinc-900 dark:hover:text-white transition-colors"
               >
-                All 33 Weeks →
+                All {weeks?.length || 12} Weeks →
               </Link>
             </div>
 

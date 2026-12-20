@@ -19,7 +19,7 @@ import {
   Filter,
   ArrowUpRight,
 } from "lucide-react";
-import { cn } from "@/lib/utils";
+import { cn, formatTaskTitle } from "@/lib/utils";
 import { TaskStatus, TaskCategory } from "@/lib/types";
 import { toast } from "sonner";
 
@@ -58,6 +58,12 @@ const CATEGORY_META: Record<
     bg: "bg-zinc-100 dark:bg-white/[0.06] border-black/[0.08] dark:border-white/[0.08]",
   },
   quality: {
+    label: "Quality",
+    dot: "bg-indigo-500",
+    text: "text-zinc-700 dark:text-zinc-300 font-medium",
+    bg: "bg-zinc-100 dark:bg-white/[0.06] border-black/[0.08] dark:border-white/[0.08]",
+  },
+  review: {
     label: "Review",
     dot: "bg-indigo-500",
     text: "text-zinc-700 dark:text-zinc-300 font-medium",
@@ -110,9 +116,9 @@ const COLUMNS: {
 export function KanbanBoard({ tasks, onUpdate, onSelectTask }: KanbanBoardProps) {
   const [localTasks, setLocalTasks] = useState<any[]>(tasks);
   const [updatingTaskId, setUpdatingTaskId] = useState<string | null>(null);
-  const [selectedFilter, setSelectedFilter] = useState<string>("all");
   const [draggedTaskId, setDraggedTaskId] = useState<string | null>(null);
   const [dragOverCol, setDragOverCol] = useState<TaskStatus | null>(null);
+  const [mobileColumn, setMobileColumn] = useState<TaskStatus | "all">("all");
 
   // Synchronize local tasks whenever parent tasks prop changes
   React.useEffect(() => {
@@ -183,51 +189,44 @@ export function KanbanBoard({ tasks, onUpdate, onSelectTask }: KanbanBoardProps)
 
   const blockedTasks = localTasks.filter((t) => t.status === "blocked");
 
-  const filteredTasks = localTasks.filter((t) => {
-    if (selectedFilter === "all") return true;
-    if (selectedFilter === "dsa") return t.category === "dsa";
-    if (selectedFilter === "architecture") return t.category === "design";
-    if (selectedFilter === "course") return t.category === "course";
-    if (selectedFilter === "coding") return t.category === "implementation";
-    if (selectedFilter === "checkpoint") return t.category === "checkpoint";
-    return true;
-  });
-
   return (
     <div className="space-y-4">
-      {/* Category Quick Filter Bar (Inspired by Image 1 & 2 rounded pill filter controls) */}
-      <div className="flex flex-wrap items-center justify-between gap-2.5 pb-1">
-        <div className="flex items-center gap-2 overflow-x-auto py-1">
-          {[
-            { id: "all", label: "All Tasks", count: tasks.length },
-            { id: "course", label: "Courses", count: tasks.filter((t) => t.category === "course").length },
-            { id: "dsa", label: "DSA", count: tasks.filter((t) => t.category === "dsa").length },
-            { id: "architecture", label: "Architecture", count: tasks.filter((t) => t.category === "design").length },
-            { id: "coding", label: "Coding Labs", count: tasks.filter((t) => t.category === "implementation").length },
-            { id: "checkpoint", label: "Checkpoints", count: tasks.filter((t) => t.category === "checkpoint").length },
-          ].map((f) => (
+      {/* Mobile Column Segment Switcher (Prevents 1300px vertical stack on phones) */}
+      <div className="flex md:hidden items-center justify-between gap-1 p-1 rounded-full bg-zinc-100 dark:bg-white/[0.04] border border-black/[0.08] dark:border-white/[0.08] text-xs">
+        {COLUMNS.map((col) => {
+          const count = localTasks.filter((t) => t.status === col.id).length;
+          return (
             <button
-              key={f.id}
+              key={col.id}
               type="button"
-              onClick={() => setSelectedFilter(f.id)}
+              onClick={() => setMobileColumn(col.id)}
+              aria-pressed={mobileColumn === col.id}
               className={cn(
-                "px-3.5 py-1.5 rounded-full text-xs font-semibold transition-all duration-200 flex items-center gap-1.5 shrink-0 cursor-pointer",
-                selectedFilter === f.id
-                  ? "bg-zinc-900 text-white dark:bg-white dark:text-zinc-950 shadow-md font-bold scale-[1.02]"
-                  : "bg-black/[0.04] dark:bg-white/[0.04] text-zinc-600 dark:text-zinc-400 hover:text-black dark:hover:text-white hover:bg-black/[0.08] dark:hover:bg-white/[0.08] border border-black/[0.06] dark:border-white/[0.06]"
+                "flex-1 py-1.5 px-2 rounded-full font-semibold text-[11px] flex items-center justify-center gap-1 transition-all",
+                mobileColumn === col.id
+                  ? "bg-zinc-900 text-white dark:bg-white dark:text-zinc-950 shadow-xs font-bold"
+                  : "text-zinc-600 dark:text-zinc-400 hover:text-black dark:hover:text-white"
               )}
             >
-              <span>{f.label}</span>
-              <span className={cn("text-[11px]", selectedFilter === f.id ? "text-zinc-300 dark:text-zinc-600 font-bold" : "text-zinc-500 dark:text-zinc-400")}>
-                ({f.count})
-              </span>
+              <span className={cn("w-1.5 h-1.5 rounded-full shrink-0", col.dotColor)} />
+              <span>{col.title}</span>
+              <span className="font-mono text-[10px] opacity-75">({count})</span>
             </button>
-          ))}
-        </div>
-
-        <div className="text-[11px] font-mono text-zinc-500 dark:text-zinc-400 hidden sm:block">
-          Drag cards to advance status
-        </div>
+          );
+        })}
+        <button
+          type="button"
+          onClick={() => setMobileColumn("all")}
+          aria-pressed={mobileColumn === "all"}
+          className={cn(
+            "py-1.5 px-2.5 rounded-full font-semibold text-[11px] transition-all",
+            mobileColumn === "all"
+              ? "bg-zinc-900 text-white dark:bg-white dark:text-zinc-950 shadow-xs font-bold"
+              : "text-zinc-600 dark:text-zinc-400 hover:text-black dark:hover:text-white"
+          )}
+        >
+          All
+        </button>
       </div>
 
       {/* Blocked tasks banner if any exist */}
@@ -245,8 +244,9 @@ export function KanbanBoard({ tasks, onUpdate, onSelectTask }: KanbanBoardProps)
       {/* 3-Column Responsive Kanban Grid */}
       <div className="grid grid-cols-1 md:grid-cols-3 gap-5">
         {COLUMNS.map((col) => {
-          const colTasks = filteredTasks.filter((t) => t.status === col.id);
+          const colTasks = localTasks.filter((t) => t.status === col.id);
           const isDropTarget = dragOverCol === col.id;
+          const isHiddenOnMobile = mobileColumn !== "all" && mobileColumn !== col.id;
 
           return (
             <div
@@ -275,7 +275,8 @@ export function KanbanBoard({ tasks, onUpdate, onSelectTask }: KanbanBoardProps)
                 setDraggedTaskId(null);
               }}
               className={cn(
-                "flex flex-col rounded-3xl border transition-all p-4 min-h-[460px]",
+                "flex flex-col rounded-3xl border transition-all p-4 min-h-[340px] md:min-h-[460px]",
+                isHiddenOnMobile && "hidden md:flex",
                 isDropTarget
                   ? col.dropBorder
                   : "border-black/[0.08] dark:border-white/[0.08] bg-zinc-50 dark:bg-[#111215]/80"
@@ -396,7 +397,7 @@ export function KanbanBoard({ tasks, onUpdate, onSelectTask }: KanbanBoardProps)
                             task.status === "done" ? "line-through text-zinc-400 dark:text-zinc-500" : "text-zinc-900 dark:text-zinc-100"
                           )}
                         >
-                          {task.title}
+                          {formatTaskTitle(task.title)}
                         </h3>
 
                         {/* Description Preview */}
@@ -433,6 +434,7 @@ export function KanbanBoard({ tasks, onUpdate, onSelectTask }: KanbanBoardProps)
                                 type="button"
                                 disabled={isBusy}
                                 onClick={(e) => handleMoveStatus(e, task, "in_progress")}
+                                aria-label={`Start task: ${task.title}`}
                                 className="px-2.5 py-1 rounded-lg text-[11px] font-mono font-bold bg-zinc-900 hover:bg-black text-white dark:bg-white dark:hover:bg-zinc-100 dark:text-zinc-950 flex items-center gap-1.5 transition-all cursor-pointer active:scale-95 shadow-sm"
                                 title="Move to In Progress"
                               >
@@ -447,6 +449,7 @@ export function KanbanBoard({ tasks, onUpdate, onSelectTask }: KanbanBoardProps)
                                   type="button"
                                   disabled={isBusy}
                                   onClick={(e) => handleMoveStatus(e, task, "not_started")}
+                                  aria-label={`Revert task to To Do: ${task.title}`}
                                   className="p-1 rounded-lg text-zinc-500 dark:text-zinc-400 hover:text-zinc-900 dark:hover:text-white hover:bg-black/[0.05] dark:hover:bg-white/[0.08] transition-all cursor-pointer active:scale-95"
                                   title="Revert to To Do"
                                 >
@@ -456,6 +459,7 @@ export function KanbanBoard({ tasks, onUpdate, onSelectTask }: KanbanBoardProps)
                                   type="button"
                                   disabled={isBusy}
                                   onClick={(e) => handleMoveStatus(e, task, "done")}
+                                  aria-label={`Complete task: ${task.title}`}
                                   className="px-2.5 py-1 rounded-lg text-[11px] font-mono font-bold bg-emerald-700 hover:bg-emerald-800 text-white flex items-center gap-1.5 transition-all cursor-pointer active:scale-95 shadow-sm"
                                   title="Complete task"
                                 >
@@ -470,6 +474,7 @@ export function KanbanBoard({ tasks, onUpdate, onSelectTask }: KanbanBoardProps)
                                 type="button"
                                 disabled={isBusy}
                                 onClick={(e) => handleMoveStatus(e, task, "in_progress")}
+                                aria-label={`Reopen task: ${task.title}`}
                                 className="px-2.5 py-1 rounded-lg text-[11px] font-mono font-medium text-zinc-600 dark:text-zinc-400 hover:text-zinc-900 dark:hover:text-zinc-100 bg-zinc-100 dark:bg-white/[0.05] hover:bg-zinc-200 dark:hover:bg-white/[0.1] border border-black/[0.08] dark:border-white/[0.08] flex items-center gap-1 transition-all cursor-pointer active:scale-95"
                                 title="Reopen task"
                               >

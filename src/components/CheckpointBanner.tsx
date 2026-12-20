@@ -56,7 +56,7 @@ export function CheckpointBanner({
         isPassed
           ? "border-emerald-500/30 bg-emerald-50/70 dark:bg-emerald-950/15 text-emerald-900 dark:text-emerald-200"
           : allRequiredTasksCompleted
-          ? "border-black/[0.08] dark:border-white/[0.12] bg-white dark:bg-[#121419] text-zinc-900 dark:text-zinc-200"
+          ? "border-black/[0.08] dark:border-white/[0.12] bg-white dark:bg-[#111317] text-zinc-900 dark:text-zinc-200"
           : "border-black/[0.06] dark:border-white/[0.06] bg-zinc-50 dark:bg-[#0E1014]/60 text-zinc-600 dark:text-zinc-400"
       )}
     >
@@ -109,7 +109,8 @@ export function CheckpointBanner({
               type="button"
               onClick={() => handleAttest(false)}
               disabled={isSubmitting}
-              className="px-3.5 py-2 text-xs text-zinc-500 hover:text-rose-500 transition-colors font-medium cursor-pointer"
+              aria-label="Revoke week sign-off attestation"
+              className="px-3.5 py-2 text-xs text-zinc-500 hover:text-rose-500 transition-colors font-medium cursor-pointer active:scale-95"
             >
               Revoke Sign-off
             </button>
@@ -118,6 +119,7 @@ export function CheckpointBanner({
               type="button"
               disabled={!allRequiredTasksCompleted || isSubmitting}
               onClick={() => handleAttest(true)}
+              aria-label={allRequiredTasksCompleted ? "Attest and sign off week exit criteria" : "Week exit criteria locked until all required tasks are completed"}
               className={cn(
                 "px-5 py-2.5 text-xs font-bold rounded-2xl flex items-center gap-2 transition-all cursor-pointer",
                 allRequiredTasksCompleted

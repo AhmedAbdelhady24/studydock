@@ -9,7 +9,7 @@
   <a href="https://www.typescriptlang.org"><img src="https://img.shields.io/badge/TypeScript-Strict%205.7-3178C6?logo=typescript&logoColor=white" alt="TypeScript"></a>
   <a href="https://orm.drizzle.team"><img src="https://img.shields.io/badge/ORM-Drizzle%200.39-C5F74F?logo=drizzle&logoColor=black" alt="Drizzle ORM"></a>
   <a href="https://www.postgresql.org"><img src="https://img.shields.io/badge/Database-PostgreSQL%2016-4169E1?logo=postgresql&logoColor=white" alt="PostgreSQL"></a>
-  <a href="https://vitest.dev"><img src="https://img.shields.io/badge/Tests-12%2F12%20Passing-6E9F18?logo=vitest&logoColor=white" alt="Vitest"></a>
+  <a href="https://vitest.dev"><img src="https://img.shields.io/badge/Tests-26%2F26%20Passing-6E9F18?logo=vitest&logoColor=white" alt="Vitest"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-34A853" alt="License"></a>
   <img src="https://img.shields.io/badge/Telemetry-Zero%20(Local%20Only)-blueviolet" alt="Zero Telemetry">
 </p>
@@ -31,9 +31,9 @@
 
 - **⚡ 60fps Kanban Workbench**: Optimistic drag-and-drop task orchestration (*To Do*, *In Progress*, *Done*), slide-over detail drawer, and category filtering (*DSA*, *Architecture*, *Implementation*).
 - **⏱️ Focus Session Telemetry**: Integrated digital stopwatch with 1-click recording, manual session audit logs, and weekly target vs. actual hours reconciliation.
-- **🧠 DSA Drill Tracker**: Algorithmic problem bank categorized by pattern (Two Pointers, Sliding Window, DP, Graphs), difficulty metrics, and independent solve rate evaluation.
-- **🗺️ Curriculum Engine & Gatekeeper**: Multi-phase syllabus progression requiring mandatory exit checkpoint attestations before advancing to subsequent weeks.
-- **🔄 Deterministic CSV Sync**: Safe syllabus updates via immutable task IDs (`w01_t01`), formula-injection defense, and non-destructive re-imports.
+- **🧠 DSA Drill Tracker**: 36 curated LeetCode problem bank from locked roadmap v18.1, difficulty metrics, spaced review schedules (+7, +14, +30 days), and editorial-free solve rate evaluation. The list starts after CS50x P12.
+- **🗺️ Curriculum Engine & Gatekeeper**: v18.1 locked curriculum (CS50x P1–P12 exclusive, then one product, F1–F4 field checks, and a second-team transfer) requiring mandatory exit checkpoint attestations before advancing.
+- **🔄 Deterministic CSV Sync**: Safe syllabus updates via immutable task IDs (`w01_t01`), external schedule crosswalks, formula-injection defense, and non-destructive re-imports.
 - **🔒 Zero Telemetry & 100% Offline**: Runs exclusively on `localhost` with persistent Docker volume storage and zero external network dependencies.
 
 ---

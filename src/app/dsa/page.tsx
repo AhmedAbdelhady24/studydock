@@ -9,6 +9,7 @@ import {
   ShieldCheck,
   Check,
   Filter,
+  BookOpen,
 } from "lucide-react";
 import { toast } from "sonner";
 import { cn } from "@/lib/utils";
@@ -32,11 +33,32 @@ const DSA_PATTERNS = [
   "Math & Geometry",
 ];
 
+function mapToDsaPattern(patternStr: string): string {
+  const lower = (patternStr || "").toLowerCase();
+  if (lower.includes("two pointer")) return "Two Pointers";
+  if (lower.includes("sliding window")) return "Sliding Window";
+  if (lower.includes("stack")) return "Stack / Monotonic Stack";
+  if (lower.includes("binary search") || lower.includes("bst")) return "Binary Search";
+  if (lower.includes("linked list") || lower.includes("linked-list")) return "Linked List";
+  if (lower.includes("tree")) return "Trees & BST";
+  if (lower.includes("trie")) return "Tries";
+  if (lower.includes("heap")) return "Heap / Priority Queue";
+  if (lower.includes("backtrack")) return "Backtracking";
+  if (lower.includes("graph")) return "Graphs & BFS/DFS";
+  if (lower.includes("dynamic programming") || lower.includes("dp")) return "Dynamic Programming 1D/2D";
+  if (lower.includes("greedy")) return "Greedy";
+  if (lower.includes("bit")) return "Bit Manipulation";
+  return "Arrays & Hashing";
+}
+
 export default function DsaPage() {
   const [attempts, setAttempts] = useState<any[]>([]);
   const [distinctSolved, setDistinctSolved] = useState(0);
   const [loading, setLoading] = useState(true);
   const [showAddForm, setShowAddForm] = useState(false);
+  const [showV4Bank, setShowV4Bank] = useState(false);
+  const [v4Problems, setV4Problems] = useState<any[]>([]);
+  const [v4BankSearch, setV4BankSearch] = useState("");
   const [patternFilter, setPatternFilter] = useState("all");
   const [difficultyFilter, setDifficultyFilter] = useState<"all" | "easy" | "medium" | "hard">("all");
 
@@ -68,7 +90,26 @@ export default function DsaPage() {
 
   useEffect(() => {
     fetchDsaData();
+    fetch("/api/schedule")
+      .then((res) => res.json())
+      .then((sched) => {
+        if (sched?.dsa) setV4Problems(sched.dsa);
+      })
+      .catch(() => {});
   }, []);
+
+  const selectProblem = (p: any) => {
+    setTitle(p.problem_title);
+    setUrl(p.problem_url);
+    const diff = (p.difficulty || "medium").toLowerCase();
+    setDifficulty(diff === "easy" || diff === "hard" ? diff : "medium");
+    setPattern(mapToDsaPattern(p.pattern));
+    setShowAddForm(true);
+    setShowV4Bank(false);
+    toast.info(`Selected #${p.leetcode_id}: ${p.problem_title}`, {
+      description: `Mapped to ${p.pattern}. Ready to record your solve session.`,
+    });
+  };
 
   const handleCreateAttempt = async (e: React.FormEvent) => {
     e.preventDefault();
@@ -145,18 +186,37 @@ export default function DsaPage() {
             Algorithm Practice
           </h1>
           <p className="text-xs text-zinc-600 dark:text-zinc-400 mt-1">
-            Problem tracking, pattern distribution, and editorial-free solve velocity.
+            v18.1 locked list: 36 problems after P12. Cold reviews at +7, +14 and +30 days. Does not start during CS50x.
           </p>
         </div>
 
-        <button
-          type="button"
-          onClick={() => setShowAddForm(!showAddForm)}
-          className="px-4 py-2.5 rounded-2xl bg-zinc-900 dark:bg-white text-white dark:text-zinc-950 text-xs font-bold flex items-center gap-2 shadow-lg hover:scale-105 active:scale-95 transition-all self-start sm:self-auto cursor-pointer"
-        >
-          {showAddForm ? <X className="w-4 h-4" /> : <Plus className="w-4 h-4" />}
-          <span>{showAddForm ? "Cancel" : "Log Problem Attempt"}</span>
-        </button>
+        <div className="flex items-center gap-2 self-start sm:self-auto">
+          {v4Problems.length > 0 && (
+            <button
+              type="button"
+              onClick={() => {
+                setShowV4Bank(!showV4Bank);
+                if (showAddForm) setShowAddForm(false);
+              }}
+              className="px-4 py-2.5 rounded-2xl bg-zinc-100 dark:bg-white/[0.06] text-zinc-800 dark:text-zinc-200 border border-black/[0.08] dark:border-white/[0.1] text-xs font-bold flex items-center gap-2 hover:bg-zinc-200 dark:hover:bg-white/[0.1] transition-all cursor-pointer"
+            >
+              <BookOpen className="w-4 h-4 text-emerald-500" />
+              <span>{showV4Bank ? "Close 36 Bank" : `v18.1 36-Problem Bank (${v4Problems.length})`}</span>
+            </button>
+          )}
+
+          <button
+            type="button"
+            onClick={() => {
+              setShowAddForm(!showAddForm);
+              if (showV4Bank) setShowV4Bank(false);
+            }}
+            className="px-4 py-2.5 rounded-2xl bg-zinc-900 dark:bg-white text-white dark:text-zinc-950 text-xs font-bold flex items-center gap-2 shadow-lg hover:scale-105 active:scale-95 transition-all cursor-pointer"
+          >
+            {showAddForm ? <X className="w-4 h-4" /> : <Plus className="w-4 h-4" />}
+            <span>{showAddForm ? "Cancel" : "Log Problem Attempt"}</span>
+          </button>
+        </div>
       </div>
 
       {/* Metrics Row */}
@@ -180,6 +240,116 @@ export default function DsaPage() {
           badge="Quality"
         />
       </div>
+
+      {/* V4 76-Problem Bank Slide-Down Panel */}
+      {showV4Bank && (
+        <div className="rounded-3xl border border-black/[0.08] dark:border-white/[0.1] bg-white dark:bg-[#111215] p-6 sm:p-7 space-y-4 shadow-xl animate-in fade-in duration-200">
+          <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 border-b border-black/[0.06] dark:border-white/[0.06] pb-3">
+            <div>
+              <div className="flex items-center gap-2">
+                <span className="px-2 py-0.5 rounded-full text-[10px] font-mono font-bold bg-emerald-500/10 text-emerald-600 dark:text-emerald-400">
+                  v18.1 LOCKED BANK
+                </span>
+                <h3 className="text-sm font-bold text-zinc-900 dark:text-white">
+                  36 Curated LeetCode Problems
+                </h3>
+              </div>
+              <p className="text-xs text-zinc-500 mt-0.5">
+                Starts after P12. Cold reviews (+7, +14, +30 days) begin on the actual solve date. Click any problem to populate entry.
+              </p>
+            </div>
+
+            <div className="w-full sm:w-64">
+              <input
+                type="text"
+                value={v4BankSearch}
+                onChange={(e) => setV4BankSearch(e.target.value)}
+                placeholder="Search problem, pattern, LC#..."
+                className="w-full text-xs bg-zinc-50 dark:bg-[#090A0C] border border-black/[0.08] dark:border-white/[0.08] rounded-xl px-3 py-2 text-zinc-900 dark:text-zinc-200 focus:outline-none focus:ring-2 focus:ring-emerald-500"
+              />
+            </div>
+          </div>
+
+          <div className="max-h-96 overflow-y-auto space-y-2 pr-1">
+            {v4Problems
+              .filter((p) => {
+                if (!v4BankSearch.trim()) return true;
+                const query = v4BankSearch.toLowerCase();
+                return (
+                  p.problem_title.toLowerCase().includes(query) ||
+                  p.pattern.toLowerCase().includes(query) ||
+                  p.leetcode_id.includes(query) ||
+                  (p.v4_proposed_core_unit || "").toLowerCase().includes(query) ||
+                  (p.learn_first || "").toLowerCase().includes(query)
+                );
+              })
+              .map((p) => {
+                const isAlreadySolved = attempts.some(
+                  (a) => a.problemTitle.trim().toLowerCase() === p.problem_title.trim().toLowerCase() && a.solved
+                );
+
+                return (
+                  <div
+                    key={`${p.leetcode_id}-${p.slot}`}
+                    className="p-3 rounded-2xl bg-zinc-50/70 dark:bg-white/[0.03] border border-black/[0.05] dark:border-white/[0.06] flex flex-col sm:flex-row sm:items-center justify-between gap-3 hover:border-black/[0.15] dark:hover:border-white/[0.15] transition-all"
+                  >
+                    <div className="space-y-1">
+                      <div className="flex items-center gap-2">
+                        <span className="font-mono text-xs font-bold text-zinc-500">#{p.leetcode_id}</span>
+                        <a
+                          href={p.problem_url}
+                          target="_blank"
+                          rel="noreferrer"
+                          className="font-bold text-xs text-blue-600 dark:text-blue-400 hover:underline flex items-center gap-1"
+                        >
+                          <span>{p.problem_title}</span>
+                          <ExternalLink className="w-3 h-3 opacity-70" />
+                        </a>
+                        <span
+                          className={cn(
+                            "px-2 py-0.5 rounded-full text-[10px] font-bold font-mono",
+                            p.difficulty === "Easy"
+                              ? "bg-emerald-500/10 text-emerald-600 dark:text-emerald-400"
+                              : p.difficulty === "Medium"
+                              ? "bg-amber-500/10 text-amber-600 dark:text-amber-400"
+                              : "bg-red-500/10 text-red-600 dark:text-red-400"
+                          )}
+                        >
+                          {p.difficulty}
+                        </span>
+                        {isAlreadySolved && (
+                          <span className="px-2 py-0.5 rounded-full text-[10px] font-mono font-bold bg-emerald-500/15 text-emerald-600 dark:text-emerald-400 flex items-center gap-1">
+                            <Check className="w-2.5 h-2.5 stroke-[3]" />
+                            <span>Solved</span>
+                          </span>
+                        )}
+                      </div>
+                      <div className="flex flex-wrap items-center gap-2 text-[11px] text-zinc-500">
+                        <span>Pattern: {p.pattern}</span>
+                        <span>•</span>
+                        <span className="font-mono text-emerald-600 dark:text-emerald-400 font-semibold">
+                          Set: {p.v18_order <= 24 ? "Initial 24" : "Later 12"}
+                        </span>
+                        <span>•</span>
+                        <span>Order {p.v18_order || p.slot}</span>
+                      </div>
+                    </div>
+
+                    <div className="flex items-center gap-2 shrink-0">
+                      <button
+                        type="button"
+                        onClick={() => selectProblem(p)}
+                        className="px-3.5 py-1.5 rounded-xl bg-zinc-950 dark:bg-white text-white dark:text-zinc-950 text-xs font-bold hover:scale-105 active:scale-95 transition-all cursor-pointer"
+                      >
+                        Log Attempt
+                      </button>
+                    </div>
+                  </div>
+                );
+              })}
+          </div>
+        </div>
+      )}
 
       {/* Add Attempt Slide-Down Panel */}
       {showAddForm && (

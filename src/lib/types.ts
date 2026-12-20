@@ -5,6 +5,7 @@ export type TaskCategory =
   | "design"
   | "quality"
   | "checkpoint"
+  | "review"
   | "other";
 
 export const TASK_CATEGORIES: TaskCategory[] = [
@@ -14,6 +15,7 @@ export const TASK_CATEGORIES: TaskCategory[] = [
   "design",
   "quality",
   "checkpoint",
+  "review",
   "other",
 ];
 

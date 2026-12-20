@@ -53,6 +53,33 @@ export function AppShell({ children }: AppShellProps) {
 
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [isCollapsed, setIsCollapsed] = useState(false);
+  const [activePlan, setActivePlan] = useState<{
+    slug: string;
+    title: string;
+    weeksCount: number;
+    currentWeekNumber?: number;
+    currentWeekTitle?: string;
+  } | null>(null);
+
+  // Fetch active plan info for brand and breadcrumbs
+  useEffect(() => {
+    fetch("/api/plan")
+      .then((res) => (res.ok ? res.json() : null))
+      .then((data) => {
+        if (data?.plan) {
+          const activeWeek =
+            (data.weeks || []).find((w: any) => !w.isCompleted) || data.weeks?.[0];
+          setActivePlan({
+            slug: data.plan.slug,
+            title: data.plan.title,
+            weeksCount: data.weeks?.length || 0,
+            currentWeekNumber: activeWeek?.weekNumber || 1,
+            currentWeekTitle: activeWeek?.title,
+          });
+        }
+      })
+      .catch(() => {});
+  }, [pathname]);
 
   // Read saved collapsed state
   useEffect(() => {
@@ -73,15 +100,26 @@ export function AppShell({ children }: AppShellProps) {
     if (pathname === "/") {
       return [
         { label: "Dashboard", href: "/" },
-        { label: "Week 01", href: "/" },
-        { label: "JavaScript Reboot" },
+        {
+          label: activePlan
+            ? `Week ${String(activePlan.currentWeekNumber || 1).padStart(2, "0")}`
+            : "Week 01",
+          href: "/",
+        },
+        ...(activePlan?.currentWeekTitle
+          ? [{ label: activePlan.currentWeekTitle }]
+          : []),
       ];
     }
     if (pathname.startsWith("/roadmap")) {
       return [
         { label: "Dashboard", href: "/" },
         { label: "Curriculum", href: "/roadmap" },
-        { label: "33-Week Roadmap" },
+        {
+          label: activePlan
+            ? `${activePlan.weeksCount}-Week Roadmap`
+            : "Roadmap",
+        },
       ];
     }
     if (pathname.startsWith("/courses")) {
@@ -155,19 +193,45 @@ export function AppShell({ children }: AppShellProps) {
         )}
       >
         <div className="space-y-7 w-full">
-          {/* Brand Logo Header */}
-          <div className="relative flex items-center group w-full">
-            <Link
-              href="/"
-              className={cn(
-                "flex items-center gap-3",
-                isCollapsed && "justify-center w-full"
-              )}
-            >
-              <div className="w-9 h-9 rounded-xl bg-zinc-900 dark:bg-zinc-100 flex items-center justify-center text-white dark:text-zinc-900 font-bold border border-zinc-800 dark:border-zinc-200 shadow-xs group-hover:scale-105 transition-transform duration-200 shrink-0">
-                <BookOpen className="w-4 h-4 stroke-[2.2]" />
-              </div>
-              {!isCollapsed && (
+          {/* Brand Logo Header + Collapse Toggle Button */}
+          {isCollapsed ? (
+            <div className="flex flex-col items-center gap-2 w-full">
+              <button
+                type="button"
+                onClick={toggleCollapsed}
+                className="w-9 h-9 rounded-xl text-zinc-400 hover:text-zinc-900 dark:hover:text-white hover:bg-black/[0.04] dark:hover:bg-white/[0.06] flex items-center justify-center transition-colors cursor-pointer group relative"
+                title="Expand sidebar"
+                aria-label="Expand sidebar"
+              >
+                <PanelLeft className="w-4 h-4" />
+                <div className="absolute left-[60px] top-1/2 -translate-y-1/2 px-2.5 py-1 rounded-lg bg-zinc-900 text-white dark:bg-zinc-100 dark:text-zinc-900 text-xs font-semibold whitespace-nowrap shadow-xl opacity-0 pointer-events-none group-hover:opacity-100 group-hover:translate-x-1 transition-all duration-150 z-50 flex items-center">
+                  <span className="absolute -left-1 top-1/2 -translate-y-1/2 border-y-4 border-y-transparent border-r-4 border-r-zinc-900 dark:border-r-zinc-100" />
+                  <span>Expand sidebar</span>
+                </div>
+              </button>
+              <Link
+                href="/"
+                className="relative flex items-center justify-center w-full group"
+                title="StudyDock"
+              >
+                <div className="w-9 h-9 rounded-xl bg-zinc-900 dark:bg-zinc-100 flex items-center justify-center text-white dark:text-zinc-900 font-bold border border-zinc-800 dark:border-zinc-200 shadow-xs group-hover:scale-105 transition-transform duration-200 shrink-0">
+                  <BookOpen className="w-4 h-4 stroke-[2.2]" />
+                </div>
+                <div className="absolute left-[60px] top-1/2 -translate-y-1/2 px-2.5 py-1 rounded-lg bg-zinc-900 text-white dark:bg-zinc-100 dark:text-zinc-950 text-xs font-semibold whitespace-nowrap shadow-xl opacity-0 pointer-events-none group-hover:opacity-100 group-hover:translate-x-1 transition-all duration-150 z-50 flex items-center">
+                  <span className="absolute -left-1 top-1/2 -translate-y-1/2 border-y-4 border-y-transparent border-r-4 border-r-zinc-900 dark:border-r-zinc-100" />
+                  <span>StudyDock</span>
+                </div>
+              </Link>
+            </div>
+          ) : (
+            <div className="flex items-center justify-between w-full">
+              <Link
+                href="/"
+                className="flex items-center gap-3 min-w-0 group"
+              >
+                <div className="w-9 h-9 rounded-xl bg-zinc-900 dark:bg-zinc-100 flex items-center justify-center text-white dark:text-zinc-900 font-bold border border-zinc-800 dark:border-zinc-200 shadow-xs group-hover:scale-105 transition-transform duration-200 shrink-0">
+                  <BookOpen className="w-4 h-4 stroke-[2.2]" />
+                </div>
                 <div className="overflow-hidden">
                   <div className="flex items-center">
                     <span className="text-base font-bold tracking-tight text-zinc-900 dark:text-white truncate">
@@ -175,18 +239,25 @@ export function AppShell({ children }: AppShellProps) {
                     </span>
                   </div>
                   <span className="text-[11px] font-medium text-zinc-500 dark:text-zinc-400 block tracking-wide truncate">
-                    Product Engineer 33w
+                    {activePlan
+                      ? activePlan.slug.includes("cs50x")
+                        ? `Harvard CS50x ${activePlan.weeksCount}w`
+                        : `Product Engineer ${activePlan.weeksCount}w`
+                      : "Product Engineer"}
                   </span>
                 </div>
-              )}
-            </Link>
-            {isCollapsed && (
-              <div className="absolute left-[60px] top-1/2 -translate-y-1/2 px-2.5 py-1 rounded-lg bg-zinc-900 text-white dark:bg-zinc-100 dark:text-zinc-950 text-xs font-semibold whitespace-nowrap shadow-xl opacity-0 pointer-events-none group-hover:opacity-100 group-hover:translate-x-1 transition-all duration-150 z-50 flex items-center">
-                <span className="absolute -left-1 top-1/2 -translate-y-1/2 border-y-4 border-y-transparent border-r-4 border-r-zinc-900 dark:border-r-zinc-100" />
-                <span>StudyDock</span>
-              </div>
-            )}
-          </div>
+              </Link>
+              <button
+                type="button"
+                onClick={toggleCollapsed}
+                className="w-8 h-8 rounded-lg text-zinc-400 hover:text-zinc-900 dark:hover:text-white hover:bg-black/[0.04] dark:hover:bg-white/[0.06] flex items-center justify-center transition-colors cursor-pointer shrink-0"
+                title="Collapse sidebar"
+                aria-label="Collapse sidebar"
+              >
+                <PanelLeftClose className="w-4 h-4" />
+              </button>
+            </div>
+          )}
 
           {/* Navigation Menu */}
           <nav className="space-y-1 w-full">
@@ -234,8 +305,8 @@ export function AppShell({ children }: AppShellProps) {
           </nav>
         </div>
 
-        {/* Sidebar Footer Section (Focus Mode Card + Bottom Collapse/Expand Toggle) */}
-        <div className="w-full space-y-3 pt-3 border-t border-black/[0.06] dark:border-white/[0.06]">
+        {/* Sidebar Footer Section (Focus Mode Card) */}
+        <div className="w-full pt-3 border-t border-black/[0.06] dark:border-white/[0.06]">
           {!isCollapsed ? (
             <div className="p-3.5 rounded-2xl bg-zinc-50 dark:bg-zinc-900/80 border border-zinc-200/80 dark:border-zinc-800 relative overflow-hidden group">
               <div className="flex items-start justify-between gap-3 relative z-10">
@@ -265,41 +336,14 @@ export function AppShell({ children }: AppShellProps) {
               <Link
                 href="/sessions"
                 className="w-9 h-9 rounded-xl bg-zinc-100 dark:bg-zinc-800/80 text-zinc-700 dark:text-zinc-300 hover:bg-zinc-200 dark:hover:bg-zinc-700 flex items-center justify-center hover:scale-105 active:scale-95 transition-all shadow-sm mx-auto"
+                title="Focus Study Timer"
+                aria-label="Focus Study Timer"
               >
                 <Clock className="w-4 h-4 stroke-[2]" />
               </Link>
               <div className="absolute left-[60px] top-1/2 -translate-y-1/2 px-2.5 py-1 rounded-lg bg-zinc-900 text-white dark:bg-zinc-100 dark:text-zinc-900 text-xs font-semibold whitespace-nowrap shadow-xl opacity-0 pointer-events-none group-hover:opacity-100 group-hover:translate-x-1 transition-all duration-150 z-50 flex items-center">
                 <span className="absolute -left-1 top-1/2 -translate-y-1/2 border-y-4 border-y-transparent border-r-4 border-r-zinc-900 dark:border-r-zinc-100" />
                 <span>Focus Study Timer</span>
-              </div>
-            </div>
-          )}
-
-          {/* Bottom Collapse / Expand Button */}
-          {!isCollapsed ? (
-            <button
-              type="button"
-              onClick={toggleCollapsed}
-              className="flex items-center justify-between w-full px-3 py-2 rounded-xl text-xs font-medium text-zinc-500 hover:text-zinc-900 dark:text-zinc-400 dark:hover:text-white hover:bg-black/[0.04] dark:hover:bg-white/[0.06] transition-colors cursor-pointer group"
-              title="Collapse sidebar"
-              aria-label="Collapse sidebar"
-            >
-              <span className="truncate">Collapse sidebar</span>
-              <PanelLeftClose className="w-4 h-4 text-zinc-400 group-hover:text-zinc-800 dark:group-hover:text-white transition-colors shrink-0" />
-            </button>
-          ) : (
-            <div className="relative flex items-center group mx-auto w-full justify-center">
-              <button
-                type="button"
-                onClick={toggleCollapsed}
-                className="w-9 h-9 rounded-xl text-zinc-400 hover:text-zinc-900 dark:hover:text-white hover:bg-black/[0.04] dark:hover:bg-white/[0.06] flex items-center justify-center transition-colors cursor-pointer"
-                aria-label="Expand sidebar"
-              >
-                <PanelLeft className="w-4 h-4" />
-              </button>
-              <div className="absolute left-[60px] top-1/2 -translate-y-1/2 px-2.5 py-1 rounded-lg bg-zinc-900 text-white dark:bg-zinc-100 dark:text-zinc-900 text-xs font-semibold whitespace-nowrap shadow-xl opacity-0 pointer-events-none group-hover:opacity-100 group-hover:translate-x-1 transition-all duration-150 z-50 flex items-center">
-                <span className="absolute -left-1 top-1/2 -translate-y-1/2 border-y-4 border-y-transparent border-r-4 border-r-zinc-900 dark:border-r-zinc-100" />
-                <span>Expand sidebar</span>
               </div>
             </div>
           )}
@@ -436,7 +480,9 @@ export function AppShell({ children }: AppShellProps) {
         <footer className="border-t border-black/[0.06] dark:border-white/[0.06] px-5 sm:px-8 lg:px-10 py-3.5 flex flex-col sm:flex-row items-center justify-between gap-2 text-[11px] text-zinc-500 dark:text-zinc-400 font-mono bg-[#FBFBFC] dark:bg-[#0E1014]">
           <div className="flex items-center gap-2">
             <span className="inline-block w-2 h-2 rounded-full bg-emerald-500" />
-            <span>StudyDock Studio • 33-Week Product Engineer Track</span>
+            <span>
+              StudyDock Studio • {activePlan?.title || "Engineering Track"}
+            </span>
           </div>
           <div>PostgreSQL 16 Local-first • Zero External Telemetry</div>
         </footer>

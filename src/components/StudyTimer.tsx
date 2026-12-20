@@ -24,7 +24,13 @@ export function StudyTimer({ currentWeekId, onSessionLogged }: StudyTimerProps) 
   const [seconds, setSeconds] = useState(0);
   const [isActive, setIsActive] = useState(false);
   const [notes, setNotes] = useState("");
-  const [weekId, setWeekId] = useState(currentWeekId || "product-engineer-33-week-w01");
+  const [weekId, setWeekId] = useState(currentWeekId || "cs50x-2026-foundation-12-week-w01");
+  const [weekOptions, setWeekOptions] = useState<Array<{ weekId: string; weekNumber: number }>>(
+    Array.from({ length: 12 }, (_, i) => ({
+      weekId: `cs50x-2026-foundation-12-week-w${String(i + 1).padStart(2, "0")}`,
+      weekNumber: i + 1,
+    }))
+  );
   const [courseId, setCourseId] = useState("");
   const [manualMinutes, setManualMinutes] = useState("45");
   const [manualDate, setManualDate] = useState(() => new Date().toISOString().split("T")[0]);
@@ -44,6 +50,22 @@ export function StudyTimer({ currentWeekId, onSessionLogged }: StudyTimerProps) 
   isActiveRef.current = isActive;
   const secondsRef = useRef(0);
   secondsRef.current = seconds;
+
+  useEffect(() => {
+    fetch("/api/plan")
+      .then((res) => (res.ok ? res.json() : null))
+      .then((data) => {
+        const weeks = (data?.weeks || []).map((week: { weekId: string; weekNumber: number }) => ({
+          weekId: week.weekId,
+          weekNumber: week.weekNumber,
+        }));
+        if (weeks.length > 0) {
+          setWeekOptions(weeks);
+          setWeekId((current) => currentWeekId || weeks[0].weekId || current);
+        }
+      })
+      .catch(() => {});
+  }, [currentWeekId]);
 
   // Load auto-pip preference from localStorage
   useEffect(() => {
@@ -653,15 +675,11 @@ export function StudyTimer({ currentWeekId, onSessionLogged }: StudyTimerProps) 
                 onChange={(e) => setWeekId(e.target.value)}
                 className="w-full font-mono bg-white dark:bg-[#090A0C] border border-black/[0.08] dark:border-white/[0.08] rounded-xl px-3 py-2 text-zinc-800 dark:text-zinc-300 text-xs focus:outline-none focus:ring-2 focus:ring-zinc-900 dark:focus:ring-white"
               >
-                {Array.from({ length: 33 }, (_, i) => {
-                  const num = i + 1;
-                  const val = `product-engineer-33-week-w${num.toString().padStart(2, "0")}`;
-                  return (
-                    <option key={val} value={val}>
-                      Week {num.toString().padStart(2, "0")}
+                {weekOptions.map((week) => (
+                    <option key={week.weekId} value={week.weekId}>
+                      Week {String(week.weekNumber).padStart(2, "0")}
                     </option>
-                  );
-                })}
+                  ))}
               </select>
             </div>
             <div>
@@ -715,15 +733,11 @@ export function StudyTimer({ currentWeekId, onSessionLogged }: StudyTimerProps) 
               className="w-full font-mono bg-white dark:bg-[#090A0C] border border-black/[0.08] dark:border-white/[0.08] rounded-xl px-3 py-2 text-zinc-800 dark:text-zinc-300 text-xs focus:outline-none focus:ring-2 focus:ring-zinc-900 dark:focus:ring-white"
             >
               <option value="">General Study</option>
-              {Array.from({ length: 33 }, (_, i) => {
-                const num = i + 1;
-                const val = `product-engineer-33-week-w${num.toString().padStart(2, "0")}`;
-                return (
-                  <option key={val} value={val}>
-                    Week {num.toString().padStart(2, "0")}
+              {weekOptions.map((week) => (
+                  <option key={week.weekId} value={week.weekId}>
+                    Week {String(week.weekNumber).padStart(2, "0")}
                   </option>
-                );
-              })}
+                ))}
             </select>
           </div>
 

@@ -2,7 +2,7 @@
 
 import React from "react";
 import { Check, Clock, Circle, ArrowUpRight, Sparkles } from "lucide-react";
-import { cn } from "@/lib/utils";
+import { cn, formatTaskTitle } from "@/lib/utils";
 
 interface ProgressTimelineProps {
   tasks: any[];
@@ -42,7 +42,7 @@ export function ProgressTimeline({
       </div>
 
       {/* Vertical Connected Stepper List */}
-      <div className="relative pl-6 space-y-4 before:content-[''] before:absolute before:left-[11px] before:top-2 before:bottom-3 before:w-[2px] before:bg-black/[0.08] dark:before:bg-white/[0.08]">
+      <div className="relative pl-6 space-y-4 max-h-[360px] overflow-y-auto pr-1 before:content-[''] before:absolute before:left-[11px] before:top-2 before:bottom-3 before:w-[2px] before:bg-black/[0.08] dark:before:bg-white/[0.08]">
         {tasks.map((task) => {
           const isDone = task.status === "done";
           const isInProgress = task.status === "in_progress";
@@ -50,8 +50,17 @@ export function ProgressTimeline({
           return (
             <div
               key={task.taskId}
+              role="button"
+              tabIndex={0}
               onClick={() => onSelectTask(task)}
-              className="relative group cursor-pointer"
+              onKeyDown={(e) => {
+                if (e.key === "Enter" || e.key === " ") {
+                  e.preventDefault();
+                  onSelectTask(task);
+                }
+              }}
+              aria-label={`Inspect task: ${task.title}`}
+              className="relative group cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-zinc-900 dark:focus-visible:ring-white rounded-xl"
             >
               {/* Timeline Node Badge */}
               <div
@@ -61,7 +70,7 @@ export function ProgressTimeline({
                     ? "bg-zinc-900 dark:bg-white text-white dark:text-zinc-950 shadow-sm"
                     : isInProgress
                     ? "bg-zinc-950 dark:bg-white text-white dark:text-zinc-950 ring-4 ring-black/10 dark:ring-white/10 shadow-sm"
-                    : "bg-white dark:bg-[#18191E] border border-black/20 dark:border-white/20 text-transparent group-hover:border-black/40 dark:group-hover:border-white/40"
+                    : "bg-white dark:bg-[#111317] border border-black/20 dark:border-white/20 text-transparent group-hover:border-black/40 dark:group-hover:border-white/40"
                 )}
               >
                 {isDone ? (
@@ -86,7 +95,7 @@ export function ProgressTimeline({
                         : "font-semibold text-zinc-800 dark:text-zinc-200 group-hover:text-black dark:group-hover:text-white"
                     )}
                   >
-                    {task.title}
+                    {formatTaskTitle(task.title)}
                   </h4>
                   <ArrowUpRight className="w-3.5 h-3.5 text-zinc-400 opacity-0 group-hover:opacity-100 transition-opacity shrink-0" />
                 </div>

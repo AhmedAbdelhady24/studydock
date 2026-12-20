@@ -18,7 +18,7 @@ import {
   Sparkles,
   Compass,
 } from "lucide-react";
-import { cn } from "@/lib/utils";
+import { cn, formatTaskTitle } from "@/lib/utils";
 import { TaskStatus, TaskCategory } from "@/lib/types";
 import { toast } from "sonner";
 
@@ -59,6 +59,12 @@ const CATEGORY_META: Record<
   },
   quality: {
     label: "Code Review & Quality Gate",
+    dot: "bg-indigo-500",
+    text: "text-zinc-700 dark:text-zinc-300",
+    bg: "bg-zinc-100 dark:bg-white/[0.06] border-black/[0.08] dark:border-white/[0.08]",
+  },
+  review: {
+    label: "Reflection & Review",
     dot: "bg-indigo-500",
     text: "text-zinc-700 dark:text-zinc-300",
     bg: "bg-zinc-100 dark:bg-white/[0.06] border-black/[0.08] dark:border-white/[0.08]",
@@ -275,7 +281,7 @@ export function TaskDetailDrawer({
               id="drawer-task-title"
               className="text-xl font-extrabold text-zinc-900 dark:text-white tracking-tight leading-snug break-words [overflow-wrap:anywhere]"
             >
-              {task.title}
+              {formatTaskTitle(task.title)}
             </h2>
             <div className="flex items-center gap-2 mt-2.5">
               <span

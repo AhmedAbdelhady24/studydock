@@ -15,7 +15,7 @@ export const viewport: Viewport = {
 };
 
 export const metadata: Metadata = {
-  title: "StudyDock | 33-Week Product Engineer Tracker",
+  title: "StudyDock | Learning roadmap v18.1",
   description:
     "Local-first, single-user learning management dashboard backed by PostgreSQL. Zero external telemetry.",
   icons: {

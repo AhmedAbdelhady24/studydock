@@ -18,7 +18,7 @@ import {
   PanelRight,
   ExternalLink,
 } from "lucide-react";
-import { cn } from "@/lib/utils";
+import { cn, formatTaskTitle } from "@/lib/utils";
 import { TaskCategory, TaskStatus } from "@/lib/types";
 import { toast } from "sonner";
 
@@ -78,6 +78,11 @@ const CATEGORY_META: Record<
     text: "text-emerald-700 dark:text-emerald-300",
   },
   quality: {
+    label: "Quality",
+    dot: "bg-indigo-500",
+    text: "text-indigo-700 dark:text-indigo-300",
+  },
+  review: {
     label: "Review",
     dot: "bg-indigo-500",
     text: "text-indigo-700 dark:text-indigo-300",
@@ -242,7 +247,7 @@ export function TaskItem({ task, onUpdate, onSelectTask }: TaskItemProps) {
             )}
 
             <span className="text-[11px] font-mono text-zinc-400 dark:text-zinc-600 ml-auto hidden sm:inline">
-              {task.taskId.replace(/^product-engineer-33-week-/, "")}
+              {task.taskId.replace(/^product-engineer-33-week-/, "").replace(/^cs50x-2026-foundation-12-week-/, "").replace(/^learning-roadmap-v18-1-practice-/, "").replace(/^learning-roadmap-v18-1-/, "")}
             </span>
           </div>
 
@@ -261,7 +266,7 @@ export function TaskItem({ task, onUpdate, onSelectTask }: TaskItemProps) {
             )}
             title="Click or press Enter to view full course and task details"
           >
-            {task.title}
+            {formatTaskTitle(task.title)}
           </button>
 
           {task.description && (

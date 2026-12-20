@@ -6,7 +6,7 @@ export default defineConfig({
     environment: "jsdom",
     globals: true,
     setupFiles: [],
-    include: ["tests/**/*.test.ts"],
+    include: ["tests/**/*.test.{ts,tsx}"],
     exclude: ["**/node_modules/**", "**/.agents/**", "**/.archify/**", "**/.hyperframes/**"],
   },
   resolve: {

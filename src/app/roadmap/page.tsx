@@ -3,28 +3,38 @@
 import React, { useEffect, useState } from "react";
 import Link from "next/link";
 import {
-  Check,
   Clock,
   Layers,
   ChevronRight,
   ShieldCheck,
   ArrowUpRight,
-  Sparkles,
   BookOpen,
+  Calendar,
 } from "lucide-react";
 import { cn } from "@/lib/utils";
+import type { V18ScheduleMetadata } from "@/lib/learning-metadata";
 
 export default function RoadmapPage() {
   const [data, setData] = useState<any>(null);
+  const [schedule, setSchedule] = useState<V18ScheduleMetadata | null>(null);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
+  const [viewMode, setViewMode] = useState<"locked_map" | "active_sprints">("locked_map");
   const [filter, setFilter] = useState<"all" | "in_progress" | "completed" | "remaining">("all");
+  const [stageFilter, setStageFilter] = useState<"all" | "II" | "III">("all");
 
   useEffect(() => {
-    fetch("/api/plan")
-      .then((res) => res.json())
-      .then((json) => {
-        setData(json);
+    Promise.all([
+      fetch("/api/plan")
+        .then((res) => res.json())
+        .catch(() => ({ plan: null, weeks: [] })),
+      fetch("/api/schedule")
+        .then((res) => res.json())
+        .catch(() => null),
+    ])
+      .then(([planJson, schedJson]) => {
+        setData(planJson);
+        setSchedule(schedJson);
         setLoading(false);
       })
       .catch((err) => {
@@ -37,39 +47,17 @@ export default function RoadmapPage() {
     return (
       <div className="flex flex-col items-center justify-center min-h-[50vh] space-y-3">
         <div className="w-8 h-8 border-2 border-emerald-500 border-t-transparent rounded-full animate-spin" />
-        <p className="text-xs font-mono text-zinc-500">Loading curriculum roadmap...</p>
+        <p className="text-xs font-mono text-zinc-500">Loading locked v18.1 roadmap...</p>
       </div>
     );
   }
 
-  if (!data?.plan) {
-    return (
-      <div className="max-w-xl mx-auto my-12 p-8 rounded-3xl border border-black/[0.08] dark:border-white/[0.08] bg-white dark:bg-[#111317] text-center space-y-4">
-        <div className="w-12 h-12 mx-auto rounded-2xl bg-black/[0.05] dark:bg-white/[0.06] border border-black/[0.06] dark:border-white/[0.08] text-zinc-700 dark:text-zinc-300 flex items-center justify-center">
-          <Layers className="w-6 h-6" />
-        </div>
-        <h2 className="text-lg font-bold text-zinc-900 dark:text-white">
-          No Active Curriculum Loaded
-        </h2>
-        <p className="text-xs text-zinc-500 leading-relaxed">
-          Import your 33-week Product Engineer roadmap CSV to explore the full curriculum.
-        </p>
-        <Link
-          href="/import"
-          className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-zinc-900 dark:bg-white text-white dark:text-zinc-950 text-xs font-bold shadow-md hover:scale-105 transition-all"
-        >
-          <span>Go to Import</span>
-          <ArrowUpRight className="w-4 h-4" />
-        </Link>
-      </div>
-    );
+  if (error) {
+    return <p role="alert" className="text-sm text-red-500">{error}</p>;
   }
 
-  const { weeks, metrics } = data;
-
-  // Group weeks by phase
+  const { weeks = [], metrics } = data || {};
   const phasesMap = new Map<string, { code: string; title: string; weeks: any[] }>();
-
   for (const w of weeks) {
     const pCode = w.phase || "phase_1";
     if (!phasesMap.has(pCode)) {
@@ -81,257 +69,257 @@ export default function RoadmapPage() {
     }
     phasesMap.get(pCode)!.weeks.push(w);
   }
-
   const phaseList = Array.from(phasesMap.values());
-
-  // Filter helper
-  const filterWeeks = (wList: any[]) => {
-    if (filter === "completed") {
-      return wList.filter((w) => w.isCompleted);
-    }
-    if (filter === "in_progress") {
-      return wList.filter((w) => !w.isCompleted && w.completedTasksCount > 0);
-    }
-    if (filter === "remaining") {
-      return wList.filter((w) => !w.isCompleted);
-    }
-    return wList;
-  };
-
   const completedWeeksTotal = metrics?.completedWeeksCount ?? 0;
   const inProgressWeeksTotal = weeks.filter((w: any) => !w.isCompleted && w.completedTasksCount > 0).length;
   const remainingWeeksTotal = weeks.length - completedWeeksTotal;
 
+  const filterWeeks = (wList: any[]) => {
+    if (filter === "completed") return wList.filter((w) => w.isCompleted);
+    if (filter === "in_progress") return wList.filter((w) => !w.isCompleted && w.completedTasksCount > 0);
+    if (filter === "remaining") return wList.filter((w) => !w.isCompleted);
+    return wList;
+  };
+
+  const milestones = (schedule?.milestones || []).filter((row) => {
+    if (stageFilter === "all") return true;
+    if (stageFilter === "II") return row.stage.includes("Stage 2");
+    return row.stage.includes("Stage 3");
+  });
+
   return (
     <div className="space-y-8">
-      {/* Header & Filter Controls */}
-      <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 pb-4 border-b border-black/[0.06] dark:border-white/[0.06]">
-        <div>
-          <span className="text-xs font-mono text-zinc-500 dark:text-zinc-400 font-semibold tracking-wider uppercase block mb-1">
-            Curriculum Structure • 33 Sprints
-          </span>
-          <h1 className="text-2xl sm:text-3xl font-extrabold tracking-tight text-zinc-900 dark:text-white">
-            Curriculum Roadmap
-          </h1>
-          <p className="text-xs text-zinc-600 dark:text-zinc-400 mt-1 max-w-2xl leading-relaxed">
-            33 structured engineering weeks divided across 4 deep phases. Every week requires 100% core task execution and verified exit attestation.
-          </p>
+      <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 p-2 rounded-2xl bg-zinc-100 dark:bg-white/[0.04] border border-black/[0.08] dark:border-white/[0.08]">
+        <div className="flex items-center gap-2">
+          <button
+            type="button"
+            onClick={() => setViewMode("locked_map")}
+            className={cn(
+              "px-4 py-2 rounded-xl text-xs font-bold transition-all duration-200 cursor-pointer flex items-center gap-2",
+              viewMode === "locked_map"
+                ? "bg-zinc-950 dark:bg-white text-white dark:text-zinc-950 shadow-sm"
+                : "text-zinc-600 dark:text-zinc-400 hover:text-zinc-900 dark:hover:text-white"
+            )}
+          >
+            <Calendar className="w-3.5 h-3.5" />
+            <span>v18.1 Locked Map</span>
+          </button>
+          <button
+            type="button"
+            onClick={() => setViewMode("active_sprints")}
+            className={cn(
+              "px-4 py-2 rounded-xl text-xs font-bold transition-all duration-200 cursor-pointer flex items-center gap-2",
+              viewMode === "active_sprints"
+                ? "bg-zinc-950 dark:bg-white text-white dark:text-zinc-950 shadow-sm"
+                : "text-zinc-600 dark:text-zinc-400 hover:text-zinc-900 dark:hover:text-white"
+            )}
+          >
+            <Layers className="w-3.5 h-3.5" />
+            <span>Active Sprint Plan ({weeks.length} Sprints)</span>
+          </button>
         </div>
-
-        {/* Filter Pills (Matching Image 1 & 2 design) */}
-        <div className="flex items-center gap-1.5 p-1 rounded-full bg-zinc-100 dark:bg-white/[0.04] border border-black/[0.08] dark:border-white/[0.08] text-xs self-start sm:self-auto overflow-x-auto">
-          {[
-            { id: "all", label: "All Weeks", count: 33 },
-            { id: "in_progress", label: "In Flight", count: inProgressWeeksTotal },
-            { id: "completed", label: "Passed", count: completedWeeksTotal },
-            { id: "remaining", label: "Remaining", count: remainingWeeksTotal },
-          ].map((f) => (
-            <button
-              key={f.id}
-              type="button"
-              onClick={() => setFilter(f.id as any)}
-              className={cn(
-                "px-3.5 py-1.5 rounded-full text-xs font-semibold transition-all duration-200 cursor-pointer shrink-0",
-                filter === f.id
-                  ? "bg-zinc-950 dark:bg-white text-white dark:text-zinc-950 shadow-sm font-bold scale-[1.02]"
-                  : "text-zinc-600 dark:text-zinc-400 hover:text-zinc-900 dark:hover:text-white"
-              )}
-            >
-              <span>{f.label}</span>
-              <span className="text-[10px] opacity-70 ml-1">({f.count})</span>
-            </button>
-          ))}
+        <div className="flex items-center gap-2 text-xs font-mono text-zinc-500 px-2">
+          <span>Schedule Version:</span>
+          <span className="font-bold text-zinc-900 dark:text-zinc-100">v18.1 locked 19 Dec 2026</span>
         </div>
       </div>
 
-      {/* Phase Progression Bento Ribbon */}
-      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3.5">
-        {phaseList.map((p, idx) => {
-          const passed = p.weeks.filter((w) => w.isCompleted).length;
-          const total = p.weeks.length;
-          const pct = Math.round((passed / total) * 100);
-          const isComplete = passed === total;
-          const isStarted = passed > 0 || p.weeks.some((w) => w.completedTasksCount > 0);
+      {viewMode === "locked_map" && (
+        <div className="space-y-8">
+          <div className="pb-4 border-b border-black/[0.06] dark:border-white/[0.06]">
+            <span className="text-xs font-mono text-emerald-600 dark:text-emerald-400 font-semibold tracking-wider uppercase block mb-1">
+              Scope locked • 19 December 2026 • 15–20 focused hours a week
+            </span>
+            <h1 className="text-2xl sm:text-3xl font-extrabold tracking-tight text-zinc-900 dark:text-white">
+              One product, two teams
+            </h1>
+            <p className="text-xs text-zinc-600 dark:text-zinc-400 mt-1 max-w-3xl leading-relaxed">
+              Complete CS50x P1–P12 on its own. Then build one product, test it against the manual workflow and adapt it for another team. No extra course purchases. No work is marked complete.
+            </p>
+          </div>
 
-          return (
-            <div
-              key={p.code}
-              className={cn(
-                "p-4 rounded-3xl border transition-all duration-200 flex flex-col justify-between min-h-[120px]",
-                isComplete
-                  ? "bg-emerald-50 dark:bg-emerald-950/30 text-emerald-950 dark:text-emerald-200 border-emerald-200 dark:border-emerald-800/40"
-                  : isStarted
-                  ? "bg-white dark:bg-[#18191E] border-black/[0.08] dark:border-white/[0.12] text-zinc-900 dark:text-white shadow-sm"
-                  : "bg-zinc-50 dark:bg-[#111215]/60 border-black/[0.05] dark:border-white/[0.06] text-zinc-500 dark:text-zinc-400"
-              )}
-            >
-              <div className="flex items-center justify-between text-[10px] font-mono font-bold uppercase tracking-wider mb-2">
-                <span className="px-2 py-0.5 rounded-full bg-black/5 dark:bg-white/10">
-                  PHASE 0{idx + 1}
-                </span>
-                <span className="tabular-nums">
-                  {passed}/{total} passed
-                </span>
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3.5">
+            <div className="p-4 rounded-3xl border bg-white dark:bg-[#18191E] border-black/[0.08] dark:border-white/[0.12]">
+              <span className="text-[10px] font-mono font-bold uppercase tracking-wider text-zinc-500">Stage 1</span>
+              <div className="text-2xl font-extrabold font-mono mt-1">CS50x P1–P12</div>
+              <p className="text-[11px] text-zinc-500 mt-1">Exclusive. No product, field checks or external problems until P12 passes.</p>
+            </div>
+            <div className="p-4 rounded-3xl border bg-white dark:bg-[#18191E] border-black/[0.08] dark:border-white/[0.12]">
+              <span className="text-[10px] font-mono font-bold uppercase tracking-wider text-blue-500">Weekly budget</span>
+              <div className="text-2xl font-extrabold font-mono mt-1">15–20h</div>
+              <p className="text-[11px] text-zinc-500 mt-1">Keep existing courses. Record actual effort. No new hour estimates.</p>
+            </div>
+            <div className="p-4 rounded-3xl border bg-white dark:bg-[#18191E] border-black/[0.08] dark:border-white/[0.12]">
+              <span className="text-[10px] font-mono font-bold uppercase tracking-wider text-emerald-500">Field checks</span>
+              <div className="text-2xl font-extrabold font-mono mt-1">F1–F4</div>
+              <p className="text-[11px] text-zinc-500 mt-1">Required delivery checks, separate from C01–C20.</p>
+            </div>
+            <div className="p-4 rounded-3xl border bg-white dark:bg-[#18191E] border-black/[0.08] dark:border-white/[0.12]">
+              <span className="text-[10px] font-mono font-bold uppercase tracking-wider text-amber-500">Practice</span>
+              <div className="text-2xl font-extrabold font-mono mt-1">36 Problems</div>
+              <p className="text-[11px] text-zinc-500 mt-1">Starts after P12. Reviews at +7, +14, +30 days. Does not block release.</p>
+            </div>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-4 gap-3.5">
+            {[
+              ["STAGE 01", "Complete CS50x", "P1–P12 in order, including the course AI lecture. No parallel study."],
+              ["STAGE 02", "Manual product", "Discovery, mechanics, data, release, F1, revision and two-source import."],
+              ["STAGE 03", "AI vs manual", "Classification, retrieval, F2, monitoring, tools, F3, pilot decision, handoff, F4."],
+              ["STAGE 04", "Depth alongside", "36 problems and optional deeper study after P12. Neither substitutes for F1–F4."],
+            ].map(([stage, title, copy]) => (
+              <div key={stage} className="p-4 rounded-3xl border bg-white dark:bg-[#14151B] border-black/[0.08] dark:border-white/[0.1]">
+                <span className="text-[10px] font-mono font-bold text-emerald-600 dark:text-emerald-400">{stage}</span>
+                <h3 className="font-bold text-sm mt-1">{title}</h3>
+                <p className="text-xs text-zinc-600 dark:text-zinc-400 mt-1 leading-relaxed">{copy}</p>
               </div>
+            ))}
+          </div>
 
-              <div>
-                <h3 className="font-bold text-sm tracking-tight truncate">
-                  {p.title}
-                </h3>
-              </div>
-
-              <div className="mt-3 space-y-1">
-                <div className="flex items-center justify-between text-[10px] font-mono font-bold">
-                  <span>Phase Progress</span>
-                  <span>{pct}%</span>
+          <section className="space-y-3">
+            <h2 className="text-base font-bold">Required field checks</h2>
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
+              {(schedule?.fieldChecks || []).map((check) => (
+                <div key={check.check_id} className="p-4 rounded-2xl border border-black/[0.08] dark:border-white/[0.1] bg-white dark:bg-[#14151B]">
+                  <div className="flex items-center justify-between gap-2">
+                    <span className="text-xs font-mono font-bold">{check.check_id}</span>
+                    <span className="text-[10px] font-mono text-zinc-500">{check.stage}</span>
+                  </div>
+                  <h3 className="text-sm font-bold mt-1">{check.check}</h3>
+                  <p className="text-xs text-zinc-500 mt-1 leading-relaxed">{check.pass_criteria}</p>
                 </div>
-                <div className="w-full bg-black/10 dark:bg-white/10 rounded-full h-2 overflow-hidden p-0.5">
-                  <div
+              ))}
+            </div>
+          </section>
+
+          <section className="space-y-4">
+            <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+              <h2 className="text-base font-bold">Post-CS50x milestones</h2>
+              <div className="flex items-center gap-1.5 text-xs">
+                {[
+                  ["all", "All"],
+                  ["II", "Stage 2"],
+                  ["III", "Stage 3"],
+                ].map(([id, label]) => (
+                  <button
+                    key={id}
+                    type="button"
+                    onClick={() => setStageFilter(id as "all" | "II" | "III")}
                     className={cn(
-                      "h-full rounded-full transition-all duration-500",
-                      isComplete ? "bg-emerald-600 dark:bg-emerald-500" : "bg-blue-600 dark:bg-blue-500"
+                      "px-3 py-1.5 rounded-full font-semibold",
+                      stageFilter === id
+                        ? "bg-zinc-950 dark:bg-white text-white dark:text-zinc-950"
+                        : "text-zinc-600 dark:text-zinc-400"
                     )}
-                    style={{ width: `${Math.max(pct, isStarted ? 6 : 0)}%` }}
-                  />
-                </div>
+                  >
+                    {label}
+                  </button>
+                ))}
               </div>
             </div>
-          );
-        })}
-      </div>
-
-      {/* Phase Sections & Week Cards */}
-      <div className="space-y-10">
-        {phaseList.map((phaseData, pIdx) => {
-          const visibleWeeks = filterWeeks(phaseData.weeks);
-          if (visibleWeeks.length === 0) return null;
-
-          const phaseCompletedWeeks = phaseData.weeks.filter((w) => w.isCompleted).length;
-          const phasePercent = Math.round((phaseCompletedWeeks / phaseData.weeks.length) * 100);
-
-          return (
-            <div key={phaseData.code} className="space-y-4">
-              {/* Phase Header Strip */}
-              <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pb-2 border-b border-black/[0.06] dark:border-white/[0.06]">
-                <div className="flex items-center gap-3">
-                  <span className="text-[10px] font-mono font-bold text-zinc-900 dark:text-zinc-100 bg-black/[0.05] dark:bg-white/[0.08] border border-black/[0.08] dark:border-white/[0.12] px-2.5 py-0.5 rounded-full uppercase">
-                    PHASE 0{pIdx + 1}
-                  </span>
-                  <h2 className="text-base font-bold text-zinc-900 dark:text-zinc-100 tracking-tight">
-                    {phaseData.title}
-                  </h2>
-                  <span className="text-xs font-mono text-zinc-500">
-                    ({phaseData.weeks.length} Weeks)
-                  </span>
+            <p className="text-xs text-zinc-500">
+              These delivery and practice plans stay archived until P12 passes. The active sprint plan is CS50x.
+            </p>
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
+              {milestones.map((row) => (
+                <div key={row.week_id} className="p-4 rounded-2xl border border-black/[0.08] dark:border-white/[0.1] bg-white dark:bg-[#14151B]">
+                  <div className="flex items-center justify-between gap-2 text-[10px] font-mono text-zinc-500">
+                    <span>Milestone {String(row.week_number).padStart(2, "0")}</span>
+                    <span>{row.required_after} required first</span>
+                  </div>
+                  <h3 className="text-sm font-bold mt-1">{row.title}</h3>
+                  <p className="text-xs text-zinc-500 mt-1 leading-relaxed">{row.exit_criteria}</p>
                 </div>
+              ))}
+            </div>
+          </section>
+        </div>
+      )}
 
-                <div className="text-xs font-mono font-semibold text-zinc-500">
-                  {phaseCompletedWeeks} of {phaseData.weeks.length} passed ({phasePercent}%)
+      {viewMode === "active_sprints" && (
+        <div className="space-y-8">
+          {!data?.plan ? (
+            <div className="max-w-xl mx-auto my-12 p-8 rounded-3xl border text-center space-y-4">
+              <h2 className="text-lg font-bold">No Active Curriculum Loaded</h2>
+              <Link href="/import" className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-zinc-900 dark:bg-white text-white dark:text-zinc-950 text-xs font-bold">
+                <span>Go to Import</span>
+                <ArrowUpRight className="w-4 h-4" />
+              </Link>
+            </div>
+          ) : (
+            <>
+              <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 pb-4 border-b border-black/[0.06] dark:border-white/[0.06]">
+                <div>
+                  <span className="text-xs font-mono text-zinc-500 uppercase block mb-1">
+                    Active Plan Sprints • {weeks.length} Weeks
+                  </span>
+                  <h1 className="text-2xl sm:text-3xl font-extrabold">{data.plan.title}</h1>
+                  <p className="text-xs text-zinc-500 mt-1">
+                    Stage 1 is exclusive. Finish P12 before starting the product, field checks or the 36-problem list.
+                  </p>
                 </div>
-              </div>
-
-              {/* Weeks Cards Grid (Bento style) */}
-              <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
-                {visibleWeeks.map((w: any) => {
-                  const isDone = w.isCompleted;
-                  const isStarted = w.completedTasksCount > 0;
-                  const taskPercent =
-                    w.tasksCount > 0
-                      ? Math.round((w.completedTasksCount / w.tasksCount) * 100)
-                      : 0;
-
-                  return (
-                    <Link
-                      key={w.weekId}
-                      href={`/weeks/${w.weekId}`}
+                <div className="flex items-center gap-1.5 p-1 rounded-full bg-zinc-100 dark:bg-white/[0.04] text-xs">
+                  {[
+                    { id: "all", label: "All Weeks", count: weeks.length },
+                    { id: "in_progress", label: "In Flight", count: inProgressWeeksTotal },
+                    { id: "completed", label: "Passed", count: completedWeeksTotal },
+                    { id: "remaining", label: "Remaining", count: remainingWeeksTotal },
+                  ].map((f) => (
+                    <button
+                      key={f.id}
+                      type="button"
+                      onClick={() => setFilter(f.id as typeof filter)}
                       className={cn(
-                        "group block rounded-3xl border p-5 transition-all duration-200 relative overflow-hidden shadow-sm hover:shadow-md cursor-pointer",
-                        isDone
-                          ? "bg-zinc-50 dark:bg-[#101216]/60 border-black/[0.06] dark:border-white/[0.06] hover:border-emerald-500/30"
-                          : isStarted
-                          ? "bg-white dark:bg-[#14151B] border-black/[0.1] dark:border-white/[0.15] hover:border-black/[0.25] dark:hover:border-white/[0.3]"
-                          : "bg-white dark:bg-[#111215]/80 border-black/[0.06] dark:border-white/[0.08] hover:border-black/[0.18] dark:hover:border-white/[0.18]"
+                        "px-3.5 py-1.5 rounded-full text-xs font-semibold",
+                        filter === f.id ? "bg-zinc-950 dark:bg-white text-white dark:text-zinc-950" : "text-zinc-600"
                       )}
                     >
-                      {/* Top status & week tag & circular button */}
-                      <div className="flex items-center justify-between gap-2 mb-3">
-                        <div className="flex items-center gap-2">
-                          <span className="text-xs font-mono font-extrabold text-zinc-900 dark:text-zinc-200">
-                            WEEK {w.weekNumber.toString().padStart(2, "0")}
-                          </span>
-
-                          {isDone ? (
-                            <span className="inline-flex items-center gap-1.5 text-[10px] font-mono px-2.5 py-0.5 rounded-full bg-black/[0.04] dark:bg-white/[0.04] text-zinc-800 dark:text-zinc-200 border border-black/[0.08] dark:border-white/[0.08] font-medium">
-                              <span className="w-1.5 h-1.5 rounded-full bg-emerald-500 shrink-0" />
-                              <span>Passed</span>
-                            </span>
-                          ) : w.checkpointPassed ? (
-                            <span className="inline-flex items-center gap-1.5 text-[10px] font-mono px-2.5 py-0.5 rounded-full bg-black/[0.04] dark:bg-white/[0.04] text-zinc-800 dark:text-zinc-200 border border-black/[0.08] dark:border-white/[0.08] font-medium">
-                              <span className="w-1.5 h-1.5 rounded-full bg-amber-500 shrink-0" />
-                              <span>Attested</span>
-                            </span>
-                          ) : isStarted ? (
-                            <span className="inline-flex items-center gap-1.5 text-[10px] font-mono px-2.5 py-0.5 rounded-full bg-black/[0.04] dark:bg-white/[0.04] text-zinc-800 dark:text-zinc-200 border border-black/[0.08] dark:border-white/[0.08] font-medium">
-                              <span className="w-1.5 h-1.5 rounded-full bg-blue-500 shrink-0" />
-                              <span>{taskPercent}% done</span>
-                            </span>
-                          ) : (
-                            <span className="text-[10px] font-mono font-medium px-2.5 py-0.5 rounded-full bg-black/[0.03] dark:bg-white/[0.04] text-zinc-500 border border-black/[0.06] dark:border-white/[0.06]">
-                              Pending
-                            </span>
-                          )}
-                        </div>
-
-                        {/* Circular Action Button (Matching mobile design ↗) */}
-                        <div className="btn-circle-action w-7 h-7 group-hover:scale-110" title="Inspect Week">
-                          <ArrowUpRight className="w-3.5 h-3.5 stroke-[2.5]" />
-                        </div>
-                      </div>
-
-                      {/* Week Title */}
-                      <h3 className="text-sm sm:text-base font-bold text-zinc-900 dark:text-zinc-100 group-hover:text-blue-600 dark:group-hover:text-blue-400 transition-colors line-clamp-1 leading-snug">
-                        {w.title}
-                      </h3>
-
-                      {/* Primary Course & Focus */}
-                      <p className="mt-1.5 text-xs text-zinc-500 dark:text-zinc-400 line-clamp-1 leading-relaxed">
-                        {w.primaryCourses ? w.primaryCourses : w.concepts || "Core curriculum exercises"}
-                      </p>
-
-                      {/* Footer: tasks count & target hours */}
-                      <div className="mt-4 pt-3 border-t border-black/[0.05] dark:border-white/[0.06] flex items-center justify-between text-xs font-mono text-zinc-500 dark:text-zinc-400">
-                        <span className="font-semibold">
-                          {w.completedTasksCount}/{w.tasksCount} tasks done
-                        </span>
-                        <span className="flex items-center gap-1 font-semibold text-zinc-700 dark:text-zinc-300">
-                          <Clock className="w-3 h-3 text-blue-600 dark:text-blue-400" />
-                          <span>{w.targetHours}h target</span>
-                        </span>
-                      </div>
-
-                      {/* Hairline Progress Indicator at Card Bottom */}
-                      {w.workload && (
-                        <p className="mt-2 text-xs text-zinc-500">
-                          {w.workload.required_viewing_hours.toFixed(2)}h measured viewing · {w.workload.allocated_practice_hours.toFixed(2)}h estimated practice
-                        </p>
-                      )}
-                      <div className="mt-2.5 w-full bg-black/5 dark:bg-white/[0.06] rounded-full h-1.5 overflow-hidden p-0.5">
-                        <div
-                          className={cn(
-                            "h-full rounded-full transition-all duration-300",
-                            isDone ? "bg-emerald-500" : isStarted ? "bg-blue-500" : "bg-transparent"
-                          )}
-                          style={{ width: `${taskPercent}%` }}
-                        />
-                      </div>
-                    </Link>
-                  );
-                })}
+                      {f.label} ({f.count})
+                    </button>
+                  ))}
+                </div>
               </div>
-            </div>
-          );
-        })}
-      </div>
+
+              {phaseList.map((phase) => {
+                const filtered = filterWeeks(phase.weeks);
+                if (filtered.length === 0) return null;
+                return (
+                  <section key={phase.code} className="space-y-3">
+                    <h2 className="text-sm font-bold">{phase.title}</h2>
+                    <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
+                      {filtered.map((week: any) => (
+                        <Link
+                          key={week.weekId}
+                          href={`/weeks/${week.weekId}`}
+                          className="p-4 rounded-2xl border border-black/[0.08] dark:border-white/[0.1] bg-white dark:bg-[#14151B] hover:border-emerald-500/30"
+                        >
+                          <div className="flex items-center justify-between text-[10px] font-mono text-zinc-500">
+                            <span>Week {String(week.weekNumber).padStart(2, "0")}</span>
+                            <span className="inline-flex items-center gap-1">
+                              <Clock className="w-3 h-3" />
+                              {week.targetHours}h
+                            </span>
+                          </div>
+                          <h3 className="text-sm font-bold mt-1">{week.title}</h3>
+                          <p className="text-xs text-zinc-500 mt-1">
+                            {week.completedTasksCount}/{week.tasksCount} tasks
+                            {week.isCompleted ? " • attested" : ""}
+                          </p>
+                          <div className="mt-2 flex items-center gap-1 text-[11px] text-zinc-400">
+                            {week.isCompleted ? <ShieldCheck className="w-3.5 h-3.5 text-emerald-500" /> : <BookOpen className="w-3.5 h-3.5" />}
+                            <span>{week.exitCriteria}</span>
+                            <ChevronRight className="w-3.5 h-3.5 ml-auto" />
+                          </div>
+                        </Link>
+                      ))}
+                    </div>
+                  </section>
+                );
+              })}
+            </>
+          )}
+        </div>
+      )}
     </div>
   );
 }

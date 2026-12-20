@@ -1,3 +1,5 @@
+import { formatTaskTitle } from "./utils";
+
 export type SearchResultType = "task" | "week" | "course" | "nav";
 
 export interface SearchResultItem {
@@ -147,7 +149,7 @@ export function executeSearch({
         return {
           id: `task-${t.taskId}`,
           type: "task",
-          title: t.title,
+          title: formatTaskTitle(t.title),
           subtitle: `Week ${w?.weekNumber ?? "?"}: ${w?.title ?? ""} • ${t.category}`,
           url: `/weeks/${t.weekId}?taskId=${t.taskId}`,
           badge: "Task",
@@ -306,7 +308,7 @@ export function executeSearch({
       results.push({
         id: `task-${t.taskId}`,
         type: "task",
-        title: t.title,
+        title: formatTaskTitle(t.title),
         subtitle: `Week ${w?.weekNumber ?? "?"}: ${w?.title ?? ""} • ${t.category.toUpperCase()}`,
         url: `/weeks/${t.weekId}?taskId=${t.taskId}`,
         badge: t.category === "dsa" ? "DSA" : t.category === "checkpoint" ? "Checkpoint" : "Task",

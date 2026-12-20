@@ -5,6 +5,7 @@ import { eq, isNull, asc } from "drizzle-orm";
 import { calculateDashboardMetrics, WeekWithDetails, TaskWithProgress } from "@/lib/metrics";
 import { getTaskResource } from "@/lib/taskResources";
 import { getLearningMetadata, getTaskVideo } from "@/lib/learning-metadata";
+import { formatTaskTitle } from "@/lib/utils";
 
 export const dynamic = "force-dynamic";
 
@@ -59,7 +60,7 @@ export async function GET() {
             taskId: t.taskId,
             weekId: t.weekId,
             category: t.category,
-            title: t.title,
+            title: formatTaskTitle(t.title),
             description: t.description,
             required: t.required,
             sortOrder: t.sortOrder,
