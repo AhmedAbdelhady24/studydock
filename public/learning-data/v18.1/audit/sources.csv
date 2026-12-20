@@ -1,0 +1,146 @@
+﻿Key,Source,Relevant evidence,Direct URL
+H1,Harvard • CS50x 2026 syllabus,"Expectations, certificates and official course term.",https://cs50.harvard.edu/x/2026/syllabus
+H2,Harvard • CS50x FAQs,"Time for problem sets, per-assignment passing rule, gradebook, free certificate and deadline.",https://cs50.harvard.edu/x/2026/faqs/
+H3,Harvard • Artificial Intelligence,The course’s own AI lecture is not an external AI step.,https://cs50.harvard.edu/x/2026/notes/ai/
+H4,Harvard • Academic Honesty,Limits on outside assistance for course assessments.,https://cs50.harvard.edu/x/2026/honesty/
+H5,Harvard • CS50x 2026,Free course and weekly structure. Personal full-coverage rule exceeds the minimum credential workflow.,https://cs50.harvard.edu/x/2026/
+O1,MDN • Curriculum,"Free beginner alternative. Core browser, JS, CSS and accessibility learning outcomes.",https://developer.mozilla.org/en-US/curriculum/
+O2,MIT • The Missing Semester 2026,"Shell, environment, debugging/profiling, Git, packaging/shipping, coding and quality lectures.",https://missing.csail.mit.edu/2026/
+O3,Pro Git • second edition,Book alternative covering version control and branching.,https://git-scm.com/book/en/v2
+O4,MIT • Version Control and Git,Specific 2026 lecture. Apply through repository work and review.,https://missing.csail.mit.edu/2026/version-control/
+O5,"JavaScript: The Hard Parts, v3","Course introduction. Use local files for exact issue, sequence and playback.",https://master.dev/courses/javascript-hard-parts-v3/introduction/
+O6,Eloquent JavaScript • fourth edition,"2024 book, table of contents: HTTP and Forms is ch18, Node ch20. Does not define v16 block numbers.",https://eloquentjavascript.net/
+O7,JavaScript: From First Steps to Professional,Alternative beginner sequence; publication date and duration on course details.,https://master.dev/courses/javascript-first-steps/
+O8,Total TypeScript • Pro Essentials,Workshop scope and exercises. Website lessons are not identical units to local files.,https://www.totaltypescript.com/products/typescript-pro-essentials
+O9,TypeScript Handbook • introduction,"Official alternative. Date is for the viewed page, not every linked chapter.",https://www.typescriptlang.org/docs/handbook/intro
+O10,"Introduction to Node.js, v3",Provider’s introduction. Use V for the local edition.,https://master.dev/courses/node-js-v3/introduction/
+O11,Node.js • event loop,Official technical reference for asynchronous runtime behavior.,https://nodejs.org/learn/asynchronous-work/event-loop-timers-and-nexttick
+O12,Testing Fundamentals • course overview,Test environment and setup. V 1051–1079 identifies exact local titles.,https://master.dev/courses/testing/course-overview/
+O13,Playwright: Automated Testing & AI Workflows,Publisher introduction; local V numbers determine selection.,https://master.dev/courses/playwright/introduction/
+O14,Playwright • installation,Quickstart alternative and first browser test.,https://playwright.dev/docs/intro
+O15,GitHub • Quickstart for GitHub Actions,First workflow and run feedback. Use a project CI failure as proof.,https://docs.github.com/actions/get-started/quickstart
+O16,Microsoft Learn • Build continuous integration workflows by using GitHub Actions,Beginner module with workflow debugging and an exercise; assumes some GitHub Actions familiarity.,https://learn.microsoft.com/en-us/training/modules/github-actions-ci/
+O17,Node.js • release schedule,Choose supported LTS rather than following an old course’s runtime literally.,https://nodejs.org/en/about/previous-releases
+O18,Microsoft Learn training FAQ,Cost of training vs optional credentials and other services.,https://learn.microsoft.com/en-us/training/support/faq
+U1,Epic React • professional workshops,"Workshop order, subjects and published lesson units. Folder eight is interviews.",https://www.epicreact.dev/workshops
+U2,React • Quick Start,"Official alternative for components, rendering, events and state.",https://react.dev/learn
+U3,React Router • declarative routing,Client routes and navigation as a focused practice gap.,https://reactrouter.com/start/declarative/routing
+U4,CSS for JavaScript Developers,"Publisher scope. The dated local folder, not this sales page, defines measured content.",https://css-for-js.dev/
+U5,web.dev • Learn CSS,"Alternative lessons on layout, browser rendering and CSS concepts.",https://web.dev/learn/css/
+U6,web.dev • keyboard focus,"Focus order, visible focus and navigation evidence.",https://web.dev/learn/accessibility/focus/
+U7,web.dev • accessible forms,Labels and useful error feedback.,https://web.dev/learn/accessibility/forms/
+U8,Full Stack Open • English index,"Parts 2, 5, 11, 12 and 13 as alternatives for UI, CI, containers and relational DB work.",https://fullstackopen.com/en/
+U9,Full Stack Open • about the course,"Cost, prerequisites and project context.",https://fullstackopen.com/en/about/
+N1,NestJS • Fundamentals,Provider lists 80 videos. Does not certify completeness of the local export.,https://learn.nestjs.com/p/fundamentals
+N2,NestJS • Providers,"Services, registration and dependency injection to fill the missing local bridge.",https://docs.nestjs.com/providers
+N3,NestJS • Modules,"Grouping, exports and dependency boundaries.",https://docs.nestjs.com/modules
+N4,NestJS • Custom providers,Tokens and factory registration for provider boundaries.,https://docs.nestjs.com/fundamentals/custom-providers
+N5,Tom Ray • Master NestJS by Building Real-World Projects,"Project outline, October 2026 update and Basic/Ultimate pricing. Project 3 shortener; project 4 property listings.",https://www.tomray.dev/nestjs-course
+N6,"API Design in Node.js, v5","Express alternative covering REST, type checks, validation, migration and integration tests.",https://master.dev/courses/api-design-nodejs-v5/introduction/
+N7,NestJS • Queues,Bull vs BullMQ; separate integration choices and maintenance status.,https://docs.nestjs.com/techniques/queues
+N8,BullMQ • idempotent jobs,Retries require safe business effects.,https://docs.bullmq.io/patterns/idempotent-jobs
+N9,NestJS • Authentication,Identity implementation reference. Distinguish from resource authorization.,https://docs.nestjs.com/security/authentication
+N10,NestJS • Authorization,Access rules for authenticated actors.,https://docs.nestjs.com/security/authorization
+N11,MDN • Session management,Browser session design and lifecycle. Last modified 24 February 2026.,https://developer.mozilla.org/en-US/docs/Web/Security/Authentication/Session_management
+N12,OWASP • Application Security Verification Standard,"Stable version 5.0.0, defensive requirements and publication date.",https://asvs.owasp.org/
+N13,"Web Security, v2 • introduction","Optional alternative reviewed for secure web development, not assigned as a second course.",https://master.dev/courses/web-security-v2/introduction/
+N14,NestJS • background jobs tutorial,Implementation reference for a durable worker and retries.,https://docs.nestjs.com/tutorials/background-jobs
+B1,Brian Holt • Complete Intro to SQL,"Author’s course materials and full topic list, including query plans and transactions.",https://sql.holt.courses/
+B2,Complete Intro to SQL & PostgreSQL,"Provider duration and publication date. Local duration comes from V, not this player.",https://master.dev/courses/sql/
+B3,Master.dev • Pricing,Displayed individual access rates. Not evidence of an active subscription or a purchase.,https://master.dev/join/
+B4,"PostgreSQL • Part I, Tutorial","Direct SQL, relational concepts, foreign keys and transactions.",https://www.postgresql.org/docs/current/tutorial.html
+B5,Harvard • CS50’s Introduction to Databases with SQL,Broad database curriculum offered as open courseware.,https://cs50.harvard.edu/sql/
+B6,"Use The Index, Luke • annotated contents",Index and query-reading scope; not an introduction to PostgreSQL administration.,https://use-the-index-luke.com/sql/table-of-contents
+B7,PostgreSQL • Using EXPLAIN,"Plan choice depends on query, data and cost. Sequential scanning can be appropriate.",https://www.postgresql.org/docs/current/using-explain.html
+B8,O’Reilly • DDIA first edition,"March 2017 contents: ch3 storage, 5 replication, 6 partitioning, 7 transactions, 8 failures, 9 consistency, 11 streams.",https://www.oreilly.com/library/view/designing-data-intensive/9781491903063/
+B9,Kleppmann and Riccomini • DDIA second edition,"March 2026 release, scope and page count. Use topic names, not old chapter numbers by assumption.",https://martin.kleppmann.com/2026/03/24/designing-data-intensive-applications-2e.html
+D1,Helsinki • Full Stack Open Containers,Current four-chapter container course. See U8 for the part number.,https://courses.mooc.fi/org/uh-cs/courses/full-stack-open-containers
+D2,"Helsinki • Containers, Getting started","Prerequisites: basic Node, Express and React; names core parts 1–5. Not an enrollment requirement just to read.",https://courses.mooc.fi/org/uh-cs/courses/full-stack-open-containers/chapter-1
+D3,Docker Learn • Get started with Docker containers,"Four lessons, listed minutes; concepts, running, persistence, Compose.",https://docs.docker.com/learn/paths/get-started-with-docker-containers/
+D4,Docker Learn • Build and share your own images,"Four lessons, listed minutes; Dockerfile, layers, multistage image and registry.",https://docs.docker.com/learn/paths/build-and-share-your-own-images/
+D5,Docker Learn • What is a container?,Published and verified 21 October 2026. 12 minutes E.,https://docs.docker.com/learn/content/what-is-a-container/
+D6,Docker Learn • Run your first container,Published and verified 21 October 2026. 20 minutes E.,https://docs.docker.com/learn/content/run-your-first-container/
+D7,Docker Learn • Keep data with volumes and bind mounts,Published and verified 21 October 2026. 20 minutes E.,https://docs.docker.com/learn/content/keep-data-with-volumes-and-bind-mounts/
+D8,Docker Learn • Run a multi-container app with Compose,Published and verified 21 October 2026. 25 minutes E.,https://docs.docker.com/learn/content/run-a-multi-container-app-with-compose/
+D9,Docker Learn • Write your first Dockerfile,Published and verified 21 October 2026. 20 minutes E.,https://docs.docker.com/learn/content/write-your-first-dockerfile/
+D10,Docker Learn • How image layers and the build cache work,Published and verified 21 October 2026. 20 minutes E.,https://docs.docker.com/learn/content/how-image-layers-and-the-build-cache-work/
+D11,Docker Learn • Shrink your image with multi-stage builds,Published and verified 21 October 2026. 20 minutes E.,https://docs.docker.com/learn/content/shrink-your-image-with-multi-stage-builds/
+D12,Docker Learn • Share your image on Docker Hub,Published and verified 21 October 2026. 15 minutes E. Use only a permitted registry and non-sensitive build context.,https://docs.docker.com/learn/content/share-your-image-on-docker-hub/
+A1,NeetCode • courses,Current course listings. Published course effort and file durations are different units.,https://neetcode.io/courses
+A2,MIT 6.006 • syllabus,"Algorithms, math and Python prerequisites and diagnostic problem set.",https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/pages/syllabus/
+A3,MIT 6.042J • Mathematics for Computer Science,"Background for proof and discrete-math remediation, not a required extra course.",https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-spring-2015/pages/syllabus/
+A4,"Princeton • Algorithms, 4th edition",Alternative algorithms booksite with code and exercises.,https://algs4.cs.princeton.edu/
+A5,Hello Interview • System Design in a Hurry,"Interview-oriented structure, not the same as operating a working system.",https://www.hellointerview.com/learn/system-design/in-a-hurry/introduction
+A6,MIT 6.5840 • Distributed Systems,"Spring 2026 graduate syllabus, prerequisites and implementation labs.",https://pdos.csail.mit.edu/6.5840/
+A7,Refactoring.Guru • Design Patterns,"Catalog of pattern explanations, an alternative to additional lectures.",https://refactoring.guru/design-patterns
+A8,DDD Crew • Starter Modelling Process,Alternative process for modeling a domain with other people.,https://github.com/ddd-crew/ddd-starter-modelling-process/tree/main
+A9,Amazon Builders’ Library • Making retries safe with idempotent APIs,Why retrying operations requires an explicit model of the intended effect.,https://aws.amazon.com/builders-library/making-retries-safe-with-idempotent-APIs/
+A10,Google SRE • Monitoring Distributed Systems,"Latency, traffic, errors and saturation; operational evidence beyond a dashboard.",https://sre.google/sre-book/monitoring-distributed-systems/
+A11,MIT 6.006 • calendar,"Lecture and problem sequence for heaps, traversal, weighted paths and DP.",https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/pages/calendar/
+PY1,Harvard • CS50P,"Free 10-week course as a reference, not a new whole-course requirement.",https://cs50.harvard.edu/python/
+PY2,CS50P • Week 3,Python exceptions and recovery.,https://cs50.harvard.edu/python/weeks/3/
+PY3,CS50P • Week 4,"Libraries, packages, APIs and JSON.",https://cs50.harvard.edu/python/weeks/4/
+PY4,CS50P • Week 5,"Unit tests, pytest and packages.",https://cs50.harvard.edu/python/weeks/5/
+PY5,CS50P • Week 6,"File I/O, CSV and data handling.",https://cs50.harvard.edu/python/weeks/6/
+PY6,Real Python • Working With Python Virtual Environments,"Standalone environment primer alternative, seven lessons.",https://realpython.com/courses/working-python-virtual-environments/
+PY7,FastAPI • First Steps,Small Python service alternative if the target role needs it.,https://fastapi.tiangolo.com/tutorial/first-steps/
+PY8,FastAPI • Testing,"Test client, integration and pytest.",https://fastapi.tiangolo.com/tutorial/testing/
+PY9,DeepLearning.AI • AI Python for Beginners,Comparison course for basic programming and file/API tasks.,https://www.deeplearning.ai/courses/ai-python-for-beginners
+PY10,edX • CS50P,"Published effort for the entire course, not a measurement of selected weeks.",https://www.edx.org/learn/python/harvard-university-cs50-s-introduction-to-programming-with-python
+I1,AI Hero • AI SDK v6 Crash Course,Explicit workshop and Evalite deprecation notice; now publicly free. This does not prove past ownership.,https://www.aihero.dev/workshops/ai-sdk-v6-crash-course
+I2,Vercel Academy • Builders Guide to the AI SDK,"v7; classification plus urgency, structured extraction, tool use. The framework is not a full prerequisite.",https://vercel.com/academy/ai-sdk
+I3,Vercel Academy • course metadata,Publisher last_updated 11 December 2026 and 16 lessons. No timed course total shown.,https://vercel.com/academy/ai-sdk.md
+I4,Vercel Academy • AI SDK Dev Setup,"Git, Node 22+, pnpm, account and hosted model credit conditions.",https://vercel.com/academy/ai-sdk/ai-sdk-dev-setup
+I5,AI SDK • Node.js quickstart,Server-side SDK setup without adding a separate frontend framework.,https://ai-sdk.dev/docs/getting-started/nodejs
+I6,Zod • basic usage,Parsing runtime input and dealing with schema errors.,https://zod.dev/basics?id=parsing-data
+I7,AI SDK • Generating Structured Data,Schema-constrained model output. Semantic correctness still needs evaluation.,https://ai-sdk.dev/docs/ai-sdk-core/generating-structured-data
+I8,Ollama • Structured Outputs,Local schema mechanism. Capability must be tested on the chosen model.,https://docs.ollama.com/capabilities/structured-outputs
+I9,Ollama • Tool calling,"Local interface reference, not evidence that a specific machine passes the workload.",https://docs.ollama.com/capabilities/tool-calling
+I10,AI SDK • migration from 6.x to 7.0,Compatibility changes; pin versions deliberately.,https://ai-sdk.dev/docs/migration-guides/migration-guide-7-0
+L1,"3Blue1Brown • Transformers, the tech behind LLMs","1 April 2024. Tokens, embeddings and transformer overview.",https://www.3blue1brown.com/lessons/gpt/
+L2,3Blue1Brown • Attention in transformers,7 April 2024. Attention and dot products.,https://www.3blue1brown.com/lessons/attention/
+L3,3Blue1Brown • Dot products and duality,24 August 2016. Vector comparison prerequisites.,https://www.3blue1brown.com/lessons/dot-products/
+L4,3Blue1Brown • Linear transformations and matrices,7 August 2016. Refresh only as needed.,https://www.3blue1brown.com/lessons/linear-transformations/
+L5,DeepLearning.AI • How Transformer LLMs Work,"Short-course alternative, duration, level and update.",https://www.deeplearning.ai/courses/how-transformer-llms-work
+L6,"Google • ML Crash Course, Classification","70-minute estimated module, objectives and prior modules. Not a complete ML pathway.",https://developers.google.com/machine-learning/crash-course/classification
+L7,Google • ML Crash Course prerequisites,"Python, NumPy, pandas and math assumptions.",https://developers.google.com/machine-learning/crash-course/prereqs-and-prework
+L8,Google • classification metrics,Use precision and recall where errors have different costs.,https://developers.google.com/machine-learning/crash-course/classification/accuracy-precision-recall
+T1,Building with the Claude API,"Tool functions and schemas; full-course duration, JSON, Python and API key requirements.",https://academy.claude.com/courses/building-with-the-claude-api
+T2,Tool use with the Messages API,"Short targeted option. The page assumes basic tool use already, and says an API key is needed to run code.",https://academy.claude.com/courses/tool-use-with-the-messages-api
+T3,Messages API • tool-use overview,Separates tool definitions from execution and returned results.,https://platform.claude.com/docs/en/agents-and-tools/tool-use/overview
+T4,Effective context engineering for AI agents,29 September 2025. Context selection and management.,https://www.anthropic.com/research/effective-context-engineering-for-ai-agents
+T5,Demystifying evals for AI agents,"9 January 2026. Multiple trials, pass@k vs pass^k and long-run reliability.",https://www.anthropic.com/research/demystifying-evals-for-ai-agents
+T6,DeepLearning.AI • Evaluating AI Agents,"4 November 2026. Component evaluations, tracing, judge design and calibration; 2 h 41 min E.",https://www.deeplearning.ai/courses/evaluating-ai-agents
+T7,OpenAI • evaluation best practices,"Task-specific tests, comparative grading and continuous evaluation.",https://developers.openai.com/api/docs/guides/evaluation-best-practices
+T8,DeepLearning.AI • Types of Memberships,Free videos vs paid lab and credential access. No assumed subscription.,https://info.deeplearning.ai/knowledge-base/types-of-memberships
+T9,MCP TypeScript SDK • status and versions,The v1 site identifies v1 as maintenance and v2 as stable. Avoid mixing code from incompatible lines.,https://ts.sdk.modelcontextprotocol.io/
+T10,MCP TypeScript SDK v2 • Build your first server,First typed tool and client/server exchange.,https://ts.sdk.modelcontextprotocol.io/v2/get-started/first-server.html
+T11,DeepLearning.AI • MCP course,Alternative server-building course with different language assumptions.,https://www.deeplearning.ai/courses/mcp-build-rich-context-ai-apps-with-anthropic
+T12,DeepLearning.AI • Agentic AI,Alternative general agent-design course; not needed on top of a working loop.,https://www.deeplearning.ai/courses/agentic-ai
+T13,Hugging Face • Agents Course,Free alternative with separate framework exercises and project.,https://huggingface.co/learn/agents-course/en/unit0/introduction
+T14,Master.dev • Applied AI Engineering Fundamentals,"Paid integrated agent, context, RAG and evaluation workshop, scope and release date.",https://master.dev/courses/ai-engineering/
+T15,DeepLearning.AI • multi-agent systems with CrewAI,Specialist comparison only; a multi-agent framework is not the common denominator.,https://www.deeplearning.ai/courses/design-develop-and-deploy-multi-agent-systems-with-crewai
+Z1,DataTalks.Club • LLM Zoomcamp,"Free cohort/self-paced course, advisory API credits and command-line, Python and Docker prerequisites.",https://github.com/DataTalksClub/llm-zoomcamp
+Z2,DataTalks.Club • Curriculum,"2026 module topics, assumptions, out-of-scope topics and typical weekly hours.",https://datatalks.club/docs/courses/llm-zoomcamp/curriculum/
+Z3,DataTalks.Club • What’s new,"Module numbering changed from 2025. Confirmed M2, M4 and M5 for 2026.",https://datatalks.club/docs/courses/llm-zoomcamp/whats-new/
+Z4,DeepLearning.AI • Retrieval Augmented Generation,"Alternative full RAG course, date and length.",https://www.deeplearning.ai/courses/retrieval-augmented-generation
+Z5,DeepLearning.AI • Vector Databases: from Embeddings to Applications,"Shorter specialist comparison, date and length.",https://www.deeplearning.ai/courses/vector-databases-embeddings-applications
+Z6,OpenTelemetry • Node.js,Node tracing and metrics. Last modified 13 December 2026.,https://opentelemetry.io/docs/languages/js/getting-started/nodejs/
+Z7,Full Stack Deep Learning • LLM Bootcamp,Free 2023 videos with an explicit tooling-age caveat.,https://fullstackdeeplearning.com/llm-bootcamp/
+AWS1,AWS • App Runner availability change,Closed to new customers. Existing customers may continue. Recommends ECS Express Mode and specifies underlying resource charges.,https://docs.aws.amazon.com/apprunner/latest/dg/apprunner-availability-change.html
+AWS2,AWS • Amazon ECS Express Mode,"Container image, execution and infrastructure roles, Fargate and load balancer resources.",https://docs.aws.amazon.com/AmazonECS/latest/developerguide/express-service-overview.html
+AWS3,AWS • First Express Mode service using the CLI,"Account, image and permission prerequisites and a first service walkthrough.",https://docs.aws.amazon.com/AmazonECS/latest/developerguide/express-service-getting-started.html
+AWS4,AWS • Updating an Express Mode service,Canary and alarm-based rollback behavior. Verify app data compatibility separately.,https://docs.aws.amazon.com/AmazonECS/latest/developerguide/express-service-update-full.html
+AWS5,AWS • Managing costs with AWS Budgets,Updates may lag. Budget notifications do not replace application-side usage controls.,https://docs.aws.amazon.com/cost-management/latest/userguide/budgets-managing-costs.html
+AWS6,AWS • Express Mode best practices,"Health checks, logging and operational preparation.",https://docs.aws.amazon.com/AmazonECS/latest/developerguide/express-service-best-practices.html
+AWS7,"Deploying Web Applications on AWS, v3",Alternative focused on SPA delivery rather than this containerized API.,https://master.dev/courses/aws-v3/introduction/
+X1,MDN • federated identity,Delegated auth vs identity concepts. Last modified 22 June 2026.,https://developer.mozilla.org/en-US/docs/Web/Security/Authentication/Federated_identity
+X2,GitHub • Webhook best practices,"Event delivery, validation and redelivery guidance.",https://docs.github.com/webhooks/using-webhooks/best-practices-for-using-webhooks
+X3,AWS • Test disaster recovery implementation,Practice recovery rather than relying only on a written plan.,https://docs.aws.amazon.com/wellarchitected/latest/framework/rel13-bp03.html
+X4,"HashiCorp • Get Started, AWS",Infrastructure-as-code alternative for role-specific needs.,https://developer.hashicorp.com/terraform/tutorials/aws-get-started
+X5,Kubernetes • Learn Kubernetes Basics,"Deploy, scale, update and debug; last modified 14 January 2026.",https://kubernetes.io/docs/tutorials/kubernetes-basics/
+J1,OpenAI • What FDE means at OpenAI,"22 October 2026. Field delivery, early adoption and repeatable solutions. Context, not a thirteenth posting.",https://openai.com/index/forward-deployed-engineering-means/
+J2,Y Combinator • How to talk to users,Discovery conversations about current behavior and observing a prototype.,https://www.ycombinator.com/library/Iq-how-to-talk-to-users
+J3,Microsoft Learn • Discover customer needs,Discovery and communication training; platform-specific context.,https://learn.microsoft.com/en-us/training/modules/discover-customer-needs/
+J4,AWS • Delivering and sustaining the value of a generative AI application,Operational value and monitoring beyond a pilot.,https://docs.aws.amazon.com/prescriptive-guidance/latest/gen-ai-lifecycle-operational-excellence/prod-value.html
+J5,DeepLearning.AI • Machine Learning in Production,"Alternative for ML-specific scoping, deployment and value work.",https://www.deeplearning.ai/courses/machine-learning-in-production

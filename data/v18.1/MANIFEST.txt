@@ -1,0 +1,26 @@
+Learning roadmap v18.1 — integrity record
+19 December 2026
+
+SHA-256 of the read-only source archives (not embedded):
+db978cf2266dd5ba960fb70d702ccc0e4aa540f2e7bbfd17478a6fd6828b1c2a  learning-roadmap-v18.zip
+7f1c0efc2878373c383f330d97cc3f2e7842be73dc4bac6315314c61749480cd  learning-roadmap-audit-2026-12-18.zip
+0b03d714952432deebde6f0744f8e25de734bb79dc93f38aa9157620525019da  v16-roadmap-proposal (1).zip
+
+SHA-256 of each package file, excluding this manifest:
+511df9e38d439d0b0d561c5fda52c23e73842ea5393ec6ed48f006211ef4bcaf  README.md
+e595d67ceeff396620b32e460d70ae9fe78ddb078d5b760a86b4d55270a5bd39  audit/COURSES.md
+83ca62d57e7d382a54017bb4c0c01d2114ba0b30b64be8ac53a92c3d66ea2d4c  audit/EMPLOYERS.md
+3b7c6b6f21569858fada219aa08071f09ba419aa6f07d02d29b0db3aae6b26c5  audit/HOURS.md
+16860e12e76093deff6d71f2db5cadd2b42faa706bc1723ec7fdd7866874484c  audit/Learning roadmap v17 - audit evidence and v18 changes.xlsx
+b0bd631feaff29f85095a7f7d5643fcf608da911ad5a6fb428440171af0e947b  audit/REVIEW-v17.md
+6ef71a7a1ed99884bb9ecdf851ab11306ebd3ee6dbc6a2be45d51d60a96106a0  audit/catalog-crosswalk.csv
+d9f62129132300e232f8f491d8bc7a529106f1df20c436c7181077235b451535  audit/phase-crosswalk.csv
+a5551c572687d57190e1fc699f0122414a249d6d2ad9feb279dd2a8c8b7e83a9  audit/sources.csv
+27416ab0a97b20fbb5880434565061c63c336c7feb9d89126080f133ef3a5c82  roadmap/DIFF-v17-to-v18.md
+e76cdd22125ff6c7868dbae2cd0a081e706a264762862caf7c7f0f842c593753  roadmap/DIFF-v18-to-v18.1.md
+22cb90031c3914cdce475b6d233e83b1b0e0329cc5ef6f5b7ea17cf308c02c82  roadmap/EVIDENCE-LOG.md
+a642671e1fd6de888a832bd191653827e3d9f5bc89dac9a0559ad0b96adf7c06  roadmap/ROADMAP-v18.1.md
+546706d8a22638b2948d1a9c64cd4e4e0e2e7f601a66fb49bbd2a86d2c891473  roadmap/algorithm-practice.csv
+3502dd96c935c4a2074688e49055bc38b27f8bca922efdb944004d192105a414  roadmap/eval-starter-v18.1.csv
+ba6f02784237fc3125052ffa679018c8151fa73f959b3539169c9a3d65a07a90  roadmap/field-checks-v18.1.csv
+9766f92bd41bda34bb157f540ce23193f72d23535e690e2a1cdabe937c4ef86f  roadmap/roadmap-v18.1.yaml

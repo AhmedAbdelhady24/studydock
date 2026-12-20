@@ -26,7 +26,7 @@ Each row represents one task within a week, repeating week-level metadata for de
 | `target_hours` | Numeric | Planned target study hours for the week. |
 | `source_anchor` | String | Markdown anchor slug (e.g. `week-01`). |
 | `task_id` | String | Stable task ID unique per plan. |
-| `category` | Enum | One of: `course`, `implementation`, `dsa`, `design`, `quality`, `checkpoint`, `other`. |
+| `category` | Enum | One of: `course`, `implementation`, `dsa`, `design`, `quality`, `checkpoint`, `review`, `other`. |
 | `task_title` | String | Title / category display name. |
 | `description` | String | Full task requirements and instructions. |
 | `required` | Boolean | `true` or `false`. Non-required tasks do not block week completion. |
@@ -51,3 +51,19 @@ Headers: `plan_slug,course_id,course_title,planned_weeks,coverage_kind,target_mi
    - Missing tasks in a re-import are marked `archived_at = NOW()`, not hard-deleted.
 3. **All-or-Nothing Transaction:** Validation runs before any database writes. If any row is invalid, the entire import rolls back and returns row/column diagnostics.
 4. **Preview Gate:** The UI provides an import diff showing New, Updated, Unchanged, and Archived counts before final write confirmation.
+
+## 4. Multi-Track Curriculum Architecture (45-Week Combined Roadmap V2)
+
+StudyDock structures the Product Engineer curriculum into modular, non-colliding plans:
+
+| Plan Track | Plan Slug | Duration | Tasks | Courses | Focus |
+|---|---|---:|---:|---:|---|
+| **CS50x Foundation** | `cs50x-2026-foundation-12-week` | 12 weeks | 101 | 1 | C, Python, SQL, Memory/Pointers, 10 Psets + Final Project |
+| **Product Engineer Core** | `product-engineer-33-week` | 33 weeks | 595 | 20 | TypeScript, React/Next.js, Node/PostgreSQL, System Design, 38 Optional Lessons |
+| **AI / FDE Specialization** | `optional-ai-fde-6-week` | 6 weeks | 42 | 4 | LLM Engineering, LangChain, RAG architectures, FDE deployments |
+
+### V2 Integrated Practice Artifacts
+- **Named DSA Problem Bank**: 66 unique LeetCode problems mapped across 33 core weeks (`named_dsa_problem_registry.csv`) with spaced retrieval revisit intervals (+2, +6, +12 weeks).
+- **Weekly Debugging Drills**: 45 structured drills (`weekly_debugging_drills.csv`) embedded inside quality and coding tasks across all 45 foundation and core weeks.
+- **Applied Design Checkpoints**: 33 core software design pattern checkpoints (`weekly_design_pattern_checkpoints.csv`) + 12 introductory CS50x design thinking checkpoints (`cs50x_design_checkpoints.csv`).
+

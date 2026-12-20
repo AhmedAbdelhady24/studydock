@@ -1,0 +1,5 @@
+plan_slug,course_id,course_title,planned_weeks,coverage_kind,target_min,target_max,target_unit,coverage_note,reference_url
+product-engineer-v3-overlay,product-engineer-v3-overlay-course-extra-dsa-problems,V3 additional DSA problems,core 27-33,count,10,10,problems,PLANNED TARGET: 10 additional distinct problems (gap fillers) on top of the 66 in the original registry. Not completion. URLs use standard slugs and were not fetched during the audit.,
+product-engineer-v3-overlay,product-engineer-v3-overlay-course-design-docs-and-adrs,V3 design docs and ADRs,Phases 4-9,count,5,5,documents,"PLANNED TARGET: 2 ADRs + 3 design docs. Written documents, not video. Completion is your own evidence.",
+product-engineer-v3-overlay,product-engineer-v3-overlay-course-pull-request-practice,V3 pull-request practice,core 13-33,count,20,40,pull requests,PLANNED TARGET: roughly one PR per implementation task from core Week 13. Count is a planning aspiration; not measured.,
+product-engineer-v3-overlay,product-engineer-v3-overlay-course-buffer-weeks,V3 buffer weeks,B1-B3,count,0,3,weeks,"Weeks used, not weeks required. Using fewer is fine.",

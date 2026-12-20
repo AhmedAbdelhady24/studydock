@@ -1,0 +1,13 @@
+foundation_week,global_week,week_id,existing_design_task_id,checkpoint_title,practice_and_evidence,status,evidence_link
+1,1,cs50x-2026-foundation-12-week-w01,cs50x-2026-foundation-12-week-w01-t05,Abstraction,Describe two Scratch blocks with single responsibilities; remove duplicated actions.,not_started,
+2,2,cs50x-2026-foundation-12-week-w02,cs50x-2026-foundation-12-week-w02-t04,Pure functions,Split C input handling from calculation in an independent toy exercise.,not_started,
+3,3,cs50x-2026-foundation-12-week-w03,cs50x-2026-foundation-12-week-w03-t04,Single responsibility,Extract one string-processing helper and articulate its invariant.,not_started,
+4,4,cs50x-2026-foundation-12-week-w04,cs50x-2026-foundation-12-week-w04-t04,Invariant-driven design,"Explain invariant, precondition, and termination for a toy search/sort routine.",not_started,
+5,5,cs50x-2026-foundation-12-week-w05,cs50x-2026-foundation-12-week-w05-t04,Ownership and resource lifecycle,Draw heap vs stack diagram for your own practice program; free acquired resources.,not_started,
+6,6,cs50x-2026-foundation-12-week-w06,cs50x-2026-foundation-12-week-w06-t04,Interface / Abstract data type,"Explain the contract and tradeoff of a hash-table interface, no extra implementation required.",not_started,
+7,7,cs50x-2026-foundation-12-week-w07,cs50x-2026-foundation-12-week-w07-t04,Module boundaries,Organize a separate toy Python script into small functions and input/output layer.,not_started,
+8,8,cs50x-2026-foundation-12-week-w08,cs50x-2026-foundation-12-week-w08-t04,Data modeling,Describe constraints and relationships for a small independent schema.,not_started,
+9,9,cs50x-2026-foundation-12-week-w09,cs50x-2026-foundation-12-week-w09-t04,Separation of concerns,"Keep demo page structure, CSS, and JavaScript events separate.",not_started,
+10,10,cs50x-2026-foundation-12-week-w10,cs50x-2026-foundation-12-week-w10-t04,Controller/service separation,Explain Flask request parsing vs domain decision in a toy app.,not_started,
+11,11,cs50x-2026-foundation-12-week-w11,cs50x-2026-foundation-12-week-w11-t05,Tradeoff document,"Write a short independent final project decision record, scoped to your chosen project.",not_started,
+12,12,cs50x-2026-foundation-12-week-w12,cs50x-2026-foundation-12-week-w12-t07,Architecture explanation,Explain one design tradeoff and a possible simpler alternative in final README.,not_started,

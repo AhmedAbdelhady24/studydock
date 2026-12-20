@@ -1,0 +1,13 @@
+week,topic,video_hours_estimated,coding_and_pset_hours_estimated,review_and_admin_hours_estimated,total_hours_estimated,target_hours,has_measured_cs50_video_durations,workload_status
+1,Scratch and computational thinking,2.5,8,3.5,14.0,16,false,"Estimated only, may exceed 16h based on problem-set difficulty"
+2,C fundamentals,3,9,3,15,16,false,"Estimated only, may exceed 16h based on problem-set difficulty"
+3,Arrays and strings,3,9.5,2.5,15.0,16,false,"Estimated only, may exceed 16h based on problem-set difficulty"
+4,Algorithms and recursion,3,10,2,15,16,false,"Estimated only, may exceed 16h based on problem-set difficulty"
+5,Memory and pointers,3,10,2,15,16,false,"Estimated only, may exceed 16h based on problem-set difficulty"
+6,Data structures in C,3,10,2,15,16,false,"Estimated only, may exceed 16h based on problem-set difficulty"
+7,Python and problem decomposition,3,9.5,2.5,15.0,16,false,"Estimated only, may exceed 16h based on problem-set difficulty"
+8,SQL and relational data,3,9,3,15,16,false,"Estimated only, may exceed 16h based on problem-set difficulty"
+9,"HTML, CSS, JavaScript",3,9,3,15,16,false,"Estimated only, may exceed 16h based on problem-set difficulty"
+10,Flask and web applications,3,9.5,2.5,15.0,16,false,"Estimated only, may exceed 16h based on problem-set difficulty"
+11,"AI lecture, course wrap-up and final project design",3,10,2,15,16,false,"Estimated only, may exceed 16h based on problem-set difficulty"
+12,"Final project, demonstration and certificate",0,13.5,2.5,16.0,16,false,"Estimated only, may exceed 16h based on problem-set difficulty"

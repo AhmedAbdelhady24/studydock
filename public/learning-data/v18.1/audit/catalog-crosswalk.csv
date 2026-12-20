@@ -1,0 +1,1417 @@
+﻿source_csv_row,course,folder,file_number,local_title,seconds_M,hours_M_rounded,v16_phase,v17_interpretation,v18_disposition
+2,CSS for JS,Introduction,2,intro-welcome,432.77,0.12021389,P16,Unassigned,App pool
+3,CSS for JS,Module 0 Fundamentals Recap,8,combinators,163.43,0.04539722,P16,S2,App pool
+4,CSS for JS,Module 0 Fundamentals Recap,11,selector-exercise-solution,392.68,0.10907778,P16,S2,App pool
+5,CSS for JS,Module 0 Fundamentals Recap,13,color-formats.mp4,485.65,0.13490278,P16,S2,App pool
+6,CSS for JS,Module 0 Fundamentals Recap,17,debugging,471.85,0.13106944,P16,S2,App pool
+7,CSS for JS,Module 1 Rendering Logic I,2,inheritance,120.45,0.03345833,P17,S2,App pool
+8,CSS for JS,Module 1 Rendering Logic I,6,box-model-devtools,148.25,0.04118056,P17,S2,App pool
+9,CSS for JS,Module 1 Rendering Logic I,7,box-sizing,173.29,0.04813611,P17,S2,App pool
+10,CSS for JS,Module 1 Rendering Logic I,16,01-05-padding-units,227.48,0.06318889,P17,S2,App pool
+11,CSS for JS,Module 1 Rendering Logic I,30,margin-exercise-1,111.38,0.03093889,P17,S2,App pool
+12,CSS for JS,Module 1 Rendering Logic I,31,margin-exercise-3,210.67,0.05851944,P17,S2,App pool
+13,CSS for JS,Module 1 Rendering Logic I,34,width-algorithm,183.17,0.05088056,P17,S2,App pool
+14,CSS for JS,Module 1 Rendering Logic I,35,01-10-max-width-wrapper-refilm.mp4,167.32,0.04647778,P17,S2,App pool
+15,CSS for JS,Module 1 Rendering Logic I,36,01-10-width-exercise-solution,118.38,0.03288333,P17,S2,App pool
+16,CSS for JS,Module 1 Rendering Logic I,42,margin-collapse,117.78,0.03271667,P17,S2,App pool
+17,CSS for JS,Module 1 Rendering Logic I,75,module-1-workshop,1629.85,0.45273611,P17,S2,App pool
+18,CSS for JS,Module 10 Bonus Content,2,bonus-figma,585.04,0.16251111,P29,S4,Depth
+19,CSS for JS,Module 10 Bonus Content,4,react-workshop,789.65,0.21934722,P29,S4,Depth
+20,CSS for JS,Module 11 Video Archive,2,video-archive-13.mp4,265.34,0.07370556,P32,S4,Depth
+21,CSS for JS,Module 11 Video Archive,4,video-archive-011-floating-tooltip,750.68,0.20852222,P32,S4,Depth
+22,CSS for JS,Module 11 Video Archive,6,video-archive-11,791.27,0.21979722,P32,S4,Depth
+23,CSS for JS,Module 11 Video Archive,8,video-archive-010.mp4,398.38,0.11066111,P32,S4,Depth
+24,CSS for JS,Module 11 Video Archive,10,video-archive-009.mp4,1250.07,0.34724167,P32,S4,Depth
+25,CSS for JS,Module 11 Video Archive,12,video-archive-008.mp4,476.18,0.13227222,P32,S4,Depth
+26,CSS for JS,Module 11 Video Archive,14,video-archive-007.mp4,583.45,0.16206944,P32,S4,Depth
+27,CSS for JS,Module 11 Video Archive,16,video-archive-006.mp4,623.15,0.17309722,P32,S4,Depth
+28,CSS for JS,Module 11 Video Archive,18,video-archive-5-youtube-sidebar.mp4,2190.63,0.60850833,P32,S4,Depth
+29,CSS for JS,Module 11 Video Archive,20,office-hours-005-matchen,2751.21,0.76422500,P32,S4,Depth
+30,CSS for JS,Module 11 Video Archive,22,office-hours-004.mp4,301.78,0.08382778,P32,S4,Depth
+31,CSS for JS,Module 11 Video Archive,24,office-hours-03.mp4,551.98,0.15332778,P32,S4,Depth
+32,CSS for JS,Module 11 Video Archive,26,office-hours-002.mp4,722.90,0.20080556,P32,S4,Depth
+33,CSS for JS,Module 2 Rendering Logic II,25,containing-block-exercise-1,178.71,0.04964167,P18,S2,App pool
+34,CSS for JS,Module 2 Rendering Logic II,26,02-06-tooltip-exercise-reshoot.mp4,388.44,0.10790000,P18,S2,App pool
+35,CSS for JS,Module 2 Rendering Logic II,28,stacking-contexts-intro-fixed,248.64,0.06906667,P18,S2,App pool
+36,CSS for JS,Module 2 Rendering Logic II,3,absolute-sizes.mp4,357.33,0.09925833,P18,S2,App pool
+37,CSS for JS,Module 2 Rendering Logic II,31,02-10-portals-revised.mp4,808.34,0.22453889,P18,S2,App pool
+38,CSS for JS,Module 2 Rendering Logic II,33,02-13-ex-solution.mp4,170.94,0.04748333,P18,S2,App pool
+39,CSS for JS,Module 2 Rendering Logic II,39,sticky-exercise-solution-1.mp4,255.57,0.07099167,P18,S2,App pool
+40,CSS for JS,Module 2 Rendering Logic II,40,sticky-exercise-solution-2.mp4,115.37,0.03204722,P18,S2,App pool
+41,CSS for JS,Module 2 Rendering Logic II,43,hidden-content-accessibility,372.44,0.10345556,P18,S2,App pool
+42,CSS for JS,Module 2 Rendering Logic II,45,module-2-workshop-brief.mp4,191.44,0.05317778,P18,S2,App pool
+43,CSS for JS,Module 2 Rendering Logic II,47,module-2-workshop-solution-1.mp4,111.87,0.03107500,P18,S2,App pool
+44,CSS for JS,Module 2 Rendering Logic II,48,module-2-workshop-solution-2,449.94,0.12498333,P18,S2,App pool
+45,CSS for JS,Module 2 Rendering Logic II,49,module-2-workshop-solution-3,351.04,0.09751111,P18,S2,App pool
+46,CSS for JS,Module 2 Rendering Logic II,5,02-02-absolute-centering.mp4,144.57,0.04015833,P18,S2,App pool
+47,CSS for JS,Module 2 Rendering Logic II,50,module-2-workshop-solution-4,273.21,0.07589167,P18,S2,App pool
+48,CSS for JS,Module 2 Rendering Logic II,52,video-archive-14-scrollburglar.mp4,469.67,0.13046389,P18,S2,App pool
+49,CSS for JS,Module 3 Modern Component Architecture,10,03-06-exercise-1,206.93,0.05748056,P23,S4,Depth
+50,CSS for JS,Module 3 Modern Component Architecture,11,03-06-exercise-2,357.95,0.09943056,P23,S4,Depth
+51,CSS for JS,Module 3 Modern Component Architecture,12,03-06-exercise-3,215.04,0.05973333,P23,S4,Depth
+52,CSS for JS,Module 3 Modern Component Architecture,14,03-07-my-global-styles,460.27,0.12785278,P23,S4,Depth
+53,CSS for JS,Module 3 Modern Component Architecture,16,03-08-dynamic-styles,532.67,0.14796389,P23,S4,Depth
+54,CSS for JS,Module 3 Modern Component Architecture,18,03-09-ex1,307.41,0.08539167,P23,S4,Depth
+55,CSS for JS,Module 3 Modern Component Architecture,19,03-09-ex2,272.98,0.07582778,P23,S4,Depth
+56,CSS for JS,Module 3 Modern Component Architecture,2,03-01-intro,617.58,0.17155000,P23,S4,Depth
+57,CSS for JS,Module 3 Modern Component Architecture,21,03-10-css-specialty,235.01,0.06528056,P23,S4,Depth
+58,CSS for JS,Module 3 Modern Component Architecture,22,03-10-component-libraries-third-party,292.18,0.08116111,P23,S4,Depth
+59,CSS for JS,Module 3 Modern Component Architecture,24,03-11-breadcrumbs,711.17,0.19754722,P23,S4,Depth
+60,CSS for JS,Module 3 Modern Component Architecture,26,03-12-button-brief,161.41,0.04483611,P23,S4,Depth
+61,CSS for JS,Module 3 Modern Component Architecture,27,03-12-button-solution,984.87,0.27357500,P23,S4,Depth
+62,CSS for JS,Module 3 Modern Component Architecture,29,03-13-link-button,276.44,0.07678889,P23,S4,Depth
+63,CSS for JS,Module 3 Modern Component Architecture,3,03-01-styled-components,844.37,0.23454722,P23,S4,Depth
+64,CSS for JS,Module 3 Modern Component Architecture,32,03-15-source-of-styles-brief,235.31,0.06536389,P23,S4,Depth
+65,CSS for JS,Module 3 Modern Component Architecture,33,03-15-source-of-styles-solution,395.13,0.10975833,P23,S4,Depth
+66,CSS for JS,Module 3 Modern Component Architecture,36,03-workshop-brief,333.97,0.09276944,P23,S4,Depth
+67,CSS for JS,Module 3 Modern Component Architecture,38,03-workshop-progress-solution,1223.15,0.33976389,P23,S4,Depth
+68,CSS for JS,Module 3 Modern Component Architecture,40,03-workshop-select-solution,1544.68,0.42907778,P23,S4,Depth
+69,CSS for JS,Module 3 Modern Component Architecture,42,03-workshop-IconInput-solution,1453.74,0.40381667,P23,S4,Depth
+70,CSS for JS,Module 3 Modern Component Architecture,6,03-03-styled-components-worked-example,857.51,0.23819722,P23,S4,Depth
+71,CSS for JS,Module 4 Flexbox,4,04-02-cardinality,392.34,0.10898333,P19,S2,App pool
+72,CSS for JS,Module 4 Flexbox,5,04-02-ex1-solutions,79.94,0.02220556,P19,S2,App pool
+73,CSS for JS,Module 4 Flexbox,6,04-02-ex2-solution,227.78,0.06327222,P19,S2,App pool
+74,CSS for JS,Module 4 Flexbox,7,04-02-solution-3,242.71,0.06741944,P19,S2,App pool
+75,CSS for JS,Module 4 Flexbox,9,04-03-align-center-pseudo-exercise,250.88,0.06968889,P19,S2,App pool
+76,CSS for JS,Module 4 Flexbox,10,04-03-exercise-solution,163.97,0.04554722,P19,S2,App pool
+77,CSS for JS,Module 4 Flexbox,12,04-04-grow-shrink-basis,515.82,0.14328333,P19,S2,App pool
+78,CSS for JS,Module 4 Flexbox,13,04-04-ex1-solution,92.95,0.02581944,P19,S2,App pool
+79,CSS for JS,Module 4 Flexbox,15,04-05-flex-shorthand,310.68,0.08630000,P19,S2,App pool
+80,CSS for JS,Module 4 Flexbox,16,04-05-ex1-solution,156.25,0.04340278,P19,S2,App pool
+81,CSS for JS,Module 4 Flexbox,18,04-06-ex1-solution,52.05,0.01445833,P19,S2,App pool
+82,CSS for JS,Module 4 Flexbox,19,04-constraints-ex2-solution,493.57,0.13710278,P19,S2,App pool
+83,CSS for JS,Module 4 Flexbox,2,04-01-hello-flex,324.05,0.09001389,P19,S2,App pool
+84,CSS for JS,Module 4 Flexbox,21,04-07-shorthand-gotcha,156.05,0.04334722,P19,S2,App pool
+85,CSS for JS,Module 4 Flexbox,23,04-08-wrap-intro,188.05,0.05223611,P19,S2,App pool
+86,CSS for JS,Module 4 Flexbox,24,04-08-wrapping-content-vs-items,133.03,0.03695278,P19,S2,App pool
+87,CSS for JS,Module 4 Flexbox,25,04-08-ex1-solution,109.65,0.03045833,P19,S2,App pool
+88,CSS for JS,Module 4 Flexbox,27,04-09-gap,282.24,0.07840000,P19,S2,App pool
+89,CSS for JS,Module 4 Flexbox,28,04-09-ex1-solution,85.14,0.02365000,P19,S2,App pool
+90,CSS for JS,Module 4 Flexbox,29,04-09-ex2-solution,325.25,0.09034722,P19,S2,App pool
+91,CSS for JS,Module 4 Flexbox,31,04-10-ex1-solution,212.44,0.05901111,P19,S2,App pool
+92,CSS for JS,Module 4 Flexbox,33,04-12-ex1-solution,331.58,0.09210556,P19,S2,App pool
+93,CSS for JS,Module 4 Flexbox,35,04-13-holy-grail,209.28,0.05813333,P19,S2,App pool
+94,CSS for JS,Module 4 Flexbox,36,04-13-sticky-troubleshooting,126.55,0.03515278,P19,S2,App pool
+95,CSS for JS,Module 4 Flexbox,37,04-13-overstuffed,69.01,0.01916944,P19,S2,App pool
+96,CSS for JS,Module 4 Flexbox,39,04-workshop-housekeeping,162.24,0.04506667,P19,S2,App pool
+97,CSS for JS,Module 4 Flexbox,41,04-workshop-ex1-solution,439.94,0.12220556,P19,S2,App pool
+98,CSS for JS,Module 4 Flexbox,42,04-workshop-ex2-solution,421.03,0.11695278,P19,S2,App pool
+99,CSS for JS,Module 4 Flexbox,43,04-workshop-ex3-solution,520.09,0.14446944,P19,S2,App pool
+100,CSS for JS,Module 4 Flexbox,44,04-workshop-ex4-solution,542.34,0.15065000,P19,S2,App pool
+101,CSS for JS,Module 4 Flexbox,45,04-workshop-ex5-solution,611.73,0.16992500,P19,S2,App pool
+102,CSS for JS,Module 5 Responsive and Behavioural CSS,6,05-04-ex1-solution.mp4,220.25,0.06118056,P21,S2,App pool
+103,CSS for JS,Module 5 Responsive and Behavioural CSS,7,05-05-modal-exercise.mp4,504.23,0.14006389,P21,S2,App pool
+104,CSS for JS,Module 5 Responsive and Behavioural CSS,8,05-05-accessible-modals.mp4,550.85,0.15301389,P21,S2,App pool
+105,CSS for JS,Module 5 Responsive and Behavioural CSS,12,05-07-css-variables-solution.mp4,216.34,0.06009444,P21,S2,App pool
+106,CSS for JS,Module 5 Responsive and Behavioural CSS,14,05-08-ex1-solution.mp4,296.21,0.08228056,P21,S2,App pool
+107,CSS for JS,Module 5 Responsive and Behavioural CSS,15,05-08-ex2-solution.mp4,312.57,0.08682500,P21,S2,App pool
+108,CSS for JS,Module 5 Responsive and Behavioural CSS,17,05-art-project.mp4,736.32,0.20453333,P21,S2,App pool
+109,CSS for JS,Module 5 Responsive and Behavioural CSS,20,05-11-exercise-solution.mp4,415.98,0.11555000,P21,S2,App pool
+110,CSS for JS,Module 5 Responsive and Behavioural CSS,22,05-13-scrollburglars-01-final.mp4,326.57,0.09071389,P21,S2,App pool
+111,CSS for JS,Module 5 Responsive and Behavioural CSS,23,05-13-scrollburglars-02.mp4,515.54,0.14320556,P21,S2,App pool
+112,CSS for JS,Module 5 Responsive and Behavioural CSS,24,05-13-scrollburglar-03-solution.mp4,488.23,0.13561944,P21,S2,App pool
+113,CSS for JS,Module 5 Responsive and Behavioural CSS,25,05-13-scrollburglars-3-extras.mp4,608.23,0.16895278,P21,S2,App pool
+114,CSS for JS,Module 5 Responsive and Behavioural CSS,29,05-16-fluid-typography-ex1-solution.mp4,116.05,0.03223611,P21,S2,App pool
+115,CSS for JS,Module 5 Responsive and Behavioural CSS,30,05-16-fluid-gap-ex2-solution.mp4,121.34,0.03370556,P21,S2,App pool
+116,CSS for JS,Module 5 Responsive and Behavioural CSS,32,05-14-fluid-vs-responsive.mp4,636.14,0.17670556,P21,S2,App pool
+117,CSS for JS,Module 5 Responsive and Behavioural CSS,35,05-workshop-part1-solution.mp4,584.04,0.16223333,P21,S2,App pool
+118,CSS for JS,Module 5 Responsive and Behavioural CSS,36,05-workshop-part2-solution.mp4,907.18,0.25199444,P21,S2,App pool
+119,CSS for JS,Module 5 Responsive and Behavioural CSS,37,05-workshop-03-solution.mp4,837.57,0.23265833,P21,S2,App pool
+120,CSS for JS,Module 5 Responsive and Behavioural CSS,38,05-workshop-04-solution.mp4,863.62,0.23989444,P21,S2,App pool
+121,CSS for JS,Module 5 Responsive and Behavioural CSS,39,05-workshop-ex5-solution.mp4,641.04,0.17806667,P21,S2,App pool
+122,CSS for JS,Module 5 Responsive and Behavioural CSS,40,05-workshop-ex6-solution-fix.mp4,532.48,0.14791111,P21,S2,App pool
+123,CSS for JS,Module 6 Typography and Images,4,06-03-ex-solution.mp4,145.04,0.04028889,P26,S4,Depth
+124,CSS for JS,Module 6 Typography and Images,6,06-04-solution.mp4,455.44,0.12651111,P26,S4,Depth
+125,CSS for JS,Module 6 Typography and Images,8,06-05-masonry-layout-intro.mp4,266.71,0.07408611,P26,S4,Depth
+126,CSS for JS,Module 6 Typography and Images,14,06-10-stealing-google-fonts.mp4,364.97,0.10138056,P26,S4,Depth
+127,CSS for JS,Module 6 Typography and Images,16,06-11-google-fonts.mp4,237.12,0.06586667,P26,S4,Depth
+128,CSS for JS,Module 6 Typography and Images,17,06-11-variable-fonts-ex-solution.mp4,485.27,0.13479722,P26,S4,Depth
+129,CSS for JS,Module 6 Typography and Images,21,06-14-object-fit-demo.mp4,269.97,0.07499167,P26,S4,Depth
+130,CSS for JS,Module 6 Typography and Images,22,06-14-ex-solution.mp4,136.53,0.03792500,P26,S4,Depth
+131,CSS for JS,Module 6 Typography and Images,24,06-15-flexbox-interactions.mp4,414.44,0.11512222,P26,S4,Depth
+132,CSS for JS,Module 6 Typography and Images,25,06-15-ex-solution.mp4,226.77,0.06299167,P26,S4,Depth
+133,CSS for JS,Module 6 Typography and Images,31,06-workshop-solution-01.mp4,332.74,0.09242778,P26,S4,Depth
+134,CSS for JS,Module 6 Typography and Images,32,06-workshop-solution-02.mp4,564.44,0.15678889,P26,S4,Depth
+135,CSS for JS,Module 6 Typography and Images,33,06-workshop-solution-3.mp4,270.49,0.07513611,P26,S4,Depth
+136,CSS for JS,Module 6 Typography and Images,34,06-workshop-solution-04.mp4,414.49,0.11513611,P26,S4,Depth
+137,CSS for JS,Module 7 CSS Grid,29,07-04-grid-devtools.mp4,226.99,0.06305278,P24,S4,Depth
+138,CSS for JS,Module 7 CSS Grid,31,07-05-ex1-solution.mp4,329.58,0.09155000,P24,S4,Depth
+139,CSS for JS,Module 7 CSS Grid,32,07-05-ex2-solution.mp4,272.45,0.07568056,P24,S4,Depth
+140,CSS for JS,Module 7 CSS Grid,34,07-06-when-to-use-each.mp4,307.84,0.08551111,P24,S4,Depth
+141,CSS for JS,Module 7 CSS Grid,35,07-06-ex1-solution.mp4,142.97,0.03971389,P24,S4,Depth
+142,CSS for JS,Module 7 CSS Grid,36,07-06-ex2-solution.mp4,313.54,0.08709444,P24,S4,Depth
+143,CSS for JS,Module 7 CSS Grid,38,07-06-grid-areas.mp4,215.74,0.05992778,P24,S4,Depth
+144,CSS for JS,Module 7 CSS Grid,39,07-06-ex-solution.mp4,324.27,0.09007500,P24,S4,Depth
+145,CSS for JS,Module 7 CSS Grid,41,07-07-tracks-and-lines.mp4,494.14,0.13726111,P24,S4,Depth
+146,CSS for JS,Module 7 CSS Grid,43,07-08-ex-solution.mp4,426.07,0.11835278,P24,S4,Depth
+147,CSS for JS,Module 7 CSS Grid,49,07-11-sticky-grids.mp4,715.48,0.19874444,P24,S4,Depth
+148,CSS for JS,Module 7 CSS Grid,54,07-workshop-intro.mp4,105.34,0.02926111,P24,S4,Depth
+149,CSS for JS,Module 7 CSS Grid,56,07-workshop-ex1-solution.mp4,1072.51,0.29791944,P24,S4,Depth
+150,CSS for JS,Module 7 CSS Grid,57,07-workshop-ex2-part1.mp4,389.57,0.10821389,P24,S4,Depth
+151,CSS for JS,Module 7 CSS Grid,58,07-workshop-ex2-part2.mp4,293.12,0.08142222,P24,S4,Depth
+152,CSS for JS,Module 7 CSS Grid,59,07-workshop-ex2-part3.mp4,266.81,0.07411389,P24,S4,Depth
+153,CSS for JS,Module 7 CSS Grid,60,07-workshop-ex2-aside.mp4,223.70,0.06213889,P24,S4,Depth
+154,CSS for JS,Module 7 CSS Grid,61,07-workshop-ex3-solution.mp4,1092.31,0.30341944,P24,S4,Depth
+155,CSS for JS,Module 7 CSS Grid,62,07-workshop-ex4-solution.mp4,676.27,0.18785278,P24,S4,Depth
+156,CSS for JS,Module 7 CSS Grid,63,07-workshop-ex5-solution.mp4,573.85,0.15940278,P24,S4,Depth
+157,CSS for JS,Module 8 Animations,3,08-01-ex1-solution.mp4,254.93,0.07081389,P27,S4,Depth
+158,CSS for JS,Module 8 Animations,5,08-02-doom-flicker.mp4,275.54,0.07653889,P27,S4,Depth
+159,CSS for JS,Module 8 Animations,6,08-02-ex1-solution.mp4,138.18,0.03838333,P27,S4,Depth
+160,CSS for JS,Module 8 Animations,7,08-02-ex-2.mp4,162.84,0.04523333,P27,S4,Depth
+161,CSS for JS,Module 8 Animations,13,08-05-ex1-solution.mp4,302.58,0.08405000,P27,S4,Depth
+162,CSS for JS,Module 8 Animations,14,08-05-ex2-solution.mp4,340.05,0.09445833,P27,S4,Depth
+163,CSS for JS,Module 8 Animations,18,08-10-ex-solutioon.mp4,547.48,0.15207778,P27,S4,Depth
+164,CSS for JS,Module 8 Animations,21,08-12-solution,260.91,0.07247500,P27,S4,Depth
+165,CSS for JS,Module 8 Animations,24,08-12-flippable-card,338.99,0.09416389,P27,S4,Depth
+166,CSS for JS,Module 8 Animations,25,08-14-ex-solution.mp4,876.65,0.24351389,P27,S4,Depth
+167,CSS for JS,Module 8 Animations,30,mod8-workshop-ex1-solution.mp4,816.17,0.22671389,P27,S4,Depth
+168,CSS for JS,Module 8 Animations,31,mod8-workshop-ex1-solution-bonus.mp4,209.15,0.05809722,P27,S4,Depth
+169,CSS for JS,Module 8 Animations,32,mod8-workshop-ex2-solution.mp4,549.85,0.15273611,P27,S4,Depth
+170,CSS for JS,Module 9 Little Big Details,5,09-01-blur-glow-trick.mp4,267.29,0.07424722,P28,S4,Depth
+171,CSS for JS,Module 9 Little Big Details,16,09-02-03-ex1-solution.mp4,120.47,0.03346389,P28,S4,Depth
+172,CSS for JS,Module 9 Little Big Details,17,09-03-ex2-solution.mp4,482.84,0.13412222,P28,S4,Depth
+173,CSS for JS,Module 9 Little Big Details,21,09-05-ex-solution.mp4,580.14,0.16115000,P28,S4,Depth
+174,CSS for JS,Module 9 Little Big Details,30,09-04-easing-gradient-ex-solution.mp4,494.33,0.13731389,P28,S4,Depth
+175,CSS for JS,Module 9 Little Big Details,31,09-04-easing-gradient-ex2-real-solution.mp4,445.74,0.12381667,P28,S4,Depth
+176,CSS for JS,Module 9 Little Big Details,32,09-05-05-ex3-solution.mp4,409.77,0.11382500,P28,S4,Depth
+177,CSS for JS,Module 9 Little Big Details,37,09-08-clip-path-polygon.mp4,244.01,0.06778056,P28,S4,Depth
+178,CSS for JS,Module 9 Little Big Details,42,09-10-ex1-solution.mp4,319.08,0.08863333,P28,S4,Depth
+179,CSS for JS,Module 9 Little Big Details,43,09-10-ex2-solution.mp4,430.14,0.11948333,P28,S4,Depth
+180,CSS for JS,Module 9 Little Big Details,45,09-09-optical-alignment.mp4,378.54,0.10515000,P28,S4,Depth
+181,CSS for JS,Module 9 Little Big Details,49,09-10-02-scroll-snapping-solution.mp4,152.23,0.04228611,P28,S4,Depth
+373,Epic React v2,1 React Fundamentals,1,Intro _ Epic React by Kent C. Dodds,128.89,0.03580278,P16,S2,App pool
+374,Epic React v2,1 React Fundamentals,2,Hello World in JS _ Epic React by Kent C. Dodds,19.51,0.00541944,P16,S2,App pool
+375,Epic React v2,1 React Fundamentals,3,Hello World in JS _ Epic React by Kent C. Dodds (1),294.20,0.08172222,P16,S2,App pool
+376,Epic React v2,1 React Fundamentals,4,Generate the Root Node _ Epic React by Kent C. Dodds,16.32,0.00453333,P16,S2,App pool
+377,Epic React v2,1 React Fundamentals,5,Generate the Root Node _ Epic React by Kent C. Dodds (1),132.10,0.03669444,P16,S2,App pool
+378,Epic React v2,1 React Fundamentals,6,Dad Joke Break _ Epic React by Kent C. Dodds,25.89,0.00719167,P16,S2,App pool
+379,Epic React v2,1 React Fundamentals,7,Intro to Raw React APIs _ Epic React by Kent C. Dodds,185.67,0.05157500,P16,S2,App pool
+380,Epic React v2,1 React Fundamentals,8,Create React Elements _ Epic React by Kent C. Dodds,55.17,0.01532500,P16,S2,App pool
+381,Epic React v2,1 React Fundamentals,9,Create React Elements _ Epic React by Kent C. Dodds (1),184.41,0.05122500,P16,S2,App pool
+382,Epic React v2,1 React Fundamentals,10,Nesting Elements _ Epic React by Kent C. Dodds,24.24,0.00673333,P16,S2,App pool
+383,Epic React v2,1 React Fundamentals,11,Nesting Elements _ Epic React by Kent C. Dodds (1),211.30,0.05869444,P16,S2,App pool
+384,Epic React v2,1 React Fundamentals,12,Deep Nesting Elements _ Epic React by Kent C. Dodds,29.91,0.00830833,P16,S2,App pool
+385,Epic React v2,1 React Fundamentals,13,Deep Nesting Elements _ Epic React by Kent C. Dodds (1),77.39,0.02149722,P16,S2,App pool
+386,Epic React v2,1 React Fundamentals,14,Dad Joke Break Raw React APIs _ Epic React by Kent C. Dodds,26.49,0.00735833,P16,S2,App pool
+387,Epic React v2,1 React Fundamentals,15,Intro to Using JSX _ Epic React by Kent C. Dodds,168.74,0.04687222,P16,S2,App pool
+388,Epic React v2,1 React Fundamentals,16,Compiling JSX _ Epic React by Kent C. Dodds,67.43,0.01873056,P16,S2,App pool
+389,Epic React v2,1 React Fundamentals,17,Compiling JSX _ Epic React by Kent C. Dodds (1),291.18,0.08088333,P16,S2,App pool
+390,Epic React v2,1 React Fundamentals,18,Interpolation _ Epic React by Kent C. Dodds,212.28,0.05896667,P16,S2,App pool
+391,Epic React v2,1 React Fundamentals,19,Interpolation _ Epic React by Kent C. Dodds (1),266.40,0.07400000,P16,S2,App pool
+392,Epic React v2,1 React Fundamentals,20,Spread props _ Epic React by Kent C. Dodds,82.29,0.02285833,P16,S2,App pool
+393,Epic React v2,1 React Fundamentals,21,Spread props _ Epic React by Kent C. Dodds (1),268.79,0.07466389,P16,S2,App pool
+394,Epic React v2,1 React Fundamentals,22,Nesting JSX _ Epic React by Kent C. Dodds,36.90,0.01025000,P16,S2,App pool
+395,Epic React v2,1 React Fundamentals,23,Nesting JSX _ Epic React by Kent C. Dodds (1),201.13,0.05586944,P16,S2,App pool
+396,Epic React v2,1 React Fundamentals,24,Fragments _ Epic React by Kent C. Dodds,129.71,0.03603056,P16,S2,App pool
+397,Epic React v2,1 React Fundamentals,25,Fragments _ Epic React by Kent C. Dodds (1),204.71,0.05686389,P16,S2,App pool
+398,Epic React v2,1 React Fundamentals,26,Dad Joke Break Using JSX _ Epic React by Kent C. Dodds,24.01,0.00666944,P16,S2,App pool
+399,Epic React v2,1 React Fundamentals,27,Intro to Custom Components _ Epic React by Kent C. Dodds,89.77,0.02493611,P16,S2,App pool
+400,Epic React v2,1 React Fundamentals,28,Simple Function _ Epic React by Kent C. Dodds,74.26,0.02062778,P16,S2,App pool
+401,Epic React v2,1 React Fundamentals,29,Simple Function _ Epic React by Kent C. Dodds (1),126.87,0.03524167,P16,S2,App pool
+402,Epic React v2,1 React Fundamentals,30,Raw API _ Epic React by Kent C. Dodds,96.76,0.02687778,P16,S2,App pool
+403,Epic React v2,1 React Fundamentals,31,Raw API _ Epic React by Kent C. Dodds (1),203.59,0.05655278,P16,S2,App pool
+404,Epic React v2,1 React Fundamentals,32,JSX Components _ Epic React by Kent C. Dodds,116.70,0.03241667,P16,S2,App pool
+405,Epic React v2,1 React Fundamentals,33,JSX Components _ Epic React by Kent C. Dodds (1),149.03,0.04139722,P16,S2,App pool
+406,Epic React v2,1 React Fundamentals,34,Props _ Epic React by Kent C. Dodds,49.06,0.01362778,P16,S2,App pool
+407,Epic React v2,1 React Fundamentals,35,Props _ Epic React by Kent C. Dodds (1),106.53,0.02959167,P16,S2,App pool
+408,Epic React v2,1 React Fundamentals,36,Dad Joke Break Custom Components _ Epic React by Kent C. Dodds,35.13,0.00975833,P16,S2,App pool
+409,Epic React v2,1 React Fundamentals,37,Intro to TypeScript _ Epic React by Kent C. Dodds,407.16,0.11310000,P16,S2,App pool
+410,Epic React v2,1 React Fundamentals,38,Props _ Epic React by Kent C. Dodds (2),76.86,0.02135000,P16,S2,App pool
+411,Epic React v2,1 React Fundamentals,39,Props _ Epic React by Kent C. Dodds (3),120.16,0.03337778,P16,S2,App pool
+412,Epic React v2,1 React Fundamentals,40,Narrow Types _ Epic React by Kent C. Dodds,50.34,0.01398333,P16,S2,App pool
+413,Epic React v2,1 React Fundamentals,41,Narrow Types _ Epic React by Kent C. Dodds (1),86.80,0.02411111,P16,S2,App pool
+414,Epic React v2,1 React Fundamentals,42,Derive Types _ Epic React by Kent C. Dodds,125.18,0.03477222,P16,S2,App pool
+415,Epic React v2,1 React Fundamentals,43,Derive Types _ Epic React by Kent C. Dodds (1),79.51,0.02208611,P16,S2,App pool
+416,Epic React v2,1 React Fundamentals,44,Default Props _ Epic React by Kent C. Dodds,61.77,0.01715833,P16,S2,App pool
+417,Epic React v2,1 React Fundamentals,45,Default Props _ Epic React by Kent C. Dodds (1),151.86,0.04218333,P16,S2,App pool
+418,Epic React v2,1 React Fundamentals,46,Reduce Duplication _ Epic React by Kent C. Dodds,91.23,0.02534167,P16,S2,App pool
+419,Epic React v2,1 React Fundamentals,47,Reduce Duplication _ Epic React by Kent C. Dodds (1),149.14,0.04142778,P16,S2,App pool
+420,Epic React v2,1 React Fundamentals,48,Satisfies _ Epic React by Kent C. Dodds,61.09,0.01696944,P16,S2,App pool
+421,Epic React v2,1 React Fundamentals,49,Satisfies _ Epic React by Kent C. Dodds (1),65.74,0.01826111,P16,S2,App pool
+422,Epic React v2,1 React Fundamentals,50,Dad Joke Break TypeScript _ Epic React by Kent C. Dodds,50.36,0.01398889,P16,S2,App pool
+423,Epic React v2,1 React Fundamentals,51,Intro to Styling _ Epic React by Kent C. Dodds,273.21,0.07589167,P16,S2,App pool
+424,Epic React v2,1 React Fundamentals,52,Styling _ Epic React by Kent C. Dodds,28.77,0.00799167,P16,S2,App pool
+425,Epic React v2,1 React Fundamentals,53,Styling _ Epic React by Kent C. Dodds (1),73.49,0.02041389,P16,S2,App pool
+426,Epic React v2,1 React Fundamentals,54,Custom Component _ Epic React by Kent C. Dodds,133.79,0.03716389,P16,S2,App pool
+427,Epic React v2,1 React Fundamentals,55,Custom Component _ Epic React by Kent C. Dodds (1),346.63,0.09628611,P16,S2,App pool
+428,Epic React v2,1 React Fundamentals,56,Size Prop _ Epic React by Kent C. Dodds,43.10,0.01197222,P16,S2,App pool
+429,Epic React v2,1 React Fundamentals,57,Size Prop _ Epic React by Kent C. Dodds (1),262.57,0.07293611,P16,S2,App pool
+430,Epic React v2,1 React Fundamentals,58,Dad Joke Break Styling _ Epic React by Kent C. Dodds,23.96,0.00665556,P16,S2,App pool
+431,Epic React v2,1 React Fundamentals,59,Intro to Forms _ Epic React by Kent C. Dodds,238.07,0.06613056,P16,S2,App pool
+432,Epic React v2,1 React Fundamentals,60,Form _ Epic React by Kent C. Dodds,38.24,0.01062222,P16,S2,App pool
+433,Epic React v2,1 React Fundamentals,61,Form _ Epic React by Kent C. Dodds (1),127.97,0.03554722,P16,S2,App pool
+434,Epic React v2,1 React Fundamentals,62,Form Action _ Epic React by Kent C. Dodds,106.60,0.02961111,P16,S2,App pool
+435,Epic React v2,1 React Fundamentals,63,Form Action _ Epic React by Kent C. Dodds (1),65.34,0.01815000,P16,S2,App pool
+436,Epic React v2,1 React Fundamentals,64,Input Types _ Epic React by Kent C. Dodds,27.96,0.00776667,P16,S2,App pool
+437,Epic React v2,1 React Fundamentals,65,Input Types _ Epic React by Kent C. Dodds (1),199.53,0.05542500,P16,S2,App pool
+438,Epic React v2,1 React Fundamentals,66,Submission _ Epic React by Kent C. Dodds,119.14,0.03309444,P16,S2,App pool
+439,Epic React v2,1 React Fundamentals,67,Submission _ Epic React by Kent C. Dodds (1),807.94,0.22442778,P16,S2,App pool
+440,Epic React v2,1 React Fundamentals,68,Form Actions _ Epic React by Kent C. Dodds,22.41,0.00622500,P16,S2,App pool
+441,Epic React v2,1 React Fundamentals,69,Form Actions _ Epic React by Kent C. Dodds (1),176.33,0.04898056,P16,S2,App pool
+442,Epic React v2,1 React Fundamentals,70,Dad Joke Break Forms _ Epic React by Kent C. Dodds,20.97,0.00582500,P16,S2,App pool
+443,Epic React v2,1 React Fundamentals,71,Intro to Inputs _ Epic React by Kent C. Dodds,62.08,0.01724444,P16,S2,App pool
+444,Epic React v2,1 React Fundamentals,72,Checkbox _ Epic React by Kent C. Dodds,50.18,0.01393889,P16,S2,App pool
+445,Epic React v2,1 React Fundamentals,73,Checkbox _ Epic React by Kent C. Dodds (1),167.83,0.04661944,P16,S2,App pool
+446,Epic React v2,1 React Fundamentals,74,Select _ Epic React by Kent C. Dodds,44.23,0.01228611,P16,S2,App pool
+447,Epic React v2,1 React Fundamentals,75,Select _ Epic React by Kent C. Dodds (1),165.44,0.04595556,P16,S2,App pool
+448,Epic React v2,1 React Fundamentals,76,Radios _ Epic React by Kent C. Dodds,102.26,0.02840556,P16,S2,App pool
+449,Epic React v2,1 React Fundamentals,77,Radios _ Epic React by Kent C. Dodds (1),171.97,0.04776944,P16,S2,App pool
+450,Epic React v2,1 React Fundamentals,78,Hidden Inputs _ Epic React by Kent C. Dodds,63.21,0.01755833,P16,S2,App pool
+451,Epic React v2,1 React Fundamentals,79,Hidden Inputs _ Epic React by Kent C. Dodds (1),72.70,0.02019444,P16,S2,App pool
+452,Epic React v2,1 React Fundamentals,80,Default Value _ Epic React by Kent C. Dodds,190.78,0.05299444,P16,S2,App pool
+453,Epic React v2,1 React Fundamentals,81,Default Value _ Epic React by Kent C. Dodds (1),336.71,0.09353056,P16,S2,App pool
+454,Epic React v2,1 React Fundamentals,82,Dad Joke Break Inputs _ Epic React by Kent C. Dodds,40.87,0.01135278,P16,S2,App pool
+455,Epic React v2,1 React Fundamentals,83,Intro to Error Boundaries _ Epic React by Kent C. Dodds,328.47,0.09124167,P16,S2,App pool
+456,Epic React v2,1 React Fundamentals,84,Composition _ Epic React by Kent C. Dodds,48.44,0.01345556,P16,S2,App pool
+457,Epic React v2,1 React Fundamentals,85,Composition _ Epic React by Kent C. Dodds (1),202.57,0.05626944,P16,S2,App pool
+458,Epic React v2,1 React Fundamentals,86,Other Errors _ Epic React by Kent C. Dodds,111.80,0.03105556,P16,S2,App pool
+459,Epic React v2,1 React Fundamentals,87,Other Errors _ Epic React by Kent C. Dodds (1),170.90,0.04747222,P16,S2,App pool
+460,Epic React v2,1 React Fundamentals,88,Reset _ Epic React by Kent C. Dodds,89.26,0.02479444,P16,S2,App pool
+461,Epic React v2,1 React Fundamentals,89,Reset _ Epic React by Kent C. Dodds (1),94.20,0.02616667,P16,S2,App pool
+462,Epic React v2,1 React Fundamentals,90,Dad Joke Break Error Boundaries _ Epic React by Kent C. Dodds,43.21,0.01200278,P16,S2,App pool
+463,Epic React v2,1 React Fundamentals,91,Intro to Rendering Arrays _ Epic React by Kent C. Dodds,336.74,0.09353889,P16,S2,App pool
+464,Epic React v2,1 React Fundamentals,92,Key prop _ Epic React by Kent C. Dodds,96.83,0.02689722,P16,S2,App pool
+465,Epic React v2,1 React Fundamentals,93,Key prop _ Epic React by Kent C. Dodds (1),110.83,0.03078611,P16,S2,App pool
+466,Epic React v2,1 React Fundamentals,94,Focus State _ Epic React by Kent C. Dodds,67.83,0.01884167,P16,S2,App pool
+467,Epic React v2,1 React Fundamentals,95,Focus State _ Epic React by Kent C. Dodds (1),133.21,0.03700278,P16,S2,App pool
+468,Epic React v2,1 React Fundamentals,96,Key Reset _ Epic React by Kent C. Dodds,52.29,0.01452500,P16,S2,App pool
+469,Epic React v2,1 React Fundamentals,97,Key Reset _ Epic React by Kent C. Dodds (1),89.79,0.02494167,P16,S2,App pool
+470,Epic React v2,1 React Fundamentals,98,Dad Joke Break Rendering Arrays _ Epic React by Kent C. Dodds,25.33,0.00703611,P16,S2,App pool
+471,Epic React v2,1 React Fundamentals,99,Outro to React Fundamentals _ Epic React by Kent C. Dodds,56.91,0.01580833,P16,S2,App pool
+472,Epic React v2,2 React Hooks,1,React Hooks Intro _ Epic React by Kent C. Dodds,133.26,0.03701667,P17,S2,App pool
+473,Epic React v2,2 React Hooks,2,Intro to Managing UI State _ Epic React by Kent C. Dodds,287.63,0.07989722,P17,S2,App pool
+474,Epic React v2,2 React Hooks,3,useState _ Epic React by Kent C. Dodds,85.84,0.02384444,P17,S2,App pool
+475,Epic React v2,2 React Hooks,4,useState _ Epic React by Kent C. Dodds (1),286.02,0.07945000,P17,S2,App pool
+476,Epic React v2,2 React Hooks,5,Controlling Inputs _ Epic React by Kent C. Dodds,159.24,0.04423333,P17,S2,App pool
+477,Epic React v2,2 React Hooks,6,Controlling Inputs _ Epic React by Kent C. Dodds (1),214.23,0.05950833,P17,S2,App pool
+478,Epic React v2,2 React Hooks,7,Derive State _ Epic React by Kent C. Dodds,126.22,0.03506111,P17,S2,App pool
+479,Epic React v2,2 React Hooks,8,Derive State _ Epic React by Kent C. Dodds (1),169.27,0.04701944,P17,S2,App pool
+480,Epic React v2,2 React Hooks,9,Initialize State _ Epic React by Kent C. Dodds,78.04,0.02167778,P17,S2,App pool
+481,Epic React v2,2 React Hooks,10,Initialize State _ Epic React by Kent C. Dodds (1),95.23,0.02645278,P17,S2,App pool
+482,Epic React v2,2 React Hooks,11,Init Callback _ Epic React by Kent C. Dodds,205.47,0.05707500,P17,S2,App pool
+483,Epic React v2,2 React Hooks,12,Init Callback _ Epic React by Kent C. Dodds (1),99.85,0.02773611,P17,S2,App pool
+484,Epic React v2,2 React Hooks,13,Dad Joke Break Managing UI State _ Epic React by Kent C. Dodds,36.34,0.01009444,P17,S2,App pool
+485,Epic React v2,2 React Hooks,14,Intro to Side-Effects _ Epic React by Kent C. Dodds,617.54,0.17153889,P17,S2,App pool
+486,Epic React v2,2 React Hooks,15,useEffect _ Epic React by Kent C. Dodds,97.90,0.02719444,P17,S2,App pool
+487,Epic React v2,2 React Hooks,16,useEffect _ Epic React by Kent C. Dodds (1),115.47,0.03207500,P17,S2,App pool
+488,Epic React v2,2 React Hooks,17,Effect Cleanup _ Epic React by Kent C. Dodds,92.93,0.02581389,P17,S2,App pool
+489,Epic React v2,2 React Hooks,18,Effect Cleanup _ Epic React by Kent C. Dodds (1),332.58,0.09238333,P17,S2,App pool
+490,Epic React v2,2 React Hooks,19,Dad Joke Break Side-Effects _ Epic React by Kent C. Dodds,41.01,0.01139167,P17,S2,App pool
+491,Epic React v2,2 React Hooks,20,Intro to Lifting State _ Epic React by Kent C. Dodds,175.66,0.04879444,P17,S2,App pool
+492,Epic React v2,2 React Hooks,21,Lift State _ Epic React by Kent C. Dodds,20.41,0.00566944,P17,S2,App pool
+493,Epic React v2,2 React Hooks,22,Lift State _ Epic React by Kent C. Dodds (1),101.08,0.02807778,P17,S2,App pool
+494,Epic React v2,2 React Hooks,23,Lift More State _ Epic React by Kent C. Dodds,55.40,0.01538889,P17,S2,App pool
+495,Epic React v2,2 React Hooks,24,Lift More State _ Epic React by Kent C. Dodds (1),272.32,0.07564444,P17,S2,App pool
+496,Epic React v2,2 React Hooks,25,Colocate State _ Epic React by Kent C. Dodds,56.56,0.01571111,P17,S2,App pool
+497,Epic React v2,2 React Hooks,26,Colocate State _ Epic React by Kent C. Dodds (1),215.90,0.05997222,P17,S2,App pool
+498,Epic React v2,2 React Hooks,27,Dad Joke Break Lifting State _ Epic React by Kent C. Dodds,46.84,0.01301111,P17,S2,App pool
+499,Epic React v2,2 React Hooks,28,Intro to DOM Side-Effects _ Epic React by Kent C. Dodds,231.81,0.06439167,P17,S2,App pool
+500,Epic React v2,2 React Hooks,29,Refs _ Epic React by Kent C. Dodds,38.34,0.01065000,P17,S2,App pool
+501,Epic React v2,2 React Hooks,30,Refs _ Epic React by Kent C. Dodds (1),241.81,0.06716944,P17,S2,App pool
+502,Epic React v2,2 React Hooks,31,Dependencies _ Epic React by Kent C. Dodds,141.80,0.03938889,P17,S2,App pool
+503,Epic React v2,2 React Hooks,32,Dependencies _ Epic React by Kent C. Dodds (1),304.37,0.08454722,P17,S2,App pool
+504,Epic React v2,2 React Hooks,33,Primitive Dependencies _ Epic React by Kent C. Dodds,181.42,0.05039444,P17,S2,App pool
+505,Epic React v2,2 React Hooks,34,Primitive Dependencies _ Epic React by Kent C. Dodds (1),141.92,0.03942222,P17,S2,App pool
+506,Epic React v2,2 React Hooks,35,Dad Joke Break DOM Side-Effects _ Epic React by Kent C. Dodds,34.44,0.00956667,P17,S2,App pool
+507,Epic React v2,2 React Hooks,36,Intro to Unique IDs _ Epic React by Kent C. Dodds,134.91,0.03747500,P17,S2,App pool
+508,Epic React v2,2 React Hooks,37,useId _ Epic React by Kent C. Dodds,48.37,0.01343611,P17,S2,App pool
+509,Epic React v2,2 React Hooks,38,useId _ Epic React by Kent C. Dodds (1),215.34,0.05981667,P17,S2,App pool
+510,Epic React v2,2 React Hooks,39,Dad Joke Break Unique IDs _ Epic React by Kent C. Dodds,30.00,0.00833333,P17,S2,App pool
+511,Epic React v2,2 React Hooks,40,Intro to Tic Tac Toe _ Epic React by Kent C. Dodds,83.31,0.02314167,P17,S2,App pool
+512,Epic React v2,2 React Hooks,41,setState callback _ Epic React by Kent C. Dodds,170.02,0.04722778,P17,S2,App pool
+513,Epic React v2,2 React Hooks,42,setState callback _ Epic React by Kent C. Dodds (1),312.17,0.08671389,P17,S2,App pool
+514,Epic React v2,2 React Hooks,43,Preserve State in localStorage _ Epic React by Kent C. Dodds,53.10,0.01475000,P17,S2,App pool
+515,Epic React v2,2 React Hooks,44,Preserve State in localStorage _ Epic React by Kent C. Dodds (1),215.02,0.05972778,P17,S2,App pool
+516,Epic React v2,2 React Hooks,45,Add Game History Feature _ Epic React by Kent C. Dodds,128.08,0.03557778,P17,S2,App pool
+517,Epic React v2,2 React Hooks,46,Add Game History Feature _ Epic React by Kent C. Dodds (1),511.81,0.14216944,P17,S2,App pool
+518,Epic React v2,2 React Hooks,47,Dad Joke Break Tic Tac Toe _ Epic React by Kent C. Dodds,35.20,0.00977778,P17,S2,App pool
+519,Epic React v2,2 React Hooks,48,Outro to React Hooks _ Epic React by Kent C. Dodds,95.27,0.02646389,P17,S2,App pool
+520,Epic React v2,3 Advanced React APIs,1,Advanced React APIs Intro,213.74,0.05937222,P18,S2,App pool
+521,Epic React v2,3 Advanced React APIs,10,Action Function _ solution,255.98,0.07110556,P18,S2,App pool
+522,Epic React v2,3 Advanced React APIs,11,Traditional Reducer _ Problem,62.16,0.01726667,P18,S2,App pool
+523,Epic React v2,3 Advanced React APIs,12,Traditional Reducer _ solution,247.90,0.06886111,P18,S2,App pool
+524,Epic React v2,3 Advanced React APIs,13,Real World _Problem,110.90,0.03080556,P18,S2,App pool
+525,Epic React v2,3 Advanced React APIs,14,Real World _ solution,420.21,0.11672500,P18,S2,App pool
+526,Epic React v2,3 Advanced React APIs,15,Dad Joke Break Advanced State Management,33.65,0.00934722,P18,S2,App pool
+527,Epic React v2,3 Advanced React APIs,16,Intro to State Optimization,82.34,0.02287222,P18,S2,App pool
+528,Epic React v2,3 Advanced React APIs,17,Optimize state updates _ Problem,97.20,0.02700000,P18,S2,App pool
+529,Epic React v2,3 Advanced React APIs,18,Optimize state updates _solution,219.82,0.06106111,P18,S2,App pool
+530,Epic React v2,3 Advanced React APIs,19,Dad Joke Break State Optimization,32.62,0.00906111,P18,S2,App pool
+531,Epic React v2,3 Advanced React APIs,2,Intro to Advanced State Management,288.90,0.08025000,P18,S2,App pool
+532,Epic React v2,3 Advanced React APIs,20,Intro to Custom Hooks,608.76,0.16910000,P18,S2,App pool
+533,Epic React v2,3 Advanced React APIs,21,Hook Function _Problem,35.23,0.00978611,P18,S2,App pool
+534,Epic React v2,3 Advanced React APIs,22,Hook Function _ solution,138.76,0.03854444,P18,S2,App pool
+535,Epic React v2,3 Advanced React APIs,23,useCallback _ Problem,77.37,0.02149167,P18,S2,App pool
+536,Epic React v2,3 Advanced React APIs,24,useCallback _ solution,138.58,0.03849444,P18,S2,App pool
+537,Epic React v2,3 Advanced React APIs,25,Dad Joke Break Custom Hooks,29.16,0.00810000,P18,S2,App pool
+538,Epic React v2,3 Advanced React APIs,26,Intro to Shared Context,295.80,0.08216667,P18,S2,App pool
+539,Epic React v2,3 Advanced React APIs,27,Context Provider _  Problem,46.39,0.01288611,P18,S2,App pool
+540,Epic React v2,3 Advanced React APIs,28,Context Provider _  solution,182.93,0.05081389,P18,S2,App pool
+541,Epic React v2,3 Advanced React APIs,29,Context Hook _ Problem,42.38,0.01177222,P18,S2,App pool
+542,Epic React v2,3 Advanced React APIs,3,New State _ Problem,53.55,0.01487500,P18,S2,App pool
+543,Epic React v2,3 Advanced React APIs,30,Context Hook _  solution,148.98,0.04138333,P18,S2,App pool
+544,Epic React v2,3 Advanced React APIs,31,Dad Joke Break Shared Context,36.25,0.01006944,P18,S2,App pool
+545,Epic React v2,3 Advanced React APIs,32,Intro to Portals,115.73,0.03214722,P18,S2,App pool
+546,Epic React v2,3 Advanced React APIs,33,createPortal _ Problem,59.33,0.01648056,P18,S2,App pool
+547,Epic React v2,3 Advanced React APIs,34,createPortal _   solution,77.39,0.02149722,P18,S2,App pool
+548,Epic React v2,3 Advanced React APIs,35,Dad Joke Break Portals,28.00,0.00777778,P18,S2,App pool
+549,Epic React v2,3 Advanced React APIs,36,Intro to Layout Computation,197.35,0.05481944,P18,S2,App pool
+550,Epic React v2,3 Advanced React APIs,37,useLayoutEffect _Problem,78.99,0.02194167,P18,S2,App pool
+551,Epic React v2,3 Advanced React APIs,38,useLayoutEffect _solution,103.91,0.02886389,P18,S2,App pool
+552,Epic React v2,3 Advanced React APIs,39,Dad Joke Break Layout Computation,28.24,0.00784444,P18,S2,App pool
+553,Epic React v2,3 Advanced React APIs,4,New State _ solution,143.01,0.03972500,P18,S2,App pool
+554,Epic React v2,3 Advanced React APIs,40,Intro to Imperative Handles,162.17,0.04504722,P18,S2,App pool
+555,Epic React v2,3 Advanced React APIs,41,useImperativeHandle _Problem,71.33,0.01981389,P18,S2,App pool
+556,Epic React v2,3 Advanced React APIs,42,useImperativeHandle _ solution,166.63,0.04628611,P18,S2,App pool
+557,Epic React v2,3 Advanced React APIs,43,Dad Joke Break Imperative Handles,23.27,0.00646389,P18,S2,App pool
+558,Epic React v2,3 Advanced React APIs,44,Intro to Focus Management,181.93,0.05053611,P18,S2,App pool
+559,Epic React v2,3 Advanced React APIs,45,flushSync _Problem,83.34,0.02315000,P18,S2,App pool
+560,Epic React v2,3 Advanced React APIs,46,flushSync _solution,190.17,0.05282500,P18,S2,App pool
+561,Epic React v2,3 Advanced React APIs,47,Dad Joke Break Focus Management,41.33,0.01148056,P18,S2,App pool
+562,Epic React v2,3 Advanced React APIs,48,Intro to Sync External State,235.03,0.06528611,P18,S2,App pool
+563,Epic React v2,3 Advanced React APIs,49,useSyncExternalStore _Problem,48.97,0.01360278,P18,S2,App pool
+564,Epic React v2,3 Advanced React APIs,5,Previous State _  Problem,23.73,0.00659167,P18,S2,App pool
+565,Epic React v2,3 Advanced React APIs,50,useSyncExternalStore _solution,124.06,0.03446111,P18,S2,App pool
+566,Epic React v2,3 Advanced React APIs,51,Make Store Utility _Problem,35.94,0.00998333,P18,S2,App pool
+567,Epic React v2,3 Advanced React APIs,52,Make Store Utility _solution,79.88,0.02218889,P18,S2,App pool
+568,Epic React v2,3 Advanced React APIs,53,Handling Server Rendering _Problem,146.01,0.04055833,P18,S2,App pool
+569,Epic React v2,3 Advanced React APIs,54,Handling Server Rendering _solution,215.60,0.05988889,P18,S2,App pool
+570,Epic React v2,3 Advanced React APIs,55,Dad Joke Break Sync External State,33.65,0.00934722,P18,S2,App pool
+571,Epic React v2,3 Advanced React APIs,56,Outro to Advanced React APIs,90.60,0.02516667,P18,S2,App pool
+572,Epic React v2,3 Advanced React APIs,6,Previous State _ solution,66.36,0.01843333,P18,S2,App pool
+573,Epic React v2,3 Advanced React APIs,7,State Object _ Problem,66.53,0.01848056,P18,S2,App pool
+574,Epic React v2,3 Advanced React APIs,8,State Object _ solution,201.81,0.05605833,P18,S2,App pool
+575,Epic React v2,3 Advanced React APIs,9,Action Function _  Problem,103.21,0.02866944,P18,S2,App pool
+576,Epic React v2,4 React Suspense,1,Intro to Data fetching,465.03,0.12917500,P21,S4,Depth
+577,Epic React v2,4 React Suspense,10,use React _Problem,9.78,0.00271667,P21,S4,Depth
+578,Epic React v2,4 React Suspense,11,use React _Solution,38.01,0.01055833,P21,S4,Depth
+579,Epic React v2,4 React Suspense,12,Dad Joke Break Data fetching,32.88,0.00913333,P21,S4,Depth
+580,Epic React v2,4 React Suspense,13,Intro to Dynamic Promises,276.57,0.07682500,P21,S4,Depth
+581,Epic React v2,4 React Suspense,14,Promise Cache _Problem,102.33,0.02842500,P21,S4,Depth
+582,Epic React v2,4 React Suspense,15,Promise Cache _Solution,250.10,0.06947222,P21,S4,Depth
+583,Epic React v2,4 React Suspense,16,useTransition _Problem,116.31,0.03230833,P21,S4,Depth
+584,Epic React v2,4 React Suspense,17,useTransition _Solution,124.11,0.03447500,P21,S4,Depth
+585,Epic React v2,4 React Suspense,18,Pending Flash _Problem,196.14,0.05448333,P21,S4,Depth
+586,Epic React v2,4 React Suspense,19,Pending Flash _Solution,114.43,0.03178611,P21,S4,Depth
+587,Epic React v2,4 React Suspense,2,Throwing Promises _Problem,57.68,0.01602222,P21,S4,Depth
+588,Epic React v2,4 React Suspense,20,Dad Joke Break Dynamic Promises,36.94,0.01026111,P21,S4,Depth
+589,Epic React v2,4 React Suspense,21,Intro to Optimistic UI,371.84,0.10328889,P21,S4,Depth
+590,Epic React v2,4 React Suspense,22,Optimistic UI _Problem,93.23,0.02589722,P21,S4,Depth
+591,Epic React v2,4 React Suspense,23,Optimistic UI _Solution,314.40,0.08733333,P21,S4,Depth
+592,Epic React v2,4 React Suspense,24,Form Status _ Problem,72.17,0.02004722,P21,S4,Depth
+593,Epic React v2,4 React Suspense,25,Form Status _Solution,183.04,0.05084444,P21,S4,Depth
+594,Epic React v2,4 React Suspense,26,Multi-step Actions _Problem,58.21,0.01616944,P21,S4,Depth
+595,Epic React v2,4 React Suspense,27,Multi-step Actions _ Solution,184.99,0.05138611,P21,S4,Depth
+596,Epic React v2,4 React Suspense,28,Dad Joke Break Optimistic UI,25.10,0.00697222,P21,S4,Depth
+597,Epic React v2,4 React Suspense,29,Intro to Suspense img,162.93,0.04525833,P21,S4,Depth
+598,Epic React v2,4 React Suspense,3,Throwing Promises _Solution,244.65,0.06795833,P21,S4,Depth
+599,Epic React v2,4 React Suspense,30,Img Component _Problem,61.39,0.01705278,P21,S4,Depth
+600,Epic React v2,4 React Suspense,31,Img Component _ Solution,214.00,0.05944444,P21,S4,Depth
+601,Epic React v2,4 React Suspense,32,Img Error Boundary _Problem,107.46,0.02985000,P21,S4,Depth
+602,Epic React v2,4 React Suspense,33,Img Error Boundary _Solution,94.99,0.02638611,P21,S4,Depth
+603,Epic React v2,4 React Suspense,34,Key prop _Problem,280.17,0.07782500,P21,S4,Depth
+604,Epic React v2,4 React Suspense,35,Key prop _Solution,120.77,0.03354722,P21,S4,Depth
+605,Epic React v2,4 React Suspense,36,Dad Joke Break Suspense img,43.68,0.01213333,P21,S4,Depth
+606,Epic React v2,4 React Suspense,37,Intro to Responsive,182.39,0.05066389,P21,S4,Depth
+607,Epic React v2,4 React Suspense,38,useDeferredValue _Problem,75.53,0.02098056,P21,S4,Depth
+608,Epic React v2,4 React Suspense,39,useDeferredValue _Solution,180.28,0.05007778,P21,S4,Depth
+609,Epic React v2,4 React Suspense,4,Error Handling _Problem,46.14,0.01281667,P21,S4,Depth
+610,Epic React v2,4 React Suspense,40,Dad Joke Break Responsive,26.19,0.00727500,P21,S4,Depth
+611,Epic React v2,4 React Suspense,41,Intro to Optimizations,348.51,0.09680833,P21,S4,Depth
+612,Epic React v2,4 React Suspense,42,Parallel Loading _Problem,53.80,0.01494444,P21,S4,Depth
+613,Epic React v2,4 React Suspense,43,Parallel Loading _Solution,115.73,0.03214722,P21,S4,Depth
+614,Epic React v2,4 React Suspense,44,Server Cache _Problem,104.00,0.02888889,P21,S4,Depth
+615,Epic React v2,4 React Suspense,45,Server Cache _Solution,103.17,0.02865833,P21,S4,Depth
+616,Epic React v2,4 React Suspense,46,Dad Joke Break Optimizations,30.77,0.00854722,P21,S4,Depth
+617,Epic React v2,4 React Suspense,47,Outro to React Suspense,78.74,0.02187222,P21,S4,Depth
+618,Epic React v2,4 React Suspense,5,Error Handling _ Solution,183.58,0.05099444,P21,S4,Depth
+619,Epic React v2,4 React Suspense,6,Formal Status _Problem,40.50,0.01125000,P21,S4,Depth
+620,Epic React v2,4 React Suspense,7,Formal Status _Solution,70.12,0.01947778,P21,S4,Depth
+621,Epic React v2,4 React Suspense,8,Utility _ Problem,84.36,0.02343333,P21,S4,Depth
+622,Epic React v2,4 React Suspense,9,Utility _Solution,219.24,0.06090000,P21,S4,Depth
+623,Epic React v2,5 Advanced React Patterns,1,Advanced React Patterns Intro,202.43,0.05623056,P19,S4,Depth
+624,Epic React v2,5 Advanced React Patterns,10,Intro to Compound Components,211.39,0.05871944,P19,S4,Depth
+625,Epic React v2,5 Advanced React Patterns,11,Compound Components _ Problem,73.63,0.02045278,P19,S4,Depth
+626,Epic React v2,5 Advanced React Patterns,12,Compound Components _ Solution,198.14,0.05503889,P19,S4,Depth
+627,Epic React v2,5 Advanced React Patterns,13,Compound Components Validation _ Problem,78.14,0.02170556,P19,S4,Depth
+628,Epic React v2,5 Advanced React Patterns,14,Compound Components Validation _Solution,158.55,0.04404167,P19,S4,Depth
+629,Epic React v2,5 Advanced React Patterns,15,Dad Joke Break Compound Components,33.76,0.00937778,P19,S4,Depth
+630,Epic React v2,5 Advanced React Patterns,16,Intro to Slots,310.43,0.08623056,P19,S4,Depth
+631,Epic React v2,5 Advanced React Patterns,17,Slot Context _Problem,82.43,0.02289722,P19,S4,Depth
+632,Epic React v2,5 Advanced React Patterns,18,Slot Context _ Solution,367.60,0.10211111,P19,S4,Depth
+633,Epic React v2,5 Advanced React Patterns,19,Generic Slot Components _ Problem,58.17,0.01615833,P19,S4,Depth
+634,Epic React v2,5 Advanced React Patterns,2,Intro to Composition,287.77,0.07993611,P19,S4,Depth
+635,Epic React v2,5 Advanced React Patterns,20,Generic Slot Components _ Solution,160.96,0.04471111,P19,S4,Depth
+636,Epic React v2,5 Advanced React Patterns,21,Slot Prop _Problem,100.87,0.02801944,P19,S4,Depth
+637,Epic React v2,5 Advanced React Patterns,22,Slot Prop _ Solution,648.44,0.18012222,P19,S4,Depth
+638,Epic React v2,5 Advanced React Patterns,23,Dad Joke Break Slots,20.43,0.00567500,P19,S4,Depth
+639,Epic React v2,5 Advanced React Patterns,24,Intro to Prop Collections and Getters,149.77,0.04160278,P19,S4,Depth
+640,Epic React v2,5 Advanced React Patterns,25,Prop Collections _Problem,69.27,0.01924167,P19,S4,Depth
+641,Epic React v2,5 Advanced React Patterns,26,Prop Collections _Solution,57.77,0.01604722,P19,S4,Depth
+642,Epic React v2,5 Advanced React Patterns,27,Prop Getters _Problem,213.21,0.05922500,P19,S4,Depth
+643,Epic React v2,5 Advanced React Patterns,28,Prop Getters _Solution,331.84,0.09217778,P19,S4,Depth
+644,Epic React v2,5 Advanced React Patterns,29,Dad Joke Break Prop Collections and Getters,29.33,0.00814722,P19,S4,Depth
+645,Epic React v2,5 Advanced React Patterns,3,Composition and Layout Components _ Problem,54.73,0.01520278,P19,S4,Depth
+646,Epic React v2,5 Advanced React Patterns,30,Intro to State Initializer,114.20,0.03172222,P19,S4,Depth
+647,Epic React v2,5 Advanced React Patterns,31,Initialize Toggle _Problem,19.20,0.00533333,P19,S4,Depth
+648,Epic React v2,5 Advanced React Patterns,32,Initialize Toggle _Solution,277.18,0.07699444,P19,S4,Depth
+649,Epic React v2,5 Advanced React Patterns,33,Stability _Problem,82.57,0.02293611,P19,S4,Depth
+650,Epic React v2,5 Advanced React Patterns,34,Stability _Solution,79.34,0.02203889,P19,S4,Depth
+651,Epic React v2,5 Advanced React Patterns,35,Dad Joke Break State Initializer,36.34,0.01009444,P19,S4,Depth
+652,Epic React v2,5 Advanced React Patterns,36,Intro to State Reducer,184.23,0.05117500,P19,S4,Depth
+653,Epic React v2,5 Advanced React Patterns,37,State Reducer _Problem,45.74,0.01270556,P19,S4,Depth
+654,Epic React v2,5 Advanced React Patterns,38,State Reducer _Solution,139.90,0.03886111,P19,S4,Depth
+655,Epic React v2,5 Advanced React Patterns,39,Default State Reducer _Problem,41.24,0.01145556,P19,S4,Depth
+656,Epic React v2,5 Advanced React Patterns,4,Composition and Layout Components _Solution,471.46,0.13096111,P19,S4,Depth
+657,Epic React v2,5 Advanced React Patterns,40,Default State Reducer _Solution,110.46,0.03068333,P19,S4,Depth
+658,Epic React v2,5 Advanced React Patterns,41,Dad Joke Break State Reducer,31.53,0.00875833,P19,S4,Depth
+659,Epic React v2,5 Advanced React Patterns,42,Intro to Control Props,316.51,0.08791944,P19,S4,Depth
+660,Epic React v2,5 Advanced React Patterns,43,Control Props _Problem,204.78,0.05688333,P19,S4,Depth
+661,Epic React v2,5 Advanced React Patterns,44,Control Props _Solution,362.81,0.10078056,P19,S4,Depth
+662,Epic React v2,5 Advanced React Patterns,45,Dad Joke Break Control Props,46.51,0.01291944,P19,S4,Depth
+663,Epic React v2,5 Advanced React Patterns,46,Outro to Advanced React Patterns,84.10,0.02336111,P19,S4,Depth
+664,Epic React v2,5 Advanced React Patterns,5,Dad Joke Break Composition,33.23,0.00923056,P19,S4,Depth
+665,Epic React v2,5 Advanced React Patterns,6,Intro to Latest Ref,647.42,0.17983889,P19,S4,Depth
+666,Epic React v2,5 Advanced React Patterns,7,Latest Ref _ Problem,309.85,0.08606944,P19,S4,Depth
+667,Epic React v2,5 Advanced React Patterns,8,Latest Ref _Solution,486.25,0.13506944,P19,S4,Depth
+668,Epic React v2,5 Advanced React Patterns,9,Dad Joke Break Latest Ref,33.79,0.00938611,P19,S4,Depth
+669,Epic React v2,6 React Performance,1,React Performance Intro,279.73,0.07770278,P20,S4,Depth
+670,Epic React v2,6 React Performance,10,Memoize Elements _Solution,88.00,0.02444444,P20,S4,Depth
+671,Epic React v2,6 React Performance,11,Memoize Components _ Problem,65.06,0.01807222,P20,S4,Depth
+672,Epic React v2,6 React Performance,12,Memoize Components _Solution,338.80,0.09411111,P20,S4,Depth
+673,Epic React v2,6 React Performance,13,Dad Joke Break Element Optimization,30.51,0.00847500,P20,S4,Depth
+674,Epic React v2,6 React Performance,14,Intro to Optimize Context,117.96,0.03276667,P20,S4,Depth
+675,Epic React v2,6 React Performance,15,Memoize Context _Problem,79.90,0.02219444,P20,S4,Depth
+676,Epic React v2,6 React Performance,16,Memoize Context _Solution,60.56,0.01682222,P20,S4,Depth
+677,Epic React v2,6 React Performance,17,Provider Component _Problem,52.36,0.01454444,P20,S4,Depth
+678,Epic React v2,6 React Performance,18,Provider Component _Solution,234.78,0.06521667,P20,S4,Depth
+679,Epic React v2,6 React Performance,19,Split Context _Problem,117.86,0.03273889,P20,S4,Depth
+680,Epic React v2,6 React Performance,2,Intro to Element Optimization,224.84,0.06245556,P20,S4,Depth
+681,Epic React v2,6 React Performance,20,Split Context _Solution,328.40,0.09122222,P20,S4,Depth
+682,Epic React v2,6 React Performance,21,Dad Joke Break Optimize Context,51.48,0.01430000,P20,S4,Depth
+683,Epic React v2,6 React Performance,22,Concurrent Rendering Intro,859.97,0.23888056,P20,S4,Depth
+684,Epic React v2,6 React Performance,23,useDeferredValue + memo _Problem,159.78,0.04438333,P20,S4,Depth
+685,Epic React v2,6 React Performance,24,useDeferredValue + memo _Solution,325.54,0.09042778,P20,S4,Depth
+686,Epic React v2,6 React Performance,25,Dad Joke Break Concurrent Rendering,63.21,0.01755833,P20,S4,Depth
+687,Epic React v2,6 React Performance,26,Intro to Code Splitting,273.74,0.07603889,P20,S4,Depth
+688,Epic React v2,6 React Performance,27,lazy _ Problem,190.50,0.05291667,P20,S4,Depth
+689,Epic React v2,6 React Performance,28,lazy _Solution,279.57,0.07765833,P20,S4,Depth
+690,Epic React v2,6 React Performance,29,Eager Loading _Problem,87.45,0.02429167,P20,S4,Depth
+691,Epic React v2,6 React Performance,3,Reusing Elements _Problem,112.83,0.03134167,P20,S4,Depth
+692,Epic React v2,6 React Performance,30,Eager Loading _Solution,72.93,0.02025833,P20,S4,Depth
+693,Epic React v2,6 React Performance,31,Transitions _Problem,79.06,0.02196111,P20,S4,Depth
+694,Epic React v2,6 React Performance,32,Transitions _ Solution,238.79,0.06633056,P20,S4,Depth
+695,Epic React v2,6 React Performance,33,Dad Joke Break Code Splitting,18.11,0.00503056,P20,S4,Depth
+696,Epic React v2,6 React Performance,34,Intro to Expensive Calculations,304.67,0.08463056,P20,S4,Depth
+697,Epic React v2,6 React Performance,35,useMemo _Problem,116.33,0.03231389,P20,S4,Depth
+698,Epic React v2,6 React Performance,36,useMemo _Solution,187.52,0.05208889,P20,S4,Depth
+699,Epic React v2,6 React Performance,37,Web Worker _Problem,264.55,0.07348611,P20,S4,Depth
+700,Epic React v2,6 React Performance,38,Web Worker _Solution,312.77,0.08688056,P20,S4,Depth
+701,Epic React v2,6 React Performance,39,Async Results _Problem,130.24,0.03617778,P20,S4,Depth
+702,Epic React v2,6 React Performance,4,Reusing Elements _Solution,74.75,0.02076389,P20,S4,Depth
+703,Epic React v2,6 React Performance,40,Async Results _Solution,470.46,0.13068333,P20,S4,Depth
+704,Epic React v2,6 React Performance,41,Dad Joke Break Expensive Calculations,30.81,0.00855833,P20,S4,Depth
+705,Epic React v2,6 React Performance,42,Intro to Optimize Rendering,358.10,0.09947222,P20,S4,Depth
+706,Epic React v2,6 React Performance,43,Component Memoization _ Problem,83.73,0.02325833,P20,S4,Depth
+707,Epic React v2,6 React Performance,44,Component Memoization _Solution,97.41,0.02705833,P20,S4,Depth
+708,Epic React v2,6 React Performance,45,Custom Comparator _ Problem,120.37,0.03343611,P20,S4,Depth
+709,Epic React v2,6 React Performance,46,Custom Comparator _Solution,329.86,0.09162778,P20,S4,Depth
+710,Epic React v2,6 React Performance,47,Primitives _Problem,109.67,0.03046389,P20,S4,Depth
+711,Epic React v2,6 React Performance,48,Primitives _Solution,100.36,0.02787778,P20,S4,Depth
+712,Epic React v2,6 React Performance,49,Dad Joke Break Optimize Rendering,18.53,0.00514722,P20,S4,Depth
+713,Epic React v2,6 React Performance,5,Element Props _Problem,40.33,0.01120278,P20,S4,Depth
+714,Epic React v2,6 React Performance,50,Intro to Windowing,354.82,0.09856111,P20,S4,Depth
+715,Epic React v2,6 React Performance,51,Virtualizer _Problem,92.69,0.02574722,P20,S4,Depth
+716,Epic React v2,6 React Performance,52,Virtualizer _Solution,493.77,0.13715833,P20,S4,Depth
+717,Epic React v2,6 React Performance,53,Dad Joke Break Windowing,29.37,0.00815833,P20,S4,Depth
+718,Epic React v2,6 React Performance,54,Outro to React Performance,184.60,0.05127778,P20,S4,Depth
+719,Epic React v2,6 React Performance,6,Element Props _ Solution,150.77,0.04188056,P20,S4,Depth
+720,Epic React v2,6 React Performance,7,Context _ Problem,108.46,0.03012778,P20,S4,Depth
+721,Epic React v2,6 React Performance,8,Context _Solution,251.80,0.06994444,P20,S4,Depth
+722,Epic React v2,6 React Performance,9,Memoize Elements _Problem,125.11,0.03475278,P20,S4,Depth
+723,Epic React v2,7 React Server Components,1,React Server Components Intro,321.13,0.08920278,P22,S4,Depth
+724,Epic React v2,7 React Server Components,10,Streaming _Problem,120.67,0.03351944,P22,S4,Depth
+725,Epic React v2,7 React Server Components,11,Streaming _ Solution,224.33,0.06231389,P22,S4,Depth
+726,Epic React v2,7 React Server Components,12,Server Context _Problem,234.78,0.06521667,P22,S4,Depth
+727,Epic React v2,7 React Server Components,13,Server Context _Solution,191.54,0.05320556,P22,S4,Depth
+728,Epic React v2,7 React Server Components,14,Dad Joke Break Server Components,27.54,0.00765000,P22,S4,Depth
+729,Epic React v2,7 React Server Components,15,Intro to Client Components,859.97,0.23888056,P22,S4,Depth
+730,Epic React v2,7 React Server Components,16,Node.js Loader _Problem,105.37,0.02926944,P22,S4,Depth
+731,Epic React v2,7 React Server Components,17,Node.js Loader _Solution,264.71,0.07353056,P22,S4,Depth
+732,Epic React v2,7 React Server Components,18,Module Resolution _Problem,84.43,0.02345278,P22,S4,Depth
+733,Epic React v2,7 React Server Components,19,Module Resolution _Solution,179.70,0.04991667,P22,S4,Depth
+734,Epic React v2,7 React Server Components,2,Intro to Warm Up,181.91,0.05053056,P22,S4,Depth
+735,Epic React v2,7 React Server Components,20,Dad Joke Break Client Components,36.20,0.01005556,P22,S4,Depth
+736,Epic React v2,7 React Server Components,21,Intro to Client Router,149.37,0.04149167,P22,S4,Depth
+737,Epic React v2,7 React Server Components,22,Client Router _Problem,181.51,0.05041944,P22,S4,Depth
+738,Epic React v2,7 React Server Components,23,Client Router _Solution,714.18,0.19838333,P22,S4,Depth
+739,Epic React v2,7 React Server Components,24,Pending UI _Problem,199.16,0.05532222,P22,S4,Depth
+740,Epic React v2,7 React Server Components,25,Pending UI _Solution,478.08,0.13280000,P22,S4,Depth
+741,Epic React v2,7 React Server Components,26,Race Conditions _Problem,112.36,0.03121111,P22,S4,Depth
+742,Epic React v2,7 React Server Components,27,Race Conditions _Solution,165.77,0.04604722,P22,S4,Depth
+743,Epic React v2,7 React Server Components,28,History _Problem,86.03,0.02389722,P22,S4,Depth
+744,Epic React v2,7 React Server Components,29,History _Solution,155.74,0.04326111,P22,S4,Depth
+745,Epic React v2,7 React Server Components,3,Static React App _Problem,134.37,0.03732500,P22,S4,Depth
+746,Epic React v2,7 React Server Components,30,Cache _Problem,289.99,0.08055278,P22,S4,Depth
+747,Epic React v2,7 React Server Components,31,Cache _Solution,460.87,0.12801944,P22,S4,Depth
+748,Epic React v2,7 React Server Components,32,Dad Joke Break Client Router,49.81,0.01383611,P22,S4,Depth
+749,Epic React v2,7 React Server Components,33,Intro to Server Actions,299.61,0.08322500,P22,S4,Depth
+750,Epic React v2,7 React Server Components,34,Action Reference _ Problem,75.16,0.02087778,P22,S4,Depth
+751,Epic React v2,7 React Server Components,35,Action Reference _Solution,565.52,0.15708889,P22,S4,Depth
+752,Epic React v2,7 React Server Components,36,Client Side _Problem,124.23,0.03450833,P22,S4,Depth
+753,Epic React v2,7 React Server Components,37,Client Side _ Solution,192.01,0.05333611,P22,S4,Depth
+754,Epic React v2,7 React Server Components,38,Server Side _Problem,80.64,0.02240000,P22,S4,Depth
+755,Epic React v2,7 React Server Components,39,Server Side _Solution,491.87,0.13663056,P22,S4,Depth
+756,Epic React v2,7 React Server Components,4,Static React App _Solution,284.63,0.07906389,P22,S4,Depth
+757,Epic React v2,7 React Server Components,40,Revalidation _Problem,371.47,0.10318611,P22,S4,Depth
+758,Epic React v2,7 React Server Components,41,Revalidation _Solution,254.00,0.07055556,P22,S4,Depth
+759,Epic React v2,7 React Server Components,42,History Revalidation _ Problem,73.56,0.02043333,P22,S4,Depth
+760,Epic React v2,7 React Server Components,43,History Revalidation _Solution,150.93,0.04192500,P22,S4,Depth
+761,Epic React v2,7 React Server Components,44,Dad Joke Break Server Actions,33.34,0.00926111,P22,S4,Depth
+762,Epic React v2,7 React Server Components,45,Outro to React Server Components,138.74,0.03853889,P22,S4,Depth
+763,Epic React v2,7 React Server Components,5,Dad Joke Break Warm Up,26.19,0.00727500,P22,S4,Depth
+764,Epic React v2,7 React Server Components,6,Intro to Server Components,635.34,0.17648333,P22,S4,Depth
+765,Epic React v2,7 React Server Components,7,RSCs _Problem,245.81,0.06828056,P22,S4,Depth
+766,Epic React v2,7 React Server Components,8,Async Components _ Problem,42.24,0.01173333,P22,S4,Depth
+767,Epic React v2,7 React Server Components,9,Async Components _Solution,120.07,0.03335278,P22,S4,Depth
+768,Epic React v2,8 Bonus. Interviews With Experts,1,Getting into Open Source with Aakansha Doshi,2180.59,0.60571944,P23,S4,Depth
+769,Epic React v2,8 Bonus. Interviews With Experts,10,Sam Selikoff on React's Impact in Modern Web Development,2043.45,0.56762500,P24,S4,Depth
+770,Epic React v2,8 Bonus. Interviews With Experts,11,"Lydia Hallie on JavaScript, React, and the Future of Web Development",1891.24,0.52534444,P25,S4,Depth
+771,Epic React v2,8 Bonus. Interviews With Experts,12,"Sebastian Silbermann on Testing, Tooling, and Transitions With React 19",2183.07,0.60640833,P25,S4,Depth
+772,Epic React v2,8 Bonus. Interviews With Experts,13,The Importance of Accessibility in Modern Web Development With Shruti Kapoor,1695.92,0.47108889,P25,S4,Depth
+773,Epic React v2,8 Bonus. Interviews With Experts,14,"Sunil Pai on Changing Lives with Powerful Software, PartyKit, and Durable Objects",2692.91,0.74803056,P25,S4,Depth
+774,Epic React v2,8 Bonus. Interviews With Experts,15,Theo Browne on His Personal Experience as a Web Developer,2867.53,0.79653611,P25,S4,Depth
+775,Epic React v2,8 Bonus. Interviews With Experts,16,Dominik Dorfmeister on His Open-Source Journey,2138.86,0.59412778,P25,S4,Depth
+776,Epic React v2,8 Bonus. Interviews With Experts,2,Enhancing Forms using React 19 with Aurora Scharff,1862.03,0.51723056,P23,S4,Depth
+777,Epic React v2,8 Bonus. Interviews With Experts,3,"Jenna Smith on AI, Building Radix, and Tokenami",2505.67,0.69601944,P23,S4,Depth
+778,Epic React v2,8 Bonus. Interviews With Experts,4,Evan Bacon brings React Server Components to React Native,2294.99,0.63749722,P23,S4,Depth
+779,Epic React v2,8 Bonus. Interviews With Experts,5,Kateryna Porshnieva on Building Accessible Apps with React 19,1916.41,0.53233611,P23,S4,Depth
+780,Epic React v2,8 Bonus. Interviews With Experts,6,"React's Evolution_ Past, Present, and Future with Lee Robinson",1881.70,0.52269444,P24,S4,Depth
+781,Epic React v2,8 Bonus. Interviews With Experts,7,"Matt Brophy on Remix, React Router, and Open-Source",2233.04,0.62028889,P24,S4,Depth
+782,Epic React v2,8 Bonus. Interviews With Experts,8,Michelle Beckles on Community Building and Developer Health,2001.33,0.55592500,P24,S4,Depth
+783,Epic React v2,8 Bonus. Interviews With Experts,9,Under the Hood of React 19 with Rick Hanlon,2282.55,0.63404167,P24,S4,Depth
+846,SQL & PostgreSQL,1. Introduction,1,Introduction,717.57,0.19932500,Not assigned,Not in v17,Reference only
+847,SQL & PostgreSQL,1. Introduction,2,SQL Setup with Docker,493.74,0.13715000,Not assigned,Not in v17,Reference only
+848,SQL & PostgreSQL,"10. Views, Subqueries & Arrays",1,Creating Views & Inserting Data,555.46,0.15429444,Not assigned,Not in v17,Reference only
+849,SQL & PostgreSQL,"10. Views, Subqueries & Arrays",2,Joining Between Views,395.41,0.10983611,Not assigned,Not in v17,Reference only
+850,SQL & PostgreSQL,"10. Views, Subqueries & Arrays",3,Optimizing Queries with Materialized Views,517.06,0.14362778,Not assigned,Not in v17,Reference only
+851,SQL & PostgreSQL,"10. Views, Subqueries & Arrays",4,Indexing Materialized Views,176.79,0.04910833,Not assigned,Not in v17,Reference only
+852,SQL & PostgreSQL,"10. Views, Subqueries & Arrays",5,Using Subqueries,292.63,0.08128611,Not assigned,Not in v17,Reference only
+853,SQL & PostgreSQL,"10. Views, Subqueries & Arrays",6,Creating an Array from a Subquery,349.89,0.09719167,Not assigned,Not in v17,Reference only
+854,SQL & PostgreSQL,"11. Transactions, Window Functions, and Self Join",1,Transactions,809.92,0.22497778,Not assigned,Not in v17,App pool
+855,SQL & PostgreSQL,"11. Transactions, Window Functions, and Self Join",2,Window Functions,519.83,0.14439722,Not assigned,Not in v17,Reference only
+856,SQL & PostgreSQL,"11. Transactions, Window Functions, and Self Join",3,Self Join,357.38,0.09927222,Not assigned,Not in v17,Reference only
+857,SQL & PostgreSQL,12. Wrapping Up,1,Wrapping Up,215.62,0.05989444,Not assigned,Not in v17,Reference only
+858,SQL & PostgreSQL,2. Databases and Tables,1,SQL Overview & Creating a Database,851.46,0.23651667,Not assigned,Not in v17,App pool
+859,SQL & PostgreSQL,2. Databases and Tables,2,Creating & Populating a Table,594.20,0.16505556,Not assigned,Not in v17,App pool
+860,SQL & PostgreSQL,2. Databases and Tables,3,Altering a Table & Postgres Data Types,635.14,0.17642778,Not assigned,Not in v17,App pool
+861,SQL & PostgreSQL,3. SQL Commands,1,Inserting Data and Managing Conflicts,826.00,0.22944444,Not assigned,Not in v17,App pool
+862,SQL & PostgreSQL,3. SQL Commands,2,Updating & Deleting Data,452.97,0.12582500,Not assigned,Not in v17,App pool
+863,SQL & PostgreSQL,3. SQL Commands,3,"Selecting, Paginating, & Using Where Clauses",956.80,0.26577778,Not assigned,Not in v17,App pool
+864,SQL & PostgreSQL,3. SQL Commands,4,"Using LIKE, ILIKE, & SQL Functions",523.14,0.14531667,Not assigned,Not in v17,App pool
+865,SQL & PostgreSQL,3. SQL Commands,5,node-postgres & SQL Injection,549.70,0.15269444,Not assigned,Not in v17,App pool
+866,SQL & PostgreSQL,3. SQL Commands,6,Ingredients API Exercise,491.71,0.13658611,Not assigned,Not in v17,App pool
+867,SQL & PostgreSQL,3. SQL Commands,7,Ingredients API Solution,837.21,0.23255833,Not assigned,Not in v17,App pool
+868,SQL & PostgreSQL,4. Joins and Constraints,1,Understanding Relationships & Joins,705.26,0.19590556,Not assigned,Not in v17,App pool
+869,SQL & PostgreSQL,4. Joins and Constraints,2,"Left, Right, & Outer Joins",395.24,0.10978889,Not assigned,Not in v17,App pool
+870,SQL & PostgreSQL,4. Joins and Constraints,3,Natural & Cross Joins,224.58,0.06238333,Not assigned,Not in v17,App pool
+871,SQL & PostgreSQL,4. Joins and Constraints,4,Foreign Keys & Managing References,394.41,0.10955833,Not assigned,Not in v17,App pool
+872,SQL & PostgreSQL,4. Joins and Constraints,5,Many-to-Many Relationship,783.77,0.21771389,Not assigned,Not in v17,App pool
+873,SQL & PostgreSQL,4. Joins and Constraints,6,Using the CHECK Constraint,362.54,0.10070556,Not assigned,Not in v17,App pool
+874,SQL & PostgreSQL,4. Joins and Constraints,7,Using the DISTINCT Statement,529.22,0.14700556,Not assigned,Not in v17,App pool
+875,SQL & PostgreSQL,4. Joins and Constraints,8,Recipes Exercise,239.89,0.06663611,Not assigned,Not in v17,App pool
+876,SQL & PostgreSQL,4. Joins and Constraints,9,Recipes Solution,857.24,0.23812222,Not assigned,Not in v17,App pool
+877,SQL & PostgreSQL,5. JSONB,1,JSON vs. JSONB,639.89,0.17774722,Not assigned,Not in v17,Reference only
+878,SQL & PostgreSQL,5. JSONB,2,Adding JSONB to Recipes Table,625.96,0.17387778,Not assigned,Not in v17,Reference only
+879,SQL & PostgreSQL,5. JSONB,3,When to Use JSONB,285.21,0.07922500,Not assigned,Not in v17,Reference only
+880,SQL & PostgreSQL,6. Aggregation,1,Understanding Aggregation,309.18,0.08588333,Not assigned,Not in v17,Reference only
+881,SQL & PostgreSQL,6. Aggregation,2,Filtering Aggregates with HAVING,427.31,0.11869722,Not assigned,Not in v17,Reference only
+882,SQL & PostgreSQL,7. Functions Triggers and Procedures,1,Storing Queries with Functions,838.72,0.23297778,Not assigned,Not in v17,Reference only
+883,SQL & PostgreSQL,7. Functions Triggers and Procedures,2,Functions vs. Procedures,463.32,0.12870000,Not assigned,Not in v17,Reference only
+884,SQL & PostgreSQL,7. Functions Triggers and Procedures,3,Calling Functions with Triggers,538.99,0.14971944,Not assigned,Not in v17,Reference only
+885,SQL & PostgreSQL,8. The Movie Database,1,The Movie Database Setup,396.14,0.11003889,Not assigned,Not in v17,Reference only
+886,SQL & PostgreSQL,8. The Movie Database,2,The Movie Database Exercise,263.40,0.07316667,Not assigned,Not in v17,Reference only
+887,SQL & PostgreSQL,8. The Movie Database,3,The Movie Database Solution Most Money,172.65,0.04795833,Not assigned,Not in v17,Reference only
+888,SQL & PostgreSQL,8. The Movie Database,4,The Movie Database Solution Keanu Reeves,361.75,0.10048611,Not assigned,Not in v17,Reference only
+889,SQL & PostgreSQL,8. The Movie Database,5,The Movie Database Solution Most Revenue,642.05,0.17834722,Not assigned,Not in v17,Reference only
+890,SQL & PostgreSQL,8. The Movie Database,6,The Movie Database Solution Most Keywords,210.28,0.05841111,Not assigned,Not in v17,Reference only
+891,SQL & PostgreSQL,8. The Movie Database,7,The Movie Database Solution Most Movies,303.81,0.08439167,Not assigned,Not in v17,Reference only
+892,SQL & PostgreSQL,8. The Movie Database,8,Setup pgAdmin,451.43,0.12539722,Not assigned,Not in v17,Reference only
+893,SQL & PostgreSQL,9. Query Performance,1,Analyzing Queries with EXPLAIN,777.73,0.21603611,Not assigned,Not in v17,App pool
+894,SQL & PostgreSQL,9. Query Performance,2,Identifying what to Index,336.70,0.09352778,Not assigned,Not in v17,App pool
+895,SQL & PostgreSQL,9. Query Performance,3,Creating an Index,559.74,0.15548333,Not assigned,Not in v17,App pool
+896,SQL & PostgreSQL,9. Query Performance,4,Using a GIN Index,603.35,0.16759722,Not assigned,Not in v17,App pool
+897,SQL & PostgreSQL,9. Query Performance,5,Creating a Partial Index,337.58,0.09377222,Not assigned,Not in v17,App pool
+898,SQL & PostgreSQL,9. Query Performance,6,Indexing a Derivative Value,350.49,0.09735833,Not assigned,Not in v17,App pool
+969,Intro to Node v3,1. Introduction,1,Introduction,260.33,0.07231389,Not assigned,S2,App pool
+970,Intro to Node v3,2. Node Basics,2,History of Node.js,225.96,0.06276667,Not assigned,S2,App pool
+971,Intro to Node v3,2. Node Basics,3,Non-Blocking IO,355.25,0.09868056,Not assigned,S2,App pool
+972,Intro to Node v3,2. Node Basics,4,Hello World,576.71,0.16019722,Not assigned,S2,App pool
+973,Intro to Node v3,2. Node Basics,5,Browser vs Node.js,468.33,0.13009167,Not assigned,S2,App pool
+974,Intro to Node v3,3. Creating a CLI,6,Process & Environment,568.90,0.15802778,Not assigned,S2,App pool
+975,Intro to Node v3,3. Creating a CLI,7,Custom CLI Setup,762.43,0.21178611,Not assigned,S2,App pool
+976,Intro to Node v3,3. Creating a CLI,8,Processing CLI Arguments,242.81,0.06744722,Not assigned,S2,App pool
+977,Intro to Node v3,4. Modules,10,Importing & Exporting Modules,424.29,0.11785833,Not assigned,S2,App pool
+978,Intro to Node v3,4. Modules,11,Thinking in Modules,403.57,0.11210278,Not assigned,S2,App pool
+979,Intro to Node v3,4. Modules,12,Internal & 3rd-Party Modules,606.27,0.16840833,Not assigned,S2,App pool
+980,Intro to Node v3,4. Modules,13,Using the yargs Module,443.51,0.12319722,Not assigned,S2,App pool
+981,Intro to Node v3,4. Modules,14,Notes App Commands,428.69,0.11908056,Not assigned,S2,App pool
+982,Intro to Node v3,4. Modules,9,Modules Overview,430.90,0.11969444,Not assigned,S2,App pool
+983,Intro to Node v3,5. File IO,15,Async Code,1125.86,0.31273889,Not assigned,S2,App pool
+984,Intro to Node v3,5. File IO,16,FS Module,750.98,0.20860556,Not assigned,S2,App pool
+985,Intro to Node v3,5. File IO,17,Using a File as a DB,577.44,0.16040000,Not assigned,S2,App pool
+986,Intro to Node v3,5. File IO,18,CRUD Methods Create,763.06,0.21196111,Not assigned,S2,App pool
+987,Intro to Node v3,5. File IO,19,CRUD Methods Read & Delete,704.44,0.19567778,Not assigned,S2,App pool
+988,Intro to Node v3,5. File IO,20,Using the CRUD Methods,909.74,0.25270556,Not assigned,S2,App pool
+989,Intro to Node v3,6. Testing,21,Types of Tests,399.10,0.11086111,Not assigned,S2,Reference only
+990,Intro to Node v3,6. Testing,22,Unit Testing with Jest,650.35,0.18065278,Not assigned,S2,Reference only
+991,Intro to Node v3,6. Testing,23,Testing with Mocks,769.70,0.21380556,Not assigned,S2,Reference only
+992,Intro to Node v3,6. Testing,24,Additional Test Examples,179.68,0.04991111,Not assigned,S2,Reference only
+993,Intro to Node v3,7. Servers,25,Creating a Basic Server,789.29,0.21924722,Not assigned,S2,App pool
+994,Intro to Node v3,7. Servers,26,Interpolating Data & Formatting Notes,441.61,0.12266944,Not assigned,S2,App pool
+995,Intro to Node v3,7. Servers,27,Sending Notes to the Client,497.03,0.13806389,Not assigned,S2,App pool
+996,Intro to Node v3,8. Wrapping Up,28,Wrapping Up,404.27,0.11229722,Not assigned,S2,App pool
+997,Hard Parts v3,.,1,Introduction,498.43,0.13845278,P13,S2,App pool
+998,Hard Parts v3,.,10,Pair Programming,395.06,0.10973889,P13,S2,App pool
+999,Hard Parts v3,.,11,Closure,361.36,0.10037778,P13,S2,App pool
+1000,Hard Parts v3,.,12,Return a Function,760.39,0.21121944,P13,S2,App pool
+1001,Hard Parts v3,.,13,Calling Function within Function,545.91,0.15164167,P13,S2,App pool
+1002,Hard Parts v3,.,14,Function Scope Backpack,673.94,0.18720556,P13,S2,App pool
+1003,Hard Parts v3,.,15,Function Scope Q&A,495.60,0.13766667,P13,S2,App pool
+1004,Hard Parts v3,.,16,Closure Scope,342.58,0.09516111,P13,S2,App pool
+1005,Hard Parts v3,.,17,Multiple Closures,591.96,0.16443333,P13,S2,App pool
+1006,Hard Parts v3,.,18,Multiple Closures Q&A,625.99,0.17388611,P13,S2,App pool
+1007,Hard Parts v3,.,19,Closure Use Cases,375.41,0.10428056,P13,S2,App pool
+1008,Hard Parts v3,.,2,Execution Context,803.94,0.22331667,P13,S2,App pool
+1009,Hard Parts v3,.,20,Math Operators & User-Submitted Data,763.86,0.21218333,P13,S2,App pool
+1010,Hard Parts v3,.,21,Math Operator Type Coercion,744.61,0.20683611,P13,S2,App pool
+1011,Hard Parts v3,.,22,ToBoolean Coercion,519.95,0.14443056,P13,S2,App pool
+1012,Hard Parts v3,.,23,Coercion Rules & Operators,434.97,0.12082500,P13,S2,App pool
+1013,Hard Parts v3,.,24,Stack Memory vs. Heap Memory,960.53,0.26681389,P13,S2,App pool
+1014,Hard Parts v3,.,25,Date Objects,783.88,0.21774444,P14,S2,App pool
+1015,Hard Parts v3,.,26,ToPrimitive Coercion,717.65,0.19934722,P14,S2,App pool
+1016,Hard Parts v3,.,27,Implement @@toPrimitive,1097.63,0.30489722,P14,S2,App pool
+1017,Hard Parts v3,.,28,Symbols & Metaprogramming,602.90,0.16747222,P14,S2,App pool
+1018,Hard Parts v3,.,29,Synchronous Execution Review,492.06,0.13668333,P14,S2,App pool
+1019,Hard Parts v3,.,3,Call Stack,415.48,0.11541111,P13,S2,App pool
+1020,Hard Parts v3,.,30,Asynchronous Code Overview,744.34,0.20676111,P14,S2,App pool
+1021,Hard Parts v3,.,31,JavaScript vs. Browser APIs,679.11,0.18864167,P14,S2,App pool
+1022,Hard Parts v3,.,32,Callback Queue,784.78,0.21799444,P14,S2,App pool
+1023,Hard Parts v3,.,33,Event Loop,318.02,0.08833889,P14,S2,App pool
+1024,Hard Parts v3,.,34,Promises Overview,399.17,0.11088056,P14,S2,App pool
+1025,Hard Parts v3,.,35,Promises and the Fetch API,1401.20,0.38922222,P14,S2,App pool
+1026,Hard Parts v3,.,36,Deferred Promise Functionality,658.36,0.18287778,P14,S2,App pool
+1027,Hard Parts v3,.,37,setTimeout & fetch Execution,838.64,0.23295556,P14,S2,App pool
+1028,Hard Parts v3,.,38,Microtask Queue,703.44,0.19540000,P14,S2,App pool
+1029,Hard Parts v3,.,39,Microtask Queue Q&A,671.70,0.18658333,P14,S2,App pool
+1030,Hard Parts v3,.,4,Callbacks & Higher Order Functions,387.89,0.10774722,P13,S2,App pool
+1031,Hard Parts v3,.,40,Object-Oriented JavaScript,432.57,0.12015833,P15,S2,App pool
+1032,Hard Parts v3,.,41,Create JavaScript Objects,368.40,0.10233333,P15,S2,App pool
+1033,Hard Parts v3,.,42,Generate Objects Using a Function,675.34,0.18759444,P15,S2,App pool
+1034,Hard Parts v3,.,43,Prototype Chain,370.70,0.10297222,P15,S2,App pool
+1035,Hard Parts v3,.,44,Prototypes & Object.create(),1093.59,0.30377500,P15,S2,App pool
+1036,Hard Parts v3,.,45,hasOwnProperty & Object Prototype,614.81,0.17078056,P15,S2,App pool
+1037,Hard Parts v3,.,46,Arrow Functions & this Keyword,723.99,0.20110833,P15,S2,App pool
+1038,Hard Parts v3,.,47,The new Keyword,545.01,0.15139167,P15,S2,App pool
+1039,Hard Parts v3,.,48,Refactor userCreator with new Keyword,1038.17,0.28838056,P15,S2,App pool
+1040,Hard Parts v3,.,49,The class Keyword,555.05,0.15418056,P15,S2,App pool
+1041,Hard Parts v3,.,5,Copy and Change an Array,945.58,0.26266111,P13,S2,App pool
+1042,Hard Parts v3,.,50,Public Static Fields,875.81,0.24328056,P15,S2,App pool
+1043,Hard Parts v3,.,51,Public Instance Fields,602.07,0.16724167,P15,S2,App pool
+1044,Hard Parts v3,.,52,Private Instance Fields,413.78,0.11493889,P15,S2,App pool
+1045,Hard Parts v3,.,53,Private Static Fields,958.86,0.26635000,P15,S2,App pool
+1046,Hard Parts v3,.,54,Wrapping up,246.08,0.06835556,P15,S2,App pool
+1047,Hard Parts v3,.,6,Pass a Function as an Argument,936.10,0.26002778,P13,S2,App pool
+1048,Hard Parts v3,.,7,Declarative & Readable Code,368.50,0.10236111,P13,S2,App pool
+1049,Hard Parts v3,.,8,Arrow Functions,786.92,0.21858889,P13,S2,App pool
+1050,Hard Parts v3,.,9,Non-Mutating Array Methods,861.36,0.23926667,P13,S2,App pool
+1051,Testing Fundamentals,.,1,Introduction,480.11,0.13336389,Not assigned,S2,App pool
+1052,Testing Fundamentals,.,2,Course-Overview,449.95,0.12498611,Not assigned,S2,App pool
+1053,Testing Fundamentals,.,3,Anatomy-of-a-Test,346.88,0.09635556,Not assigned,S2,App pool
+1054,Testing Fundamentals,.,4,Writing-Your-First-Test,328.49,0.09124722,Not assigned,S2,App pool
+1055,Testing Fundamentals,.,5,Simple-Tests-Exercise,351.98,0.09777222,Not assigned,S2,App pool
+1056,Testing Fundamentals,.,6,Testing-Guidelines,509.24,0.14145556,Not assigned,S2,App pool
+1057,Testing Fundamentals,.,7,Testing-for-Invalid-Input,885.32,0.24592222,Not assigned,S2,App pool
+1058,Testing Fundamentals,.,8,Testing-for-Edge-Cases-Exercise,784.28,0.21785556,Not assigned,S2,App pool
+1059,Testing Fundamentals,.,9,Referential-Equality,506.04,0.14056667,Not assigned,S2,App pool
+1060,Testing Fundamentals,.,10,Testing-Randomness,262.10,0.07280556,Not assigned,S2,App pool
+1061,Testing Fundamentals,.,11,Asymmetric-Matchers-Exercise,1317.32,0.36592222,Not assigned,S2,App pool
+1062,Testing Fundamentals,.,12,BeforeAfter-Hooks-_-Async-Code,294.43,0.08178611,Not assigned,S2,App pool
+1063,Testing Fundamentals,.,13,DOM-Testing-Tools,318.48,0.08846667,Not assigned,S2,App pool
+1064,Testing Fundamentals,.,14,Testing-Buttons,467.33,0.12981389,Not assigned,S2,App pool
+1065,Testing Fundamentals,.,15,Using-Testing-Library-Utilities,633.50,0.17597222,Not assigned,S2,App pool
+1066,Testing Fundamentals,.,16,Exploring-the-Accident-Counter-Project,658.09,0.18280278,Not assigned,S2,App pool
+1067,Testing Fundamentals,.,17,Accident-Counter-Exercise,527.56,0.14654444,Not assigned,S2,App pool
+1068,Testing Fundamentals,.,18,Accident-Counter-Solution,848.71,0.23575278,Not assigned,S2,App pool
+1069,Testing Fundamentals,.,19,Searching-DOM,210.18,0.05838333,Not assigned,S2,App pool
+1070,Testing Fundamentals,.,20,Test-Doubles,497.03,0.13806389,Not assigned,S2,App pool
+1071,Testing Fundamentals,.,21,Spies,303.07,0.08418611,Not assigned,S2,App pool
+1072,Testing Fundamentals,.,22,Mocks,922.55,0.25626389,Not assigned,S2,App pool
+1073,Testing Fundamentals,.,23,Alert-Spy-Exercise,763.63,0.21211944,Not assigned,S2,App pool
+1074,Testing Fundamentals,.,24,Mocking-Dependencies,1220.29,0.33896944,Not assigned,S2,App pool
+1075,Testing Fundamentals,.,25,Mocking-Time,475.84,0.13217778,Not assigned,S2,App pool
+1076,Testing Fundamentals,.,26,Playwright,612.88,0.17024444,Not assigned,S2,Reference only
+1077,Testing Fundamentals,.,27,Testing-the-Counter-with-Playwright,428.53,0.11903611,Not assigned,S2,Reference only
+1078,Testing Fundamentals,.,28,Mock-Service-Worker,567.90,0.15775000,Not assigned,S2,App pool
+1079,Testing Fundamentals,.,29,Wrapping-Up,227.56,0.06321111,Not assigned,S2,App pool
+1233,Playwright,.,1,Introduction,511.62,0.14211667,Not assigned,S2,App pool
+1234,Playwright,.,10,Configuring Playwright,1256.04,0.34890000,Not assigned,S2,App pool
+1235,Playwright,.,11,Authentication with Playwright,867.48,0.24096667,Not assigned,S2,App pool
+1236,Playwright,.,12,Configuring Auth,895.38,0.24871667,Not assigned,S2,App pool
+1237,Playwright,.,13,Saving & Loading State,602.07,0.16724167,Not assigned,S2,App pool
+1238,Playwright,.,14,Recording HARs for Network Isolation,445.01,0.12361389,Not assigned,S2,App pool
+1239,Playwright,.,15,Generating a HAR file,590.83,0.16411944,Not assigned,S2,App pool
+1240,Playwright,.,16,Playing Back a HAR File,530.60,0.14738889,Not assigned,S2,App pool
+1241,Playwright,.,17,Route-Based Network Interception,548.80,0.15244444,Not assigned,S2,App pool
+1242,Playwright,.,18,Visual Regression Tests,900.01,0.25000278,Not assigned,S2,App pool
+1243,Playwright,.,19,"Traces, Screenshots, & Videos",704.21,0.19561389,Not assigned,S2,App pool
+1244,Playwright,.,2,End-to-End Testing with Playwright,632.62,0.17572778,Not assigned,S2,App pool
+1245,Playwright,.,20,Adding an Agent Loop,1050.84,0.29190000,Not assigned,S2,Later AI reference
+1246,Playwright,.,21,Git Hooks,466.11,0.12947500,Not assigned,S2,App pool
+1247,Playwright,.,22,Playwright MCP vs CLI,669.21,0.18589167,Not assigned,S2,Later AI reference
+1248,Playwright,.,23,Wrapping Up,598.34,0.16620556,Not assigned,S2,App pool
+1249,Playwright,.,3,Course Project Setup,553.17,0.15365833,Not assigned,S2,App pool
+1250,Playwright,.,4,Understanding Playwright Tests,675.82,0.18772778,Not assigned,S2,App pool
+1251,Playwright,.,5,Creating Your First Test,283.67,0.07879722,Not assigned,S2,App pool
+1252,Playwright,.,6,Testing Strategies with AI,1217.90,0.33830556,Not assigned,S2,Later AI reference
+1253,Playwright,.,7,Playwright Locators Exercise,336.32,0.09342222,Not assigned,S2,App pool
+1254,Playwright,.,8,Playwright Locators Solution,805.14,0.22365000,Not assigned,S2,App pool
+1255,Playwright,.,9,Playwright Playground & Codegen,1270.32,0.35286667,Not assigned,S2,App pool
+1473,NestJS Fundamentals,.,1,Introduction to NestJS,234.37,0.06510278,P15,S2,App pool
+1474,NestJS Fundamentals,.,2,Installing the NestJS CLI (command-line interface),87.33,0.02425833,P15,S2,App pool
+1475,NestJS Fundamentals,.,3,Generating our first NestJS Application,92.43,0.02567500,P20,S2,App pool
+1476,NestJS Fundamentals,.,4,What’s inside a NestJS Application,244.60,0.06794444,P15,S2,App pool
+1477,NestJS Fundamentals,.,5,Prerequisite - Install Insomnia,29.70,0.00825000,P15,S2,App pool
+1478,NestJS Fundamentals,.,6,Running NestJS in Development Mode,66.40,0.01844444,P20,S2,App pool
+1479,NestJS Fundamentals,.,7,Creating a Basic Controller,292.37,0.08121389,P20,S2,App pool
+1480,NestJS Fundamentals,.,8,Use Route Parameters,125.13,0.03475833,P20,S2,App pool
+1481,NestJS Fundamentals,.,9,Handling Request Body - Payload,108.50,0.03013889,P20,S2,App pool
+1482,NestJS Fundamentals,.,10,Response Status Codes,253.03,0.07028611,P15,S2,App pool
+1483,NestJS Fundamentals,.,11,Handling Update and Delete Requests,184.70,0.05130556,P20,S2,App pool
+1484,NestJS Fundamentals,.,12,Implement Pagination with Query Parameters,139.33,0.03870278,P15,S2,App pool
+1485,NestJS Fundamentals,.,16,Introduction to Data Transfer Objects,389.73,0.10825833,P20,S2,App pool
+1486,NestJS Fundamentals,.,17,Validate Input Data with Data Transfer Objects,444.77,0.12354722,P20,S2,App pool
+1487,NestJS Fundamentals,.,18,Handling Malicious Request Data,129.63,0.03600833,P21,S2,App pool
+1488,NestJS Fundamentals,.,19,Auto-transform Payloads to DTO instances,181.87,0.05051944,P21,S2,App pool
+1489,NestJS Fundamentals,.,20,Before we Get Started,46.93,0.01303611,P21,S2,App pool
+1490,NestJS Fundamentals,.,21,Prerequisite - Install Docker,129.77,0.03604722,P21,S2,App pool
+1491,NestJS Fundamentals,.,22,Running PostgreSQL,186.87,0.05190833,P21,S2,App pool
+1492,NestJS Fundamentals,.,23,Introducing the TypeORM Module,244.40,0.06788889,P22,S2,App pool
+1493,NestJS Fundamentals,.,24,Creating a TypeORM Entity,240.33,0.06675833,P22,S2,App pool
+1494,NestJS Fundamentals,.,25,Using Repository to Access Database,422.37,0.11732500,P22,S2,App pool
+1495,NestJS Fundamentals,.,26,Create a Relation between two Entities,374.07,0.10390833,P23,S2,App pool
+1496,NestJS Fundamentals,.,27,Retrieve Entities with their Relations,194.30,0.05397222,P24,S2,App pool
+1497,NestJS Fundamentals,.,28,Using Cascading Inserts and Updates,289.47,0.08040833,P22,S2,App pool
+1498,NestJS Fundamentals,.,29,Adding Pagination,295.00,0.08194444,P21,S2,App pool
+1499,NestJS Fundamentals,.,30,Use Transactions,333.60,0.09266667,P20,S2,App pool
+1500,NestJS Fundamentals,.,31,Adding Indexes to Entities,54.83,0.01523056,P20,S2,App pool
+1501,NestJS Fundamentals,.,32,Setting up Migrations,417.40,0.11594444,P20,S2,App pool
+1502,NestJS Fundamentals,.,33,Understand Dependency Injection,239.67,0.06657500,P20,S2,App pool
+1503,NestJS Fundamentals,.,34,Control NestJS Module Encapsulation,186.53,0.05181389,P20,S2,App pool
+1504,NestJS Fundamentals,.,35,Diving Into Custom Providers,77.97,0.02165833,P32,S2,App pool
+1505,NestJS Fundamentals,.,36,Value based Providers,56.47,0.01568611,P32,S2,App pool
+1506,NestJS Fundamentals,.,37,Non-class-based Provider Tokens,190.23,0.05284167,P32,S2,App pool
+1507,NestJS Fundamentals,.,38,Class Providers,63.73,0.01770278,P32,S2,App pool
+1508,NestJS Fundamentals,.,39,Factory Providers,140.70,0.03908333,P20,S2,App pool
+1509,NestJS Fundamentals,.,40,Leverage Async Providers,128.53,0.03570278,P20,S2,App pool
+1510,NestJS Fundamentals,.,41,Create a Dynamic Module,235.03,0.06528611,P22,S2,App pool
+1511,NestJS Fundamentals,.,42,Control Providers Scope,239.33,0.06648056,P22,S2,App pool
+1512,NestJS Fundamentals,.,43,Diving Deeper Into Request-Scoped Providers,203.90,0.05663889,P22,S2,App pool
+1513,NestJS Fundamentals,.,44,Introducing the Config Module,281.13,0.07809167,P22,S2,App pool
+1514,NestJS Fundamentals,.,45,Custom Environment File Paths,77.47,0.02151944,P23,S2,App pool
+1515,NestJS Fundamentals,.,46,Schema Validation,179.93,0.04998056,P23,S2,App pool
+1516,NestJS Fundamentals,.,47,Using the Config Service,139.47,0.03874167,P23,S2,App pool
+1517,NestJS Fundamentals,.,48,Custom Configuration Files,272.20,0.07561111,P24,S2,App pool
+1518,NestJS Fundamentals,.,49,Configuration Namespaces and Partial Registration,298.00,0.08277778,P24,S2,App pool
+1519,NestJS Fundamentals,.,50,Asynchronously Configure Dynamic Modules,188.73,0.05242500,P24,S2,App pool
+1520,NestJS Fundamentals,.,51,Introducing More Building Blocks,140.83,0.03911944,P21,S2,App pool
+1521,NestJS Fundamentals,.,52,Understanding Binding Techniques,379.20,0.10533333,P21,S2,App pool
+1522,NestJS Fundamentals,.,53,Catch Exceptions with Filters,444.10,0.12336111,P25,S2,App pool
+1523,NestJS Fundamentals,.,54,Protect Routes with Guards,459.67,0.12768611,P25,S2,App pool
+1524,NestJS Fundamentals,.,55,Using Metadata to Build Generic Guards or Interceptors,605.27,0.16813056,P25,S2,App pool
+1525,NestJS Fundamentals,.,56,Add Pointcuts with Interceptors,421.50,0.11708333,P25,S2,App pool
+1526,NestJS Fundamentals,.,57,Handling Timeouts with Interceptors,242.23,0.06728611,P27,S2,App pool
+1527,NestJS Fundamentals,.,58,Creating Custom Pipes,348.37,0.09676944,P27,S2,App pool
+1528,NestJS Fundamentals,.,59,Bonus - Add Request Logging with Middleware,375.43,0.10428611,P27,S2,App pool
+1529,NestJS Fundamentals,.,60,Bonus - Create Custom Param Decorators,229.83,0.06384167,P27,S2,App pool
+1530,NestJS Fundamentals,.,61,Introducing the Swagger Module,224.70,0.06241667,P27,S2,App pool
+1531,NestJS Fundamentals,.,62,Enabling CLI Plugin,222.43,0.06178611,P27,S2,App pool
+1532,NestJS Fundamentals,.,63,Decorating Model Properties,80.67,0.02240833,P28,S2,App pool
+1533,NestJS Fundamentals,.,64,Adding Example Responses,123.87,0.03440833,P28,S2,App pool
+1534,NestJS Fundamentals,.,65,Using Tags to Group Resources,64.60,0.01794444,P28,S2,App pool
+1535,NestJS Fundamentals,.,66,Introduction to Jest,110.70,0.03075000,P27,S2,App pool
+1536,NestJS Fundamentals,.,67,Getting Started with Test Suites,524.27,0.14563056,P27,S2,App pool
+1537,NestJS Fundamentals,.,68,Adding Unit Tests,463.80,0.12883333,P27,S2,App pool
+1538,NestJS Fundamentals,.,69,Diving Into e2e Tests,368.90,0.10247222,P26,Drop,App pool
+1539,NestJS Fundamentals,.,70,Creating our First e2e Test,418.43,0.11623056,P26,Drop,App pool
+1540,NestJS Fundamentals,.,71,Implementing e2e Test Logic,251.77,0.06993611,P26,Drop,App pool
+1541,NestJS Fundamentals,.,72,Before we Get Started,43.30,0.01202778,P26,Drop,Omit Mongo track
+1542,NestJS Fundamentals,.,73,Prerequisite - Install Docker,151.07,0.04196389,P26,Drop,Omit Mongo track
+1543,NestJS Fundamentals,.,74,Running MongoDB,179.43,0.04984167,P26,Drop,Omit Mongo track
+1544,NestJS Fundamentals,.,75,Introducing the Mongoose Module,165.93,0.04609167,P26,Drop,Omit Mongo track
+1545,NestJS Fundamentals,.,76,Creating a Mongoose Model,291.20,0.08088889,P26,Drop,Omit Mongo track
+1546,NestJS Fundamentals,.,77,Using a Mongoose Model to Access MongoDB,521.67,0.14490833,P26,Drop,Omit Mongo track
+1547,NestJS Fundamentals,.,78,Adding Pagination,296.53,0.08236944,P26,Drop,Omit Mongo track
+1548,NestJS Fundamentals,.,79,Use Transactions,363.20,0.10088889,P26,Drop,Omit Mongo track
+1549,NestJS Fundamentals,.,80,Adding Indexes to Schemas,77.47,0.02151944,P26,Drop,Omit Mongo track
+1852,Ultimate Patterns Pt 1,01 - Getting Started (5m),1,Introduction,100.57,0.02793611,Not assigned,Option,Optional course
+1853,Ultimate Patterns Pt 1,01 - Getting Started (5m),2,What are Design Patterns,154.85,0.04301389,Not assigned,Option,Optional course
+1854,Ultimate Patterns Pt 1,01 - Getting Started (5m),3,How to Take This Course,94.83,0.02634167,Not assigned,Option,Optional course
+1855,Ultimate Patterns Pt 1,02 - The Essentials (33m),1,Introduction,63.77,0.01771389,Not assigned,Option,Optional course
+1856,Ultimate Patterns Pt 1,02 - The Essentials (33m),10,UML,219.40,0.06094444,Not assigned,Option,Optional course
+1857,Ultimate Patterns Pt 1,02 - The Essentials (33m),2,Getting Started with Java,150.17,0.04171389,Not assigned,Option,Optional course
+1858,Ultimate Patterns Pt 1,02 - The Essentials (33m),3,Classes,251.00,0.06972222,Not assigned,Option,Optional course
+1859,Ultimate Patterns Pt 1,02 - The Essentials (33m),4,Coupling,119.57,0.03321389,Not assigned,Option,Optional course
+1860,Ultimate Patterns Pt 1,02 - The Essentials (33m),5,Interfaces,342.78,0.09521667,Not assigned,Option,Optional course
+1861,Ultimate Patterns Pt 1,02 - The Essentials (33m),6,Encapsulation,308.74,0.08576111,Not assigned,Option,Optional course
+1862,Ultimate Patterns Pt 1,02 - The Essentials (33m),7,Abstraction,247.50,0.06875000,Not assigned,Option,Optional course
+1863,Ultimate Patterns Pt 1,02 - The Essentials (33m),8,Inheritance,142.23,0.03950833,Not assigned,Option,Optional course
+1864,Ultimate Patterns Pt 1,02 - The Essentials (33m),9,Polymorphism,226.57,0.06293611,Not assigned,Option,Optional course
+1865,Ultimate Patterns Pt 1,03 - Memento Pattern (13m),1,The Problem,111.51,0.03097500,Not assigned,Option,Optional course
+1866,Ultimate Patterns Pt 1,03 - Memento Pattern (13m),2,Solution,348.33,0.09675833,Not assigned,Option,Optional course
+1867,Ultimate Patterns Pt 1,03 - Memento Pattern (13m),3,Implementation,350.98,0.09749444,Not assigned,Option,Optional course
+1868,Ultimate Patterns Pt 1,04 - State Pattern (25m),1,The Problem,323.53,0.08986944,Not assigned,Option,Optional course
+1869,Ultimate Patterns Pt 1,04 - State Pattern (25m),2,Solution,193.17,0.05365833,Not assigned,Option,Optional course
+1870,Ultimate Patterns Pt 1,04 - State Pattern (25m),3,Implementation,392.13,0.10892500,Not assigned,Option,Optional course
+1871,Ultimate Patterns Pt 1,04 - State Pattern (25m),4,Abusing Patterns,107.03,0.02973056,Not assigned,Option,Optional course
+1872,Ultimate Patterns Pt 1,04 - State Pattern (25m),5,Abusing the State Pattern,485.45,0.13484722,Not assigned,Option,Optional course
+1873,Ultimate Patterns Pt 1,05 - Iterator Pattern (21m),1,The Problem,367.13,0.10198056,Not assigned,Option,Optional course
+1874,Ultimate Patterns Pt 1,05 - Iterator Pattern (21m),2,Solution,246.00,0.06833333,Not assigned,Option,Optional course
+1875,Ultimate Patterns Pt 1,05 - Iterator Pattern (21m),3,Implementation,445.53,0.12375833,Not assigned,Option,Optional course
+1876,Ultimate Patterns Pt 1,05 - Iterator Pattern (21m),4,Benefits,231.50,0.06430556,Not assigned,Option,Optional course
+1877,Ultimate Patterns Pt 1,06 - Strategy Pattern (13m),1,The Problem,278.48,0.07735556,Not assigned,Option,Optional course
+1878,Ultimate Patterns Pt 1,06 - Strategy Pattern (13m),2,Solution,208.13,0.05781389,Not assigned,Option,Optional course
+1879,Ultimate Patterns Pt 1,06 - Strategy Pattern (13m),3,Implementation,349.33,0.09703611,Not assigned,Option,Optional course
+1880,Ultimate Patterns Pt 1,07 - Template Method Pattern (13m),1,The Problem,219.13,0.06086944,Not assigned,Option,Optional course
+1881,Ultimate Patterns Pt 1,07 - Template Method Pattern (13m),2,Solution,193.60,0.05377778,Not assigned,Option,Optional course
+1882,Ultimate Patterns Pt 1,07 - Template Method Pattern (13m),3,Implementation,364.53,0.10125833,Not assigned,Option,Optional course
+1883,Ultimate Patterns Pt 1,08 - Command Pattern (28m),1,The Problem,113.17,0.03143611,Not assigned,Option,Optional course
+1884,Ultimate Patterns Pt 1,08 - Command Pattern (28m),2,Solution,181.83,0.05050833,Not assigned,Option,Optional course
+1885,Ultimate Patterns Pt 1,08 - Command Pattern (28m),3,Implementation,271.00,0.07527778,Not assigned,Option,Optional course
+1886,Ultimate Patterns Pt 1,08 - Command Pattern (28m),4,Composite Commands,238.30,0.06619444,Not assigned,Option,Optional course
+1887,Ultimate Patterns Pt 1,08 - Command Pattern (28m),5,Undoable Commands,272.33,0.07564722,Not assigned,Option,Optional course
+1888,Ultimate Patterns Pt 1,08 - Command Pattern (28m),6,Implementing Undo Mechanism,662.87,0.18413056,Not assigned,Option,Optional course
+1889,Ultimate Patterns Pt 1,09 - Observer Pattern (18m),1,The Problem,179.23,0.04978611,Not assigned,Option,Optional course
+1890,Ultimate Patterns Pt 1,09 - Observer Pattern (18m),2,Solution,249.40,0.06927778,Not assigned,Option,Optional course
+1891,Ultimate Patterns Pt 1,09 - Observer Pattern (18m),3,Implementation,254.60,0.07072222,Not assigned,Option,Optional course
+1892,Ultimate Patterns Pt 1,09 - Observer Pattern (18m),4,Communication Styles,184.23,0.05117500,Not assigned,Option,Optional course
+1893,Ultimate Patterns Pt 1,09 - Observer Pattern (18m),5,The Push Style,116.67,0.03240833,Not assigned,Option,Optional course
+1894,Ultimate Patterns Pt 1,09 - Observer Pattern (18m),6,The Pull Style,137.40,0.03816667,Not assigned,Option,Optional course
+1895,Ultimate Patterns Pt 1,10 - Mediator Pattern (30m),1,The Problem,233.20,0.06477778,Not assigned,Option,Optional course
+1896,Ultimate Patterns Pt 1,10 - Mediator Pattern (30m),2,Solution,323.17,0.08976944,Not assigned,Option,Optional course
+1897,Ultimate Patterns Pt 1,10 - Mediator Pattern (30m),3,Implementation,535.10,0.14863889,Not assigned,Option,Optional course
+1898,Ultimate Patterns Pt 1,10 - Mediator Pattern (30m),4,Using the Observer Pattern,121.87,0.03385278,Not assigned,Option,Optional course
+1899,Ultimate Patterns Pt 1,10 - Mediator Pattern (30m),5,Implementation Using the Observer Pattern,603.40,0.16761111,Not assigned,Option,Optional course
+1900,Ultimate Patterns Pt 1,11 - Chain of Responsibility (20m),1,The Problem,355.83,0.09884167,Not assigned,Option,Optional course
+1901,Ultimate Patterns Pt 1,11 - Chain of Responsibility (20m),2,Solution,187.33,0.05203611,Not assigned,Option,Optional course
+1902,Ultimate Patterns Pt 1,11 - Chain of Responsibility (20m),3,Implementation,659.17,0.18310278,Not assigned,Option,Optional course
+1903,Ultimate Patterns Pt 1,12 - Visitor Pattern (16m),1,The Problem,311.67,0.08657500,Not assigned,Option,Optional course
+1904,Ultimate Patterns Pt 1,12 - Visitor Pattern (16m),2,Solution,352.00,0.09777778,Not assigned,Option,Optional course
+1905,Ultimate Patterns Pt 1,12 - Visitor Pattern (16m),3,Implementation,335.07,0.09307500,Not assigned,Option,Optional course
+1906,Ultimate Patterns Pt 1,13 - Course Wrap Up,2,What_s Next,34.20,0.00950000,Not assigned,Option,Optional course
+1962,Tomray,.,1,Introduction-_-project-preview,141.97,0.03943611,P20,S2,Reference only
+1963,Tomray,.,10,Exception-filters,1121.18,0.31143889,P20,S2,Reference only
+1964,Tomray,.,11,Dependency-Injection,841.43,0.23373056,P20,S2,Reference only
+1965,Tomray,.,12,E2e-testing,1692.07,0.47001944,P22,S2,Reference only
+1966,Tomray,.,13,CICD-set-up-with-Github-Actions,756.44,0.21012222,P22,S2,Reference only
+1967,Tomray,.,14,Deployment-with-Railway,808.30,0.22452778,P22,S2,Reference only
+1968,Tomray,.,15,Introduction-_-project-preview_2,307.69,0.08546944,P22,S2,App pool
+1969,Tomray,.,16,Project-set-up,405.61,0.11266944,P22,S2,App pool
+1970,Tomray,.,17,Adding-a-Core-module-with-ConfigModule-set-up,956.80,0.26577778,P22,S2,App pool
+1971,Tomray,.,18,Using-an-interceptor-to-enforce-a-consistent-HTTP-response-structure,810.60,0.22516667,P22,S2,App pool
+1972,Tomray,.,19,Security-considerations-_Helmet-_-validation-pipes_,904.94,0.25137222,P22,S2,App pool
+1973,Tomray,.,2,Project-pre-requisites-_-set-up,477.33,0.13259167,P20,S2,Reference only
+1974,Tomray,.,20,Setting-up-a-custom-Logger,2673.34,0.74259444,P22,S2,App pool
+1975,Tomray,.,21,Docker-Compose-set-up-for-Postgres-_-Redis,744.06,0.20668333,P25,S2,App pool
+1976,Tomray,.,22,Interacting-with-the-database-_using-Prisma_,1609.38,0.44705000,P25,S2,Reference only
+1977,Tomray,.,23,Interacting-with-the-cache-_using-Redis_,1299.69,0.36102500,P25,S2,App pool
+1978,Tomray,.,24,Unit-testing,1627.70,0.45213889,P27,S2,App pool
+1979,Tomray,.,25,Integration-_-e2e-testing,3546.20,0.98505556,P27,S2,App pool
+1980,Tomray,.,26,Setting-up-the-CICD-pipeline,660.44,0.18345556,P25,S2,App pool
+1981,Tomray,.,27,Deployment-_with-Railway_,610.64,0.16962222,P25,S2,App pool
+1982,Tomray,.,28,Introduction-_-project-preview_3,223.04,0.06195556,P29,S4,Reference only
+1983,Tomray,.,29,Project-set-up_2,403.20,0.11200000,P29,S4,Reference only
+1984,Tomray,.,3,The-NestJS-lifecycle,525.97,0.14610278,P20,S2,Reference only
+1985,Tomray,.,30,Adding-the-CRUD-endpoints,649.30,0.18036111,P29,S4,Reference only
+1986,Tomray,.,31,Business-logic-creating-a-shortened-URL,2416.90,0.67136111,P29,S4,Reference only
+1987,Tomray,.,32,Business-logic-redirecting-a-short-URL,1893.33,0.52592500,P29,S4,Reference only
+1988,Tomray,.,33,Business-logic-Updating-and-deleting-a-short-URL,460.50,0.12791667,P29,S4,Reference only
+1989,Tomray,.,34,Business-logic-return-list-of-saved-short-URLs,2972.14,0.82559444,P29,S4,Reference only
+1990,Tomray,.,35,API-key-authentication,1039.91,0.28886389,P29,S4,Reference only
+1991,Tomray,.,36,Unit-testing-_2_,3357.05,0.93251389,P27,S2,Reference only
+1992,Tomray,.,37,Integration-testing,586.54,0.16292778,P27,S2,Reference only
+1993,Tomray,.,38,E2e-testing-_2_,1062.46,0.29512778,P30,S2,Reference only
+1994,Tomray,.,39,Deployment-_with-Railway_-_2_,1119.76,0.31104444,P30,S2,Reference only
+1995,Tomray,.,4,Middleware,476.10,0.13225000,P20,S2,Reference only
+1996,Tomray,.,40,Introduction-_-project-preview-_2_,178.77,0.04965833,P28,S4,Reference only
+1997,Tomray,.,41,Project-set-up_3,406.14,0.11281667,P28,S4,Reference only
+1998,Tomray,.,42,Add-logic-for-creating-new-real-estate-listings,1249.84,0.34717778,P28,S4,Reference only
+1999,Tomray,.,43,Attach-image-files-to-HTTP-request,1930.77,0.53632500,P28,S4,Reference only
+2000,Tomray,.,44,Setting-up-the-queue-with-Bull,2447.77,0.67993611,P26,S2,Reference only
+2001,Tomray,.,45,Visualise-the-queue-with-Bull-Board,467.35,0.12981944,P26,S2,Reference only
+2002,Tomray,.,46,Sending-files-to-the-queue-for-processing,1333.01,0.37028056,P26,S2,Reference only
+2003,Tomray,.,47,Uploading-the-file-to-Google-Cloud-Storage,1984.96,0.55137778,P28,S4,Reference only
+2004,Tomray,.,48,Storing-a-reference-to-the-GCP-image,607.57,0.16876944,P28,S4,Reference only
+2005,Tomray,.,49,Unit-testing-_3_,1452.69,0.40352500,P27,S2,Reference only
+2006,Tomray,.,5,Guards,1150.53,0.31959167,P20,S2,Reference only
+2007,Tomray,.,50,Integration-testing-_2_,1480.87,0.41135278,P27,S2,Reference only
+2008,Tomray,.,51,E2E-testing-_3_,1095.17,0.30421389,P27,S2,Reference only
+2009,Tomray,.,52,Deployment-_with-Railway_-_3_,842.28,0.23396667,P30,S2,Reference only
+2010,Tomray,.,53,Introduction-_-project-preview_4,189.27,0.05257500,P31,S4,Reference only
+2011,Tomray,.,54,Monorepo-setup,1163.39,0.32316389,P15,Unassigned,Reference only
+2012,Tomray,.,55,Frontend-setup,363.69,0.10102500,P31,S4,Reference only
+2013,Tomray,.,56,Authentication-with-Google,1302.04,0.36167778,P31,S4,Reference only
+2014,Tomray,.,57,Implementing-browser-sessions-with-refresh-tokens,2208.66,0.61351667,P21,S2,Reference only
+2015,Tomray,.,58,Fetching-the-initial-state-with-HTTP,552.96,0.15360000,P31,S4,Reference only
+2016,Tomray,.,59,Implementing-a-Websocket-client-_-server,981.53,0.27264722,P31,S4,Reference only
+2017,Tomray,.,6,Interceptors-_before-handlers_,647.28,0.17980000,P20,S2,Reference only
+2018,Tomray,.,60,Deployment-_with-Railway_-_4_,827.63,0.22989722,P30,S2,Reference only
+2019,Tomray,.,7,Pipes,1072.13,0.29781389,P20,S2,Reference only
+2020,Tomray,.,8,handlers,388.39,0.10788611,P20,S2,Reference only
+2021,Tomray,.,9,Interceptors-_after-handlers_,497.70,0.13825000,P20,S2,Reference only
+2022,TS Pro Essentials,.,1,TypeScript's Relationship with JavaScript,264.53,0.07348056,P14,S2,App pool
+2023,TS Pro Essentials,.,2,JavaScript vs. TypeScript in the Build Process,174.77,0.04854722,P14,S2,App pool
+2024,TS Pro Essentials,.,3,Essential Tools for TypeScript Development,102.50,0.02847222,P14,S2,App pool
+2025,TS Pro Essentials,.,4,Set up Node.js and VS Code,92.27,0.02563056,P14,S2,App pool
+2026,TS Pro Essentials,.,5,Installing pnpm for Package Management,180.57,0.05015833,P14,S2,App pool
+2027,TS Pro Essentials,.,6,Installing the Total TypeScript VS Code Extension,78.82,0.02189444,P14,S2,App pool
+2028,TS Pro Essentials,.,7,Unexpected Token Error in the Browser,47.72,0.01325556,P14,S2,App pool
+2029,TS Pro Essentials,.,8,Browsers Can't Understand TypeScript Syntax,79.58,0.02210556,P14,S2,App pool
+2030,TS Pro Essentials,.,9,Convert a TypeScript File into a JavaScript File,65.53,0.01820278,P14,S2,App pool
+2031,TS Pro Essentials,.,10,Compile TypeScript to JavaScript with the TypeScript CLI,244.03,0.06778611,P14,S2,App pool
+2032,TS Pro Essentials,.,11,Automating TypeScript Compilation,47.02,0.01306111,P14,S2,App pool
+2033,TS Pro Essentials,.,12,Use tsc's Watch Mode to Automatically Compile TypeScript Files,83.03,0.02306389,P14,S2,App pool
+2034,TS Pro Essentials,.,13,Compiling TypeScript Files to a Directory,68.35,0.01898611,P14,S2,App pool
+2035,TS Pro Essentials,.,14,Configure the Output Directory for Compiled Files,70.12,0.01947778,P14,S2,App pool
+2036,TS Pro Essentials,.,15,Use Vite for a Frontend App with TypeScript,106.15,0.02948611,P14,S2,App pool
+2037,TS Pro Essentials,.,16,Configure Vite for a Vanilla TypeScript Project,175.37,0.04871389,P14,S2,App pool
+2038,TS Pro Essentials,.,17,Comparing Vite with tsc,62.10,0.01725000,P14,S2,App pool
+2039,TS Pro Essentials,.,18,TypeScript as a Linter,212.78,0.05910556,P14,S2,App pool
+2040,TS Pro Essentials,.,19,TypeScript in a CI-CD System,220.72,0.06131111,P14,S2,App pool
+2041,TS Pro Essentials,.,20,Should TypeScript Block Your Dev Server_,286.55,0.07959722,P14,S2,App pool
+2042,TS Pro Essentials,.,21,Quickly Create Scripts with tsx,103.85,0.02884722,P14,S2,App pool
+2043,TS Pro Essentials,.,22,Understanding Function Errors,50.45,0.01401389,P14,S2,App pool
+2044,TS Pro Essentials,.,23,Fixing Errors in the add Function,64.40,0.01788889,P14,S2,App pool
+2045,TS Pro Essentials,.,24,Annotating Empty Parameters,36.10,0.01002778,P14,S2,App pool
+2046,TS Pro Essentials,.,25,Annotating Function Parameters,74.68,0.02074444,P14,S2,App pool
+2047,TS Pro Essentials,.,26,Basic Types in TypeScript,56.00,0.01555556,P14,S2,App pool
+2048,TS Pro Essentials,.,27,TypeScript Basic Types,97.00,0.02694444,P14,S2,App pool
+2049,TS Pro Essentials,.,28,Optional Function Parameters,50.88,0.01413333,P14,S2,App pool
+2050,TS Pro Essentials,.,29,Optional Function Parameters in TypeScript,56.47,0.01568611,P14,S2,App pool
+2051,TS Pro Essentials,.,30,Default Parameters in JavaScript Functions,44.75,0.01243056,P14,S2,App pool
+2052,TS Pro Essentials,.,31,Add a Default Parameter,86.07,0.02390833,P14,S2,App pool
+2053,TS Pro Essentials,.,32,Typing Object Literals,42.23,0.01173056,P14,S2,App pool
+2054,TS Pro Essentials,.,33,Annotating with {},106.48,0.02957778,P14,S2,App pool
+2055,TS Pro Essentials,.,34,Making Object Property Types Optional,51.12,0.01420000,P14,S2,App pool
+2056,TS Pro Essentials,.,35,Specifying Optional Properties,54.20,0.01505556,P14,S2,App pool
+2057,TS Pro Essentials,.,36,A Single Source of Truth for Type Definitions,52.65,0.01462500,P14,S2,App pool
+2058,TS Pro Essentials,.,37,Creating type Aliases,89.95,0.02498611,P14,S2,App pool
+2059,TS Pro Essentials,.,38,Add an Array to an Object,52.95,0.01470833,P14,S2,App pool
+2060,TS Pro Essentials,.,39,Two Syntaxes for Arrays,105.10,0.02919444,P14,S2,App pool
+2061,TS Pro Essentials,.,40,Arrays of Objects in TypeScript,47.93,0.01331389,P14,S2,App pool
+2062,TS Pro Essentials,.,41,Representing an Array of Objects,131.57,0.03654722,P14,S2,App pool
+2063,TS Pro Essentials,.,42,Rest Parameters in TypeScript,36.80,0.01022222,P14,S2,App pool
+2064,TS Pro Essentials,.,43,Using Rest Parameters in TypeScript,60.98,0.01693889,P14,S2,App pool
+2065,TS Pro Essentials,.,44,Tuples for Precise Array Structures in TypeScript,79.78,0.02216111,P14,S2,App pool
+2066,TS Pro Essentials,.,45,Using Tuple Syntax in TypeScript,81.18,0.02255000,P14,S2,App pool
+2067,TS Pro Essentials,.,46,Using Optional Tuple Members in TypeScript,49.52,0.01375556,P14,S2,App pool
+2068,TS Pro Essentials,.,47,Working with Optional Tuple Members in TypeScript,93.33,0.02592500,P14,S2,App pool
+2069,TS Pro Essentials,.,48,The Controversial any Type,66.67,0.01851944,P14,S2,App pool
+2070,TS Pro Essentials,.,49,The Dangers of Using _any_,125.12,0.03475556,P15,S2,App pool
+2071,TS Pro Essentials,.,50,Function Types,84.82,0.02356111,P15,S2,App pool
+2072,TS Pro Essentials,.,51,Function Types for Type Aliases in TypeScript,104.58,0.02905000,P15,S2,App pool
+2073,TS Pro Essentials,.,52,Typing an Event Listener,45.37,0.01260278,P15,S2,App pool
+2074,TS Pro Essentials,.,53,The void Type,111.15,0.03087500,P15,S2,App pool
+2075,TS Pro Essentials,.,54,Restricting Set Types,49.40,0.01372222,P15,S2,App pool
+2076,TS Pro Essentials,.,55,Creating Typed Sets,135.12,0.03753333,P15,S2,App pool
+2077,TS Pro Essentials,.,56,Type Checking Maps,51.75,0.01437500,P15,S2,App pool
+2078,TS Pro Essentials,.,57,Adding Types to Maps,107.10,0.02975000,P15,S2,App pool
+2079,TS Pro Essentials,.,58,Debugging JSON Parsing,38.32,0.01064444,P15,S2,App pool
+2080,TS Pro Essentials,.,59,Decoding the JSON.parse Error,79.33,0.02203611,P15,S2,App pool
+2081,TS Pro Essentials,.,60,Typing Fetch API Responses in Async Functions,70.93,0.01970278,P15,S2,App pool
+2082,TS Pro Essentials,.,61,Adding Types to an Async Function,146.18,0.04060556,P15,S2,App pool
+2083,TS Pro Essentials,.,62,Understanding How TypeScript Works in Your IDE,75.23,0.02089722,P15,S2,App pool
+2084,TS Pro Essentials,.,63,Introspecting Variables and Declarations in TypeScript,78.17,0.02171389,P15,S2,App pool
+2085,TS Pro Essentials,.,64,Hovering Over a Function Call,27.85,0.00773611,P15,S2,App pool
+2086,TS Pro Essentials,.,65,Fixing Errors with Hovering,91.90,0.02552778,P15,S2,App pool
+2087,TS Pro Essentials,.,66,Adding Documentation for Hovers,32.20,0.00894444,P15,S2,App pool
+2088,TS Pro Essentials,.,67,TSDoc Comments,100.65,0.02795833,P15,S2,App pool
+2089,TS Pro Essentials,.,68,Manually Triggering Autocomplete,78.22,0.02172778,P15,S2,App pool
+2090,TS Pro Essentials,.,69,The Control + Space Shortcut,91.12,0.02531111,P15,S2,App pool
+2091,TS Pro Essentials,.,70,TypeScript's Approach to Errors,222.15,0.06170833,P15,S2,App pool
+2092,TS Pro Essentials,.,71,Quick Renaming in VS Code,110.85,0.03079167,P15,S2,App pool
+2093,TS Pro Essentials,.,72,Navigating Code with _Go to Definition_,148.85,0.04134722,P15,S2,App pool
+2094,TS Pro Essentials,.,73,Fast Imports in VS Code,52.42,0.01456111,P15,S2,App pool
+2095,TS Pro Essentials,.,74,Using Autocomplete and Quick Fix to Import Variables,131.42,0.03650556,P15,S2,App pool
+2096,TS Pro Essentials,.,75,Organizing Imports in Large Files,38.75,0.01076389,P15,S2,App pool
+2097,TS Pro Essentials,.,76,The Organize Imports Hotkey in VS Code,71.20,0.01977778,P15,S2,App pool
+2098,TS Pro Essentials,.,77,Quick Fix Refactoring,53.57,0.01488056,P15,S2,App pool
+2099,TS Pro Essentials,.,78,Refactoring with Quick Fixes,103.57,0.02876944,P15,S2,App pool
+2100,TS Pro Essentials,.,79,Automatic Code Formatting with Prettier,127.75,0.03548611,P15,S2,App pool
+2101,TS Pro Essentials,.,80,Restarting the TypeScript Server in VS Code,76.37,0.02121389,P15,S2,App pool
+2102,TS Pro Essentials,.,81,Handling Null Values in TypeScript,60.53,0.01681389,P15,S2,App pool
+2103,TS Pro Essentials,.,82,Introducing Union Types in TypeScript,73.00,0.02027778,P15,S2,App pool
+2104,TS Pro Essentials,.,83,Diving Deeper into Unions and Assignability,48.70,0.01352778,P15,S2,App pool
+2105,TS Pro Essentials,.,84,Restricting Function Parameters,54.25,0.01506944,P15,S2,App pool
+2106,TS Pro Essentials,.,85,Combining Literal & Union Types,116.85,0.03245833,P15,S2,App pool
+2107,TS Pro Essentials,.,86,Literal Type Assignability,65.57,0.01821389,P15,S2,App pool
+2108,TS Pro Essentials,.,87,Combining Union Types in TypeScript,88.98,0.02471667,P15,S2,App pool
+2109,TS Pro Essentials,.,88,Create New Types By Combining Unions,67.22,0.01867222,P15,S2,App pool
+2110,TS Pro Essentials,.,89,How Big Can a Union Be_,70.92,0.01970000,P15,S2,App pool
+2111,TS Pro Essentials,.,90,Resolving Literal Types to Wider Types,140.48,0.03902222,P16,S2,App pool
+2112,TS Pro Essentials,.,91,Narrowing Unions with typeof,131.82,0.03661667,P16,S2,App pool
+2113,TS Pro Essentials,.,92,Conditional Narrowing in TypeScript,68.82,0.01911667,P16,S2,App pool
+2114,TS Pro Essentials,.,93,Different Approaches for Narrowing Inputs,169.07,0.04696389,P16,S2,App pool
+2115,TS Pro Essentials,.,94,Narrowing with Boolean Won't Work,64.48,0.01791111,P16,S2,App pool
+2116,TS Pro Essentials,.,95,Gotchas When Narrowing a Map in TypeScript,59.85,0.01662500,P16,S2,App pool
+2117,TS Pro Essentials,.,96,Correctly Narrowing a Map in TypeScript,100.60,0.02794444,P16,S2,App pool
+2118,TS Pro Essentials,.,97,Narrowing by Throwing Errors,58.40,0.01622222,P16,S2,App pool
+2119,TS Pro Essentials,.,98,Throwing Errors to Narrow,102.87,0.02857500,P16,S2,App pool
+2120,TS Pro Essentials,.,99,Narrowing with in Statements,89.75,0.02493056,P16,S2,App pool
+2121,TS Pro Essentials,.,100,Dynamically Handling Different API Responses in TypeScript,100.15,0.02781944,P16,S2,App pool
+2122,TS Pro Essentials,.,101,Introducing the Unknown Type in TypeScript,127.15,0.03531944,P16,S2,App pool
+2123,TS Pro Essentials,.,102,Dealing with Unknown Errors in TypeScript,99.67,0.02768611,P16,S2,App pool
+2124,TS Pro Essentials,.,103,Narrowing with instanceof,134.32,0.03731111,P16,S2,App pool
+2125,TS Pro Essentials,.,104,Narrowing Unknown in a Large Conditional Statement,75.15,0.02087500,P16,S2,App pool
+2126,TS Pro Essentials,.,105,Narrowing Unknown Types in TypeScript,175.20,0.04866667,P16,S2,App pool
+2127,TS Pro Essentials,.,106,Introducing the never Type in TypeScript,143.27,0.03979722,P16,S2,App pool
+2128,TS Pro Essentials,.,107,Solving the Never Type in TypeScript,27.87,0.00774167,P16,S2,App pool
+2129,TS Pro Essentials,.,108,Empty Arrays and the Never Type in TypeScript,105.00,0.02916667,P16,S2,App pool
+2130,TS Pro Essentials,.,109,Narrowing Return Types with TypeScript,90.57,0.02515833,P16,S2,App pool
+2131,TS Pro Essentials,.,110,Returning never to Narrow Types,158.02,0.04389444,P16,S2,App pool
+2132,TS Pro Essentials,.,111,Narrowing in Different Scopes,88.60,0.02461111,P16,S2,App pool
+2133,TS Pro Essentials,.,112,Narrowing Behavior Across Scopes,247.87,0.06885278,P16,S2,App pool
+2134,TS Pro Essentials,.,113,Handling Separate But Related Types,101.90,0.02830556,P16,S2,App pool
+2135,TS Pro Essentials,.,114,Improving Type Safety with Discriminated Unions in TypeScript,256.83,0.07134167,P16,S2,App pool
+2136,TS Pro Essentials,.,115,Destructuring a Discriminated Union in TypeScript,52.30,0.01452778,P16,S2,App pool
+2137,TS Pro Essentials,.,116,Limitations of Destructuring Discriminated Unions,178.45,0.04956944,P16,S2,App pool
+2138,TS Pro Essentials,.,117,Narrowing a Discriminated Union with a Switch,64.38,0.01788333,P16,S2,App pool
+2139,TS Pro Essentials,.,118,Refactoring to a Switch Statement,139.92,0.03886667,P16,S2,App pool
+2140,TS Pro Essentials,.,119,The switch (true) Pattern in TypeScript,80.62,0.02239444,P16,S2,App pool
+2141,TS Pro Essentials,.,120,Refining Types with Discriminated Unions of Tuples,109.07,0.03029722,P16,S2,App pool
+2142,TS Pro Essentials,.,121,Handle Error and Success States by Narrowing,161.65,0.04490278,P16,S2,App pool
+2143,TS Pro Essentials,.,122,Discriminated Booleans,54.03,0.01500833,P16,S2,App pool
+2144,TS Pro Essentials,.,123,Discriminated Unions with Boolean Discriminators,68.65,0.01906944,P16,S2,App pool
+2145,TS Pro Essentials,.,124,Adding Defaults to a Discriminated Union,58.52,0.01625556,P16,S2,App pool
+2146,TS Pro Essentials,.,125,Handling Optional Parameters in Discriminated Unions,231.68,0.06435556,P16,S2,App pool
+2147,TS Pro Essentials,.,126,Should You Provide Function Return Types_,290.27,0.08063056,P16,S2,App pool
+2148,TS Pro Essentials,.,127,Extending Objects in TypeScript,128.95,0.03581944,P16,S2,App pool
+2149,TS Pro Essentials,.,128,Use the Intersection Operator to Extend an Object Type in TypeScript,48.48,0.01346667,P16,S2,App pool
+2150,TS Pro Essentials,.,129,Extend an Object Using Interfaces in TypeScript,53.93,0.01498056,P16,S2,App pool
+2151,TS Pro Essentials,.,130,Extending Interfaces to Create Hierarchies in TypeScript,109.57,0.03043611,P17,S2,App pool
+2152,TS Pro Essentials,.,131,Extending Incompatible Properties,52.83,0.01467500,P17,S2,App pool
+2153,TS Pro Essentials,.,132,Comparing Intersections and Interface Extends,199.90,0.05552778,P17,S2,App pool
+2154,TS Pro Essentials,.,133,Comparing Intersection and Interface Extends in TypeScript,130.10,0.03613889,P17,S2,App pool
+2155,TS Pro Essentials,.,134,Allow Dynamic Keys in TypeScript Types,59.57,0.01654722,P17,S2,App pool
+2156,TS Pro Essentials,.,135,Dynamic Keys with Index Signatures and Record Types,221.89,0.06163611,P17,S2,App pool
+2157,TS Pro Essentials,.,136,Allow Any String Key while Supporting Default Properties,40.88,0.01135556,P17,S2,App pool
+2158,TS Pro Essentials,.,137,Add an Index Signature to an Interface,92.13,0.02559167,P17,S2,App pool
+2159,TS Pro Essentials,.,138,Supporting Different Types of Keys in TypeScript,105.15,0.02920833,P17,S2,App pool
+2160,TS Pro Essentials,.,139,Using the PropertyKey Type in TypeScript,50.05,0.01390278,P17,S2,App pool
+2161,TS Pro Essentials,.,140,Restricting Object Keys in TypeScript,68.47,0.01901944,P17,S2,App pool
+2162,TS Pro Essentials,.,141,Records and Mapped Types in TypeScript,171.93,0.04775833,P17,S2,App pool
+2163,TS Pro Essentials,.,142,An Issue with Duplicate Interfaces,50.28,0.01396667,P17,S2,App pool
+2164,TS Pro Essentials,.,143,Declaration Merging in TypeScript Interfaces,188.38,0.05232778,P17,S2,App pool
+2165,TS Pro Essentials,.,144,Working with Partial Data from a Type,96.08,0.02668889,P17,S2,App pool
+2166,TS Pro Essentials,.,145,Manage Subtypes with the Pick Utility Type,175.98,0.04888333,P17,S2,App pool
+2167,TS Pro Essentials,.,146,Exclude a Property from an Interface,49.98,0.01388333,P17,S2,App pool
+2168,TS Pro Essentials,.,147,The Omit Utility Type in TypeScript,88.57,0.02460278,P17,S2,App pool
+2169,TS Pro Essentials,.,148,A Quirk of Omit in TypeScript,109.00,0.03027778,P17,S2,App pool
+2170,TS Pro Essentials,.,149,Understanding Distributive Omit and Pick in TypeScript,185.92,0.05164444,P17,S2,App pool
+2171,TS Pro Essentials,.,150,Excluding Fields from a TypeScript Type,54.70,0.01519444,P17,S2,App pool
+2172,TS Pro Essentials,.,151,The Partial Utility Type in TypeScript,67.30,0.01869444,P17,S2,App pool
+2173,TS Pro Essentials,.,152,Making Type Properties Required in TypeScript,47.30,0.01313889,P17,S2,App pool
+2174,TS Pro Essentials,.,153,Specifying a Type with Shared Properties in TypeScript,83.58,0.02321667,P17,S2,App pool
+2175,TS Pro Essentials,.,154,Common Keys of Unions of Objects in TypeScript,87.57,0.02432500,P17,S2,App pool
+2176,TS Pro Essentials,.,155,Fixing a Type Assignment Inference Error,61.50,0.01708333,P17,S2,App pool
+2177,TS Pro Essentials,.,156,Inference differences between let and const,129.37,0.03593611,P17,S2,App pool
+2178,TS Pro Essentials,.,157,Object Property Inference,48.83,0.01356389,P17,S2,App pool
+2179,TS Pro Essentials,.,158,Understanding Object Properties and Assignability in TypeScript,163.78,0.04549444,P17,S2,App pool
+2180,TS Pro Essentials,.,159,Creating Read-only Properties,27.86,0.00773889,P17,S2,App pool
+2181,TS Pro Essentials,.,160,Specifying Read-only Object Properties,62.90,0.01747222,P17,S2,App pool
+2182,TS Pro Essentials,.,161,Using a Type Helper to Create Read-only Properties,51.97,0.01443611,P17,S2,App pool
+2183,TS Pro Essentials,.,162,Use the Readonly Type Helper to Create Read-Only Objects in TypeScript,49.18,0.01366111,P17,S2,App pool
+2184,TS Pro Essentials,.,163,Deeply Apply Read-only Properties to an Object in TypeScript,82.45,0.02290278,P17,S2,App pool
+2185,TS Pro Essentials,.,164,Using as const to Deeply Apply Read-only Properties to an Object in TypeScript,77.98,0.02166111,P17,S2,App pool
+2186,TS Pro Essentials,.,165,Comparing Object.freeze with as const,54.85,0.01523611,P17,S2,App pool
+2187,TS Pro Essentials,.,166,Deeply Apply Read-only Properties with as const,95.55,0.02654167,P17,S2,App pool
+2188,TS Pro Essentials,.,167,Prevent Array Mutation in TypeScript,46.50,0.01291667,P17,S2,App pool
+2189,TS Pro Essentials,.,168,Two Ways to Create Read-Only Arrays in TypeScript,96.95,0.02693056,P17,S2,App pool
+2190,TS Pro Essentials,.,169,Distinguishing Assignability Between Read-Only and Mutable Arrays,121.83,0.03384167,P17,S2,App pool
+2191,TS Pro Essentials,.,170,Fixing Unsafe Tuples,91.05,0.02529167,P17,S2,App pool
+2192,TS Pro Essentials,.,171,Specifying a readonly Tuple,113.32,0.03147778,P17,S2,App pool
+2193,TS Pro Essentials,.,172,Use the ts-reset Library to Improve Readonly Array Handling in TypeScript,130.63,0.03628611,P17,S2,App pool
+2194,TS Pro Essentials,.,173,Improve Type Inference for an Async Function,79.48,0.02207778,P17,S2,App pool
+2195,TS Pro Essentials,.,174,Two Options for Improving Promise Return Types in TypeScript,122.55,0.03404167,P17,S2,App pool
+2196,TS Pro Essentials,.,175,Infer Strings as Their Literal Types in Objects with as const,114.77,0.03188056,P17,S2,App pool
+2197,TS Pro Essentials,.,176,Classes in TypeScript,50.67,0.01407500,P17,S2,App pool
+2198,TS Pro Essentials,.,177,Creating a Class with Default Properties,165.20,0.04588889,P17,S2,App pool
+2199,TS Pro Essentials,.,178,Implement Class Methods in TypeScript,54.34,0.01509444,P17,S2,App pool
+2200,TS Pro Essentials,.,179,Declaring Methods in TypeScript Classes,90.95,0.02526389,P17,S2,App pool
+2201,TS Pro Essentials,.,180,Creating Constructors for Classes in TypeScript,35.57,0.00988056,P17,S2,App pool
+2202,TS Pro Essentials,.,181,Receive Arguments in Class Constructors,101.47,0.02818611,P17,S2,App pool
+2203,TS Pro Essentials,.,182,Getter Methods in TypeScript,60.25,0.01673611,P17,S2,App pool
+2204,TS Pro Essentials,.,183,Adding a Getter to a Class in TypeScript,101.52,0.02820000,P17,S2,App pool
+2205,TS Pro Essentials,.,184,Public and Private Properties in TypeScript,53.98,0.01499444,P17,S2,App pool
+2206,TS Pro Essentials,.,185,Prevent Access to Private Properties in Classes,113.92,0.03164444,P17,S2,App pool
+2207,TS Pro Essentials,.,186,Setter Methods in TypeScript,53.45,0.01484722,P17,S2,App pool
+2208,TS Pro Essentials,.,187,Add a Setter to a TypeScript Class,85.33,0.02370278,P17,S2,App pool
+2209,TS Pro Essentials,.,188,Extending Classes in TypeScript,91.40,0.02538889,P17,S2,App pool
+2210,TS Pro Essentials,.,189,Inheriting Properties from Other Classes in TypeScript,251.95,0.06998611,P17,S2,App pool
+2211,TS Pro Essentials,.,190,Overriding Methods in TypeScript,184.13,0.05114722,P18,S2,App pool
+2212,TS Pro Essentials,.,191,Ensure a Class Adheres to a Contract,46.37,0.01288056,P18,S2,App pool
+2213,TS Pro Essentials,.,192,Implementing Interfaces in TypeScript with Classes,134.57,0.03738056,P18,S2,App pool
+2214,TS Pro Essentials,.,193,Using this in Functions and Objects,69.42,0.01928333,P18,S2,App pool
+2215,TS Pro Essentials,.,194,Annotating this in Functions and Objects,173.28,0.04813333,P18,S2,App pool
+2216,TS Pro Essentials,.,195,Intro to TypeScript-only Features,52.68,0.01463333,P18,S2,App pool
+2217,TS Pro Essentials,.,196,Parameter Properties in TypeScript,102.13,0.02836944,P18,S2,App pool
+2218,TS Pro Essentials,.,197,Working with Enums in TypeScript,105.96,0.02943333,P18,S2,App pool
+2219,TS Pro Essentials,.,198,Create an Enum in TypeScript,170.73,0.04742500,P18,S2,App pool
+2220,TS Pro Essentials,.,199,String Enums in TypeScript,74.99,0.02083056,P18,S2,App pool
+2221,TS Pro Essentials,.,200,Creating a String Enum in TypeScript,147.77,0.04104722,P18,S2,App pool
+2222,TS Pro Essentials,.,201,Const Enums in TypeScript,255.15,0.07087500,P18,S2,App pool
+2223,TS Pro Essentials,.,202,Namespaces in TypeScript,171.68,0.04768889,P18,S2,App pool
+2224,TS Pro Essentials,.,203,Merging Namespaces in TypeScript,90.27,0.02507500,P18,S2,App pool
+2225,TS Pro Essentials,.,204,Declaration Merging with Interfaces Inside of Namespaces,74.15,0.02059722,P18,S2,App pool
+2226,TS Pro Essentials,.,205,When to Prefer ES Features to TS Features,282.27,0.07840833,P18,S2,App pool
+2227,TS Pro Essentials,.,206,Introduction to Deriving Types in TypeScript,43.52,0.01208889,P18,S2,App pool
+2228,TS Pro Essentials,.,207,The keyof Operator,57.52,0.01597778,P18,S2,App pool
+2229,TS Pro Essentials,.,208,Flowing Types with the keyof Operator,82.47,0.02290833,P18,S2,App pool
+2230,TS Pro Essentials,.,209,The typeof Operator,93.98,0.02610556,P18,S2,App pool
+2231,TS Pro Essentials,.,210,Combine keyof and typeof to Derive Types,140.13,0.03892500,P18,S2,App pool
+2232,TS Pro Essentials,.,211,No Creating Runtime Values from Types,123.87,0.03440833,P18,S2,App pool
+2233,TS Pro Essentials,.,212,Deriving Types with Classes,57.90,0.01608333,P18,S2,App pool
+2234,TS Pro Essentials,.,213,Using typeof with Classes in TypeScript,135.23,0.03756389,P18,S2,App pool
+2235,TS Pro Essentials,.,214,Enums as Types and Values in TypeScript,52.23,0.01450833,P18,S2,App pool
+2236,TS Pro Essentials,.,215,The this Keyword in TypeScript,97.41,0.02705833,P18,S2,App pool
+2237,TS Pro Essentials,.,216,Using the Same Name for Values and Types in TypeScript,129.26,0.03590556,P18,S2,App pool
+2238,TS Pro Essentials,.,217,Creating Types from Complex Function Parameters,97.93,0.02720278,P18,S2,App pool
+2239,TS Pro Essentials,.,218,Use the Parameters Type to Extract Function Parameters,98.78,0.02743889,P18,S2,App pool
+2240,TS Pro Essentials,.,219,Extracting Return Types from Functions,33.12,0.00920000,P18,S2,App pool
+2241,TS Pro Essentials,.,220,Using the ReturnType Type Helper,42.72,0.01186667,P18,S2,App pool
+2242,TS Pro Essentials,.,221,Extract the Return Type from an Async Function,46.02,0.01278333,P18,S2,App pool
+2243,TS Pro Essentials,.,222,Unwrap Promises with the Awaited Type Helper,60.07,0.01668611,P18,S2,App pool
+2244,TS Pro Essentials,.,223,Access Specific Values in an as const Object,81.55,0.02265278,P18,S2,App pool
+2245,TS Pro Essentials,.,224,Use an Indexed Access Type to Access a Property,142.07,0.03946389,P18,S2,App pool
+2246,TS Pro Essentials,.,225,Pass a Union to an Indexed Access Type,42.73,0.01186944,P18,S2,App pool
+2247,TS Pro Essentials,.,226,Unions and Indexed Access Types in TypeScript,115.77,0.03215833,P18,S2,App pool
+2248,TS Pro Essentials,.,227,Extract a Union of All Values from an Object,38.33,0.01064722,P18,S2,App pool
+2249,TS Pro Essentials,.,228,Pass keyof into an Indexed Access Type,157.85,0.04384722,P18,S2,App pool
+2250,TS Pro Essentials,.,229,Create a Union from an as const Array,82.27,0.02285278,P18,S2,App pool
+2251,TS Pro Essentials,.,230,Pass a Primitive to an Indexed Access Type,123.08,0.03418889,P18,S2,App pool
+2252,TS Pro Essentials,.,231,Required vs Unnecessary Annotations,41.37,0.01149167,P18,S2,App pool
+2253,TS Pro Essentials,.,232,Simplifying TypeScript Annotations,257.50,0.07152778,P18,S2,App pool
+2254,TS Pro Essentials,.,233,Provide Additional Information to TypeScript,71.40,0.01983333,P18,S2,App pool
+2255,TS Pro Essentials,.,234,The _as_ and _as any_ Keywords in TypeScript,250.69,0.06963611,P18,S2,App pool
+2256,TS Pro Essentials,.,235,Global Typings use any,67.23,0.01867500,P18,S2,App pool
+2257,TS Pro Essentials,.,236,Preventing 'any' Type Issues from Global Typings,197.22,0.05478333,P18,S2,App pool
+2258,TS Pro Essentials,.,237,The Limits of as in TypeScript,141.58,0.03932778,P18,S2,App pool
+2259,TS Pro Essentials,.,238,Non-null Assertions,61.08,0.01696667,P18,S2,App pool
+2260,TS Pro Essentials,.,239,Adding a Non-null Assertion,195.52,0.05431111,P18,S2,App pool
+2261,TS Pro Essentials,.,240,The @ts-ignore Directive in TypeScript,195.85,0.05440278,P18,S2,App pool
+2262,TS Pro Essentials,.,241,The @ts-expect-error Directive in TypeScript,213.05,0.05918056,P18,S2,App pool
+2263,TS Pro Essentials,.,242,The @ts-nocheck Directive in TypeScript,106.02,0.02945000,P18,S2,App pool
+2264,TS Pro Essentials,.,243,Improve Type Annotations with the satisfies Operator,92.43,0.02567500,P18,S2,App pool
+2265,TS Pro Essentials,.,244,The satisfies Operator in TypeScript,148.40,0.04122222,P18,S2,App pool
+2266,TS Pro Essentials,.,245,Using satisfies with keyof and typeof in TypeScript,36.57,0.01015833,P18,S2,App pool
+2267,TS Pro Essentials,.,246,Specify Type Constraints with the satisfies Operator,90.20,0.02505556,P18,S2,App pool
+2268,TS Pro Essentials,.,247,"Comparing as, satisfies, and Variable Annotations in TypeScript",89.90,0.02497222,P18,S2,App pool
+2269,TS Pro Essentials,.,248,"When to Use as, satisfies, and Variable Annotations in TypeScript",254.08,0.07057778,P18,S2,App pool
+2270,TS Pro Essentials,.,249,The satisfies Keyword and Deeply Read-Only Objects in TypeScript,63.62,0.01767222,P18,S2,App pool
+2271,TS Pro Essentials,.,250,Combine as const with satisfies for Read-Only Objects,120.92,0.03358889,P18,S2,App pool
+2272,TS Pro Essentials,.,251,Accept Anything Except Null or Undefined,51.42,0.01428333,P18,S2,App pool
+2273,TS Pro Essentials,.,252,The Empty Object Type,182.92,0.05081111,P18,S2,App pool
+2274,TS Pro Essentials,.,253,Typing a Truly Empty Object,59.05,0.01640278,P18,S2,App pool
+2275,TS Pro Essentials,.,254,Handling a Truly Empty Object in TypeScript,164.77,0.04576944,P18,S2,App pool
+2276,TS Pro Essentials,.,255,Excess Property Warnings in TypeScript,67.02,0.01861667,P18,S2,App pool
+2277,TS Pro Essentials,.,256,Techniques for Triggering Excess Property Warnings in TypeScript,242.30,0.06730556,P18,S2,App pool
+2278,TS Pro Essentials,.,257,Excess Properties in Functions,70.50,0.01958333,P18,S2,App pool
+2279,TS Pro Essentials,.,258,Understanding Unexpected Properties in TypeScript,194.58,0.05405000,P18,S2,App pool
+2280,TS Pro Essentials,.,259,Object.keys and Object.entries in TypeScript,226.40,0.06288889,P18,S2,App pool
+2281,TS Pro Essentials,.,260,Iterating Over Object Keys in TypeScript,73.27,0.02035278,P19,S2,App pool
+2282,TS Pro Essentials,.,261,Techniques for Iterating Over Object Keys,221.42,0.06150556,P19,S2,App pool
+2283,TS Pro Essentials,.,262,Evolving Types using the any type,62.22,0.01728333,P19,S2,App pool
+2284,TS Pro Essentials,.,263,The Evolving any Type,103.83,0.02884167,P19,S2,App pool
+2285,TS Pro Essentials,.,264,The Evolving any and Arrays,101.78,0.02827222,P19,S2,App pool
+2286,TS Pro Essentials,.,265,Function Parameter Comparisons in TypeScript,53.00,0.01472222,P19,S2,App pool
+2287,TS Pro Essentials,.,266,Understanding TypeScript's Function Parameter Comparisons,188.17,0.05226944,P19,S2,App pool
+2288,TS Pro Essentials,.,267,Typing Functions with Object Params,52.50,0.01458333,P19,S2,App pool
+2289,TS Pro Essentials,.,268,Typing Arrays of Functions with Object Params,99.57,0.02765833,P19,S2,App pool
+2290,TS Pro Essentials,.,269,Properly Typing an Object of Functions,107.23,0.02978611,P19,S2,App pool
+2291,TS Pro Essentials,.,270,Handling Union of Functions with Incompatible Types in TypeScript,132.85,0.03690278,P19,S2,App pool
+2292,TS Pro Essentials,.,271,Unions of Function Return Types,100.82,0.02800556,P19,S2,App pool
+2293,TS Pro Essentials,.,272,Annotating the Errors Thrown by a Function,72.35,0.02009722,P19,S2,App pool
+2294,TS Pro Essentials,.,273,Techniques for Annotating Errors in TypeScript,134.07,0.03724167,P19,S2,App pool
+2295,TS Pro Essentials,.,274,Understanding Modules and Scripts in TypeScript,146.30,0.04063889,P19,S2,App pool
+2296,TS Pro Essentials,.,275,Enforcing Module Usage in TypeScript,46.68,0.01296667,P19,S2,App pool
+2297,TS Pro Essentials,.,276,Update tsconfig for Modules,71.82,0.01995000,P19,S2,App pool
+2298,TS Pro Essentials,.,277,Declaration Files in TypeScript,99.38,0.02760556,P19,S2,App pool
+2299,TS Pro Essentials,.,278,Declaration Files Can Be Modules or Scripts,146.42,0.04067222,P19,S2,App pool
+2300,TS Pro Essentials,.,279,Using Declaration Files with JavaScript in TypeScript,56.33,0.01564722,P19,S2,App pool
+2301,TS Pro Essentials,.,280,Typing a JavaScript Module,148.67,0.04129722,P19,S2,App pool
+2302,TS Pro Essentials,.,281,Type Variables Declared Elsewhere,75.32,0.02092222,P19,S2,App pool
+2303,TS Pro Essentials,.,282,Ambient Context and the declare Keyword in TypeScript,151.38,0.04205000,P19,S2,App pool
+2304,TS Pro Essentials,.,283,Global Scope Declarations in TypeScript,57.25,0.01590278,P19,S2,App pool
+2305,TS Pro Essentials,.,284,Understanding Global Declarations in TypeScript,158.28,0.04396667,P19,S2,App pool
+2306,TS Pro Essentials,.,285,Configuring the lib Compiler Option,31.13,0.00864722,P19,S2,App pool
+2307,TS Pro Essentials,.,286,Setting a Compiler Target in tsconfig.json,313.48,0.08707778,P19,S2,App pool
+2308,TS Pro Essentials,.,287,DOM Typing Configuration in TypeScript,33.03,0.00917500,P19,S2,App pool
+2309,TS Pro Essentials,.,288,Update tsconfig.json to include DOM typings,135.33,0.03759167,P19,S2,App pool
+2310,TS Pro Essentials,.,289,Update DOM Typing to Include Iterable,38.63,0.01073056,P19,S2,App pool
+2311,TS Pro Essentials,.,290,Configuring TypeScript for DOM Iteration,81.98,0.02277222,P19,S2,App pool
+2312,TS Pro Essentials,.,291,Modifying TypeScript Global Scope,86.32,0.02397778,P19,S2,App pool
+2313,TS Pro Essentials,.,292,Adding Types to the Global Scope,177.53,0.04931389,P19,S2,App pool
+2314,TS Pro Essentials,.,293,Adding Type Definitions for External Libraries,37.28,0.01035556,P19,S2,App pool
+2315,TS Pro Essentials,.,294,Install Type Definitions from DefinitelyTyped,225.32,0.06258889,P19,S2,App pool
+2316,TS Pro Essentials,.,295,Integrating TypeScript with Node,70.88,0.01968889,P19,S2,App pool
+2317,TS Pro Essentials,.,296,Modifying process.env Typing in TypeScript,132.28,0.03674444,P19,S2,App pool
+2318,TS Pro Essentials,.,297,Updating Node.ProcessEnv,196.80,0.05466667,P19,S2,App pool
+2319,TS Pro Essentials,.,298,Types that Ship With Libraries,102.92,0.02858889,P19,S2,App pool
+2320,TS Pro Essentials,.,299,Declaring Module Types in TypeScript,60.58,0.01682778,P19,S2,App pool
+2321,TS Pro Essentials,.,300,The declare module Syntax in TypeScript,101.36,0.02815556,P19,S2,App pool
+2322,TS Pro Essentials,.,301,Importing and Typing Non-Code Files in TypeScript,58.25,0.01618056,P19,S2,App pool
+2323,TS Pro Essentials,.,302,Use Wildcards in TypeScript Module Declarations,148.12,0.04114444,P19,S2,App pool
+2324,TS Pro Essentials,.,303,TSConfig Options and Declaration Files,58.20,0.01616667,P19,S2,App pool
+2325,TS Pro Essentials,.,304,Understanding skipLibCheck in TypeScript,243.54,0.06765000,P19,S2,App pool
+2326,TS Pro Essentials,.,305,Should You Use Declaration Files to Store Your Types_,149.10,0.04141667,P19,S2,App pool
+2327,TS Pro Essentials,.,306,Recommended Base Configuration,205.10,0.05697222,P19,S2,App pool
+2328,TS Pro Essentials,.,307,Understanding Isolated Modules in TypeScript,206.75,0.05743056,P19,S2,App pool
+2329,TS Pro Essentials,.,308,Index Access Settings,50.58,0.01405000,P19,S2,App pool
+2330,TS Pro Essentials,.,309,Making Code Safer with No Unchecked Indexed Access,89.87,0.02496389,P19,S2,App pool
+2331,TS Pro Essentials,.,310,Using TypeScript as a Linter,70.97,0.01971389,P19,S2,App pool
+2332,TS Pro Essentials,.,311,The noEmit Option in tsconfig.json,125.37,0.03482500,P19,S2,App pool
+2333,TS Pro Essentials,.,312,Module NodeNext with Extensions,261.37,0.07260278,P19,S2,App pool
+2334,TS Pro Essentials,.,313,The moduleResolution Option in tsconfig.json,307.45,0.08540278,P19,S2,App pool
+2335,TS Pro Essentials,.,314,Enforcing Import Syntax,66.02,0.01833889,P19,S2,App pool
+2336,TS Pro Essentials,.,315,The Verbatim Module Syntax in TSConfig,201.60,0.05600000,P19,S2,App pool
+2337,TS Pro Essentials,.,316,Verbatim Module Syntax Enforces Import Type,171.22,0.04756111,P19,S2,App pool
+2338,TS Pro Essentials,.,317,Understanding lib and target in TypeScript Configuration,225.58,0.06266111,P19,S2,App pool
+2339,TS Pro Essentials,.,318,Bundle Your Code for Library Use,79.95,0.02220833,P19,S2,App pool
+2340,TS Pro Essentials,.,319,Emitting TypeScript Declaration Files,64.98,0.01805000,P19,S2,App pool
+2341,TS Pro Essentials,.,320,Navigate to Source Files Instead of Declaration Files,63.20,0.01755556,P19,S2,App pool
+2342,TS Pro Essentials,.,321,Utilizing Declaration Maps in TypeScript,88.70,0.02463889,P19,S2,App pool
+2343,TS Pro Essentials,.,322,Configure JSX Support in TypeScript,36.42,0.01011667,P19,S2,App pool
+2344,TS Pro Essentials,.,323,Update tsconfig.json to Support JSX,150.77,0.04188056,P19,S2,App pool
+2345,TS Pro Essentials,.,324,Multiple TypeScript Configurations,38.07,0.01057500,P19,S2,App pool
+2346,TS Pro Essentials,.,325,Managing Multiple tsconfig Files,78.50,0.02180556,P19,S2,App pool
+2347,TS Pro Essentials,.,326,Globals are Tied to a Single Configuration,50.12,0.01392222,P19,S2,App pool
+2348,TS Pro Essentials,.,327,Share Configuration Across Multiple tsconfig Files,35.95,0.00998611,P19,S2,App pool
+2349,TS Pro Essentials,.,328,Extending a Base TypeScript Configuration,104.15,0.02893056,P19,S2,App pool
+2350,TS Pro Essentials,.,329,TypeScript Project References,157.57,0.04376944,P19,S2,App pool
+2351,TS Pro Essentials,.,330,Organizing TypeScript Configurations with Project References,359.18,0.09977222,P20,S2,App pool
+2352,TS Pro Essentials,.,331,Designing Your Types,73.58,0.02043889,P20,S2,App pool
+2353,TS Pro Essentials,.,332,Introduction to Generic Types,94.25,0.02618056,P20,S2,App pool
+2354,TS Pro Essentials,.,333,Implement a Generic Type,238.13,0.06614722,P20,S2,App pool
+2355,TS Pro Essentials,.,334,Generics with Multiple Type Parameters,50.82,0.01411667,P20,S2,App pool
+2356,TS Pro Essentials,.,335,Add Multiple Type Arguments to a Generic Type,111.88,0.03107778,P20,S2,App pool
+2357,TS Pro Essentials,.,336,Handle Errors with a Generic Result Type,116.45,0.03234722,P20,S2,App pool
+2358,TS Pro Essentials,.,337,Default Type Parameters in Generics,69.12,0.01920000,P20,S2,App pool
+2359,TS Pro Essentials,.,338,Specify a Default Type Parameter,101.47,0.02818611,P20,S2,App pool
+2360,TS Pro Essentials,.,339,Add Constraints to a Type Parameter,70.29,0.01952500,P20,S2,App pool
+2361,TS Pro Essentials,.,340,Constraining Type Parameters,165.82,0.04606111,P20,S2,App pool
+2362,TS Pro Essentials,.,341,Build a Stricter Omit Type,65.37,0.01815833,P20,S2,App pool
+2363,TS Pro Essentials,.,342,Constrain Keys in a StrictOmit Type Helper,97.43,0.02706389,P20,S2,App pool
+2364,TS Pro Essentials,.,343,Template Literal Types in TypeScript,62.35,0.01731944,P20,S2,App pool
+2365,TS Pro Essentials,.,344,Constrain Strings to Match a Pattern with Template Literal Types,129.15,0.03587500,P20,S2,App pool
+2366,TS Pro Essentials,.,345,Represent All Possible Type Combinations with Template Literals,37.95,0.01054167,P20,S2,App pool
+2367,TS Pro Essentials,.,346,Passing Unions to Template Literal Types,118.40,0.03288889,P20,S2,App pool
+2368,TS Pro Essentials,.,347,Derive Types with Mapped Types,63.60,0.01766667,P20,S2,App pool
+2369,TS Pro Essentials,.,348,Use a Mapped Type to Create a New Object Shape,200.90,0.05580556,P20,S2,App pool
+2370,TS Pro Essentials,.,349,Remapping Keys in TypeScript Map Types,73.00,0.02027778,P20,S2,App pool
+2371,TS Pro Essentials,.,350,Combine the as Keyword with Template Literal Types,147.23,0.04089722,P20,S2,App pool
+2372,TS Pro Essentials,.,351,Introduction to the Utilities Folder,114.52,0.03181111,P20,S2,App pool
+2373,TS Pro Essentials,.,352,Generic Functions Without Inference,66.40,0.01844444,P20,S2,App pool
+2374,TS Pro Essentials,.,353,Make a Function Generic,113.05,0.03140278,P20,S2,App pool
+2375,TS Pro Essentials,.,354,Default Parameter Types for Generic Functions,50.10,0.01391667,P20,S2,App pool
+2376,TS Pro Essentials,.,355,Setting a Default Parameter Type for Generic Functions,39.53,0.01098056,P20,S2,App pool
+2377,TS Pro Essentials,.,356,Inference in Generic Functions,68.80,0.01911111,P20,S2,App pool
+2378,TS Pro Essentials,.,357,Enable Generic Functions to Better Infer Types,218.58,0.06071667,P20,S2,App pool
+2379,TS Pro Essentials,.,358,Type Parameter Constraints with Generic Functions,81.58,0.02266111,P20,S2,App pool
+2380,TS Pro Essentials,.,359,Add Constraints to Generic Functions with the extends Keyword,164.85,0.04579167,P20,S2,App pool
+2381,TS Pro Essentials,.,360,Combining Generic Types with Generic Functions,75.87,0.02107500,P20,S2,App pool
+2382,TS Pro Essentials,.,361,Refactoring for Generic Types and Functions,134.77,0.03743611,P20,S2,App pool
+2383,TS Pro Essentials,.,362,Multiple Type Arguments in Generic Functions,67.80,0.01883333,P20,S2,App pool
+2384,TS Pro Essentials,.,363,Type Inference in Function Parameters,255.70,0.07102778,P20,S2,App pool
+2385,TS Pro Essentials,.,364,Using Type Predicates to Create Reusable Type Guards,85.25,0.02368056,P20,S2,App pool
+2386,TS Pro Essentials,.,365,Annotate a Return Type with a Type Predicate,202.30,0.05619444,P20,S2,App pool
+2387,TS Pro Essentials,.,366,Understanding Assertion Functions in TypeScript,94.08,0.02613333,P20,S2,App pool
+2388,TS Pro Essentials,.,367,Asserting Types with Type Predicates,128.27,0.03563056,P20,S2,App pool
+2389,TS Pro Essentials,.,368,Adapt a Function to Handle Different Types of Arguments,81.18,0.02255000,P20,S2,App pool
+2390,TS Pro Essentials,.,369,Implement Function Overloads,268.42,0.07456111,P20,S2,App pool
+2413,NeetCode Advanced,1. Arrays,0,Kadanes Algo,1301.97,0.36165833,P28,S4,Depth
+2414,NeetCode Advanced,1. Arrays,1,Sliding Window Fixed,506.28,0.14063333,P16,S4,App pool
+2415,NeetCode Advanced,1. Arrays,2,Sliding Window Variable,963.11,0.26753056,P16,S4,App pool
+2416,NeetCode Advanced,1. Arrays,3,Two Pointers,613.57,0.17043611,P15,S4,App pool
+2417,NeetCode Advanced,1. Arrays,4,Prefix Sums,753.51,0.20930833,P28,S4,App pool
+2418,NeetCode Advanced,2. Linked Lists,1,Fast and Slow Pointers,1465.00,0.40694444,P18,S4,Depth
+2419,NeetCode Advanced,3. Tries,1,Trie,968.53,0.26903611,P22,S4,Depth
+2420,NeetCode Advanced,3. Tries,2,Union Find,1221.91,0.33941944,P30,S4,Depth
+2421,NeetCode Advanced,3. Tries,3,Segment Tree,1634.18,0.45393889,P30,S4,Depth
+2422,NeetCode Advanced,3. Tries,4,Iterative DFS,1444.84,0.40134444,P30,S4,Depth
+2423,NeetCode Advanced,4. Heaps,1,Heaps,1344.34,0.37342778,P21,S4,Depth
+2424,NeetCode Advanced,5. Backtracking,1,Subsets,1334.74,0.37076111,P26,S4,App pool
+2425,NeetCode Advanced,5. Backtracking,2,Combinations,1021.08,0.28363333,P22,S4,Depth
+2426,NeetCode Advanced,5. Backtracking,3,Permutation,1052.97,0.29249167,P26,S4,Depth
+2427,NeetCode Advanced,6. Graphs,1,Dijkstra,1364.91,0.37914167,P30,S4,Depth
+2428,NeetCode Advanced,6. Graphs,2,Prim_s,1432.38,0.39788333,P30,S4,Depth
+2429,NeetCode Advanced,6. Graphs,3,Kruskal_s,679.85,0.18884722,P30,S4,Depth
+2430,NeetCode Advanced,6. Graphs,4,Topological Sort,1804.35,0.50120833,P25,S4,Depth
+2431,NeetCode Advanced,7. Dynamic Programming,1,0-1 Knapsack,1694.34,0.47065000,P31,S4,Depth
+2432,NeetCode Advanced,7. Dynamic Programming,2,Unbounded Knapsack,1797.48,0.49930000,P26,S4,Depth
+2433,NeetCode Advanced,7. Dynamic Programming,3,LCS,1944.32,0.54008889,P27,S4,Depth
+2434,NeetCode Advanced,7. Dynamic Programming,4,Palindromes,1015.81,0.28216944,P26,S4,Depth
+2435,NeetCode Beginners,01 ABOUT,1,About,49.15,0.01365278,P13,S2,App pool
+2436,NeetCode Beginners,02 ARRAYS,2,RAM,350.04,0.09723333,P14,S2,App pool
+2437,NeetCode Beginners,02 ARRAYS,3,STATIC ARRAYS,875.35,0.24315278,P14,S2,App pool
+2438,NeetCode Beginners,02 ARRAYS,4,DYNAMIC ARRAYS,985.75,0.27381944,P14,S2,App pool
+2439,NeetCode Beginners,02 ARRAYS,5,STACKS,266.75,0.07409722,P15,S2,App pool
+2440,NeetCode Beginners,03 LINKED LISTS,6,SINGLY LINKED LISTS,709.18,0.19699444,P17,S2,App pool
+2441,NeetCode Beginners,03 LINKED LISTS,7,DOUBLY LINKED LISTS,570.63,0.15850833,P29,S2,App pool
+2442,NeetCode Beginners,03 LINKED LISTS,8,QUEUES,212.01,0.05889167,P29,S2,App pool
+2443,NeetCode Beginners,04 RECURSION,9,FACTORIAL,667.23,0.18534167,P29,S2,App pool
+2444,NeetCode Beginners,04 RECURSION,10,FIBONACCI,746.73,0.20742500,P29,S2,App pool
+2445,NeetCode Beginners,05 SORTING,11,INSERTION SORT,1166.43,0.32400833,P29,S2,App pool
+2446,NeetCode Beginners,05 SORTING,12,MERGE SORT,1308.73,0.36353611,P29,S2,App pool
+2447,NeetCode Beginners,05 SORTING,13,QUICK SORT,1003.82,0.27883889,P29,S2,App pool
+2448,NeetCode Beginners,05 SORTING,14,BUCKET SORT,814.13,0.22614722,P29,S2,App pool
+2449,NeetCode Beginners,06 BINARY SEARCH,15,SEARCH ARRAY,931.67,0.25879722,P17,S2,App pool
+2450,NeetCode Beginners,06 BINARY SEARCH,16,SEARCH RANGE,453.25,0.12590278,P17,S2,App pool
+2451,NeetCode Beginners,07 TREES,17,BINARY TREE,671.08,0.18641111,P19,S2,App pool
+2452,NeetCode Beginners,07 TREES,18,BINARY SEARCH TREES,874.82,0.24300556,P19,S2,App pool
+2453,NeetCode Beginners,07 TREES,19,BST INSERT AND Remove,1297.73,0.36048056,P20,S2,App pool
+2454,NeetCode Beginners,07 TREES,20,Depth-First Search,927.51,0.25764167,P19,S2,App pool
+2455,NeetCode Beginners,07 TREES,21,Breadth-First Search,683.43,0.18984167,P20,S2,App pool
+2456,NeetCode Beginners,07 TREES,22,BST Sets and Maps,349.91,0.09719722,P20,S2,App pool
+2457,NeetCode Beginners,08 BACKTRACKING,23,Tree Maze,838.25,0.23284722,P26,S2,App pool
+2458,NeetCode Beginners,09 HEAP PRIORITY  QUEUE,24,Heap Properties,846.14,0.23503889,P18,S2,App pool
+2459,NeetCode Beginners,09 HEAP PRIORITY  QUEUE,25,Push and Pop,1063.62,0.29545000,P18,S2,App pool
+2460,NeetCode Beginners,09 HEAP PRIORITY  QUEUE,26,Heapify,874.65,0.24295833,P18,S2,App pool
+2461,NeetCode Beginners,10 HASHING,27,Hash Usage,600.32,0.16675556,P13,S2,App pool
+2462,NeetCode Beginners,10 HASHING,28,Hash Implementation,1731.82,0.48106111,P13,S2,App pool
+2463,NeetCode Beginners,11 GRAPHS,29,Intro to graphs,1322.60,0.36738889,P24,S2,App pool
+2464,NeetCode Beginners,11 GRAPHS,30,Matrix DFS,1312.58,0.36460556,P24,S2,App pool
+2465,NeetCode Beginners,11 GRAPHS,31,Matrix BFS,823.55,0.22876389,P24,S2,App pool
+2466,NeetCode Beginners,11 GRAPHS,32,Adjacency List,1183.45,0.32873611,P24,S2,App pool
+2467,NeetCode Beginners,12 DYNAMIC PROGRAMMING,33,1-Dimension DP,1201.94,0.33387222,P25,S2,App pool
+2468,NeetCode Beginners,12 DYNAMIC PROGRAMMING,34,2-Dimension DP,1349.50,0.37486111,P27,S2,App pool
+2469,NeetCode Beginners,13 BIT MANIPULATION,35,Bit Operator,1042.82,0.28967222,P30,S2,App pool
+2470,NeetCode Design,.,0,Computer Architecture,849.22,0.23589444,P14,S2,App pool
+2471,NeetCode Design,.,1,Application Architecture,664.75,0.18465278,P14,S2,App pool
+2472,NeetCode Design,.,2,Design Requirements,1564.57,0.43460278,P14,S2,App pool
+2473,NeetCode Design,.,3,Networking Basics,932.07,0.25890833,P14,S2,App pool
+2474,NeetCode Design,.,4,TCP and UDP,577.83,0.16050833,P14,S2,App pool
+2475,NeetCode Design,.,5,DNS,606.68,0.16852222,P14,S2,App pool
+2476,NeetCode Design,.,6,HTTP,1350.12,0.37503333,P14,S2,App pool
+2477,NeetCode Design,.,7,WebSockets,537.09,0.14919167,P29,S2,App pool
+2478,NeetCode Design,.,8,API Paradigms,1766.70,0.49075000,P29,S2,App pool
+2479,NeetCode Design,.,9,API Design,1284.35,0.35676389,P29,S2,App pool
+2480,NeetCode Design,.,10,Caching,1259.56,0.34987778,P25,S2,App pool
+2481,NeetCode Design,.,11,CDNs,672.45,0.18679167,P29,S2,App pool
+2482,NeetCode Design,.,12,Proxies and Load Balancing,823.21,0.22866944,P29,S2,App pool
+2483,NeetCode Design,.,13,Consistent Hashing,889.37,0.24704722,P29,S2,App pool
+2484,NeetCode Design,.,14,SQL,1126.55,0.31293056,P21,S2,App pool
+2485,NeetCode Design,.,15,NoSQL,1054.42,0.29289444,P21,S2,App pool
+2486,NeetCode Design,.,16,Replication and Sharding,1011.75,0.28104167,P21,S2,App pool
+2487,NeetCode Design,.,17,CAP Theorem,716.16,0.19893333,P21,S2,App pool
+2488,NeetCode Design,.,18,Object Storage,353.90,0.09830556,P21,S2,App pool
+2489,NeetCode Design,.,19,Message Queues,496.00,0.13777778,P21,S2,App pool

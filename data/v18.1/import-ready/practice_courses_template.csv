@@ -1,0 +1,2 @@
+plan_slug,course_id,course_title,planned_weeks,coverage_kind,target_min,target_max,target_unit,coverage_note,reference_url
+learning-roadmap-v18-1-practice,learning-roadmap-v18-1-practice-course-algorithm-practice,v18.1 algorithm practice — 36 problems,"After P12, alongside delivery",count,36,36,problems,"Initial 24 and later 12 stay as sets. Reviews at +7, +14 and +30 days from the first independent solve. No precredit. Does not block product release.",

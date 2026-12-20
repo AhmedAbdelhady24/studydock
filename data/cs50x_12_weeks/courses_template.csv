@@ -1,0 +1,2 @@
+plan_slug,course_id,course_title,planned_weeks,coverage_kind,target_min,target_max,target_unit,coverage_note,reference_url
+cs50x-2026-foundation-12-week,cs50x-2026-foundation-12-week-course-cs50x,Harvard CS50x: Introduction to Computer Science (2026),1–12,percentage,100,100,%,"v18.1 locked Stage 1: full CS50x P1–P12 in order, including the course AI lecture. No parallel study until P12 passes. 10 problem sets plus the final project must meet the current Gradebook requirement. No AI help on problem sets. Weekly budget is 15–20 focused hours.",https://cs50.harvard.edu/x/2026/

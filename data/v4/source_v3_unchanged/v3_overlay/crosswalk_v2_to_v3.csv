@@ -1,0 +1,34 @@
+orig_core_week,orig_topic,v3_core_weeks,action
+1,JS reboot,C1-C4 (merged JS+TS block),Compress with W2 into ~1.5 weeks; strict TS from day one
+2,JS mechanics,C1-C4 (merged JS+TS block),Closures and async; keep all exercises
+3,Strict TypeScript,C1-C4 (merged JS+TS block),Total TypeScript exercises; Mike North videos become optional
+4,Practical TypeScript,C1-C4 (merged JS+TS block),Generics; skip duplicate videos
+5,TypeScript in app code,C1-C4 (merged JS+TS block),Block exit: typed domain library
+6,HTML/CSS fundamentals,C5,Merge with W7 into one CSS/Tailwind week
+7,CSS layouts,C5,Merged with W6
+8,React fundamentals,C6-C10,One test per component from here
+9,React state/forms/a11y,C6-C10,Unchanged content
+10,React effects/data,C6-C10,Unchanged content
+11,Testing React/TS,C6-C10,"Consolidation, not first exposure"
+12,Frontend MVP,C6-C10,Exit: >=15 meaningful tests
+13,Node runtime,C11-C14,Start Git/PR practice; unchanged content
+14,Express REST,C11-C14,Unchanged content
+15,Validation/API tests,C11-C14,Fix DSA text (AM-001)
+16,Auth,C11-C14,Unchanged; then buffer B2
+17,PostgreSQL,C15-C17,Run Postgres in Docker; ADR 1
+18,Concurrency/indexing,C15-C17,Unchanged content
+19,Drizzle + integration,C15-C17,Fix DSA text (AM-002)
+20,NestJS fundamentals,C18-C19,Nest module inside FeedbackHub; invite users
+21,Nest auth/persistence,C18-C19,Merged with W20/W22 into 2 weeks
+22,Nest testing/worker,C18-C19,Webhook/worker is the Nest module
+23,Next.js fundamentals,C20-C21,Public board for FeedbackHub
+24,Next.js mutations/security,C20-C21,ADR 2
+25,E2E/security/observability,C22,Add error tracking + threat model
+26,Docker/CI/deploy,C23-C24,Two weeks; backup/rollback drill; design doc 2
+27,Launch + discovery,C25-C27,>=5 invited users; design doc 3
+28,Measure + prioritise,C25-C27,Unchanged content
+29,Iterate + case study,C25-C27,Unknowns stated
+30,OOP/SOLID/LLD,C28-C31,Timed mock 1
+31,System design,C28-C31,3 designs now exist; STAR drafts by here
+32,Practical interviews,C28-C31,Timed mock 2
+33,Full loop + portfolio,C28-C31,Timed mock 3

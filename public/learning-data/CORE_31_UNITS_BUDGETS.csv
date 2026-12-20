@@ -1,0 +1,32 @@
+core_unit,phase,focus,legacy_core_weeks,target_total_hours,measured_video_hours_approx,remaining_hours_for_all_other_work_UNVERIFIED,independent_coding_priority,exit_gate,verification
+C01,JavaScript + TypeScript,JS fundamentals + first strict TS annotations,1,16,1.53,14.47,yes,Independent no-AI implementation and tests; unresolved tasks carry forward,VIDEO PARTIAL; CODING UNMEASURED
+C02,JavaScript + TypeScript,"Closures, async, event loop + TS fundamentals",2,16,1.64,14.36,yes,Independent no-AI implementation and tests; unresolved tasks carry forward,VIDEO PARTIAL; CODING UNMEASURED
+C03,JavaScript + TypeScript,Strict TS: narrowing and domain models,3,16,0.68,15.32,yes,Independent no-AI implementation and tests; unresolved tasks carry forward,VIDEO PARTIAL; CODING UNMEASURED
+C04,JavaScript + TypeScript,TypeScript generics and tested domain library,"4,5",16,1.05,14.95,yes,Independent no-AI implementation and tests; unresolved tasks carry forward,VIDEO PARTIAL; CODING UNMEASURED
+C05,CSS + React + testing,"Semantic HTML, accessible CSS, layout and responsive design","6,7",16,1.07,14.93,yes,Independent no-AI implementation and tests; unresolved tasks carry forward,VIDEO PARTIAL; CODING UNMEASURED
+C06,CSS + React + testing,React fundamentals and components,8,16,0.7,15.3,yes,Independent no-AI implementation and tests; unresolved tasks carry forward,VIDEO PARTIAL; CODING UNMEASURED
+C07,CSS + React + testing,"React state, events and forms",9,16,0.66,15.34,yes,Independent no-AI implementation and tests; unresolved tasks carry forward,VIDEO PARTIAL; CODING UNMEASURED
+C08,CSS + React + testing,"Async React, data fetching and error states",10,16,0.68,15.32,yes,Independent no-AI implementation and tests; unresolved tasks carry forward,VIDEO PARTIAL; CODING UNMEASURED
+C09,CSS + React + testing,"React testing, accessibility and integration",11,16,1.25,14.75,yes,Independent no-AI implementation and tests; unresolved tasks carry forward,VIDEO PARTIAL; CODING UNMEASURED
+C10,CSS + React + testing,Frontend consolidation and independent feature,12,16,1.3,14.7,yes,Independent no-AI implementation and tests; unresolved tasks carry forward,VIDEO PARTIAL; CODING UNMEASURED
+C11,"Node, Express, API, auth",Node runtime and basic Express,13,16,1.31,14.69,yes,Independent no-AI implementation and tests; unresolved tasks carry forward,VIDEO PARTIAL; CODING UNMEASURED
+C12,"Node, Express, API, auth","API design, validation and integration",14,16,1.51,14.49,yes,Independent no-AI implementation and tests; unresolved tasks carry forward,VIDEO PARTIAL; CODING UNMEASURED
+C13,"Node, Express, API, auth",AuthN/authZ and safe request handling,15,16,1.44,14.56,yes,Independent no-AI implementation and tests; unresolved tasks carry forward,VIDEO PARTIAL; CODING UNMEASURED
+C14,"Node, Express, API, auth",Backend reliability and ownership testing,16,16,1.33,14.67,yes,Independent no-AI implementation and tests; unresolved tasks carry forward,VIDEO PARTIAL; CODING UNMEASURED
+C15,PostgreSQL + Drizzle,"PostgreSQL foundations, constraints and Docker",17,16,1.45,14.55,yes,Independent no-AI implementation and tests; unresolved tasks carry forward,VIDEO PARTIAL; CODING UNMEASURED
+C16,PostgreSQL + Drizzle,"Postgres joins, indexes, query plans and transactions",18,16,1.03,14.97,yes,Independent no-AI implementation and tests; unresolved tasks carry forward,VIDEO PARTIAL; CODING UNMEASURED
+C17,PostgreSQL + Drizzle,"Drizzle, integration, migrations and ADR",19,16,1.9,14.1,yes,Independent no-AI implementation and tests; unresolved tasks carry forward,VIDEO PARTIAL; CODING UNMEASURED
+C18,NestJS architecture lab,"NestJS modules, DI and guards (limited lab)",20,16,2.04,13.96,yes,Independent no-AI implementation and tests; unresolved tasks carry forward,VIDEO PARTIAL; CODING UNMEASURED
+C19,NestJS architecture lab,NestJS webhook/notification architecture lab,"21,22",16,6.11,9.89,yes,Independent no-AI implementation and tests; unresolved tasks carry forward,VIDEO PARTIAL; CODING UNMEASURED
+C20,Next.js public board lab,Next.js App Router and public board lab,23,16,1.17,14.83,yes,Independent no-AI implementation and tests; unresolved tasks carry forward,VIDEO PARTIAL; CODING UNMEASURED
+C21,Next.js public board lab,Next.js server/client boundary and validation lab,24,16,1.89,14.11,yes,Independent no-AI implementation and tests; unresolved tasks carry forward,VIDEO PARTIAL; CODING UNMEASURED
+C22,"E2E, security, observability","Playwright, security and observability",25,16,1.29,14.71,yes,Independent no-AI implementation and tests; unresolved tasks carry forward,VIDEO PARTIAL; CODING UNMEASURED
+C23,"Docker, CI/CD, deployment",Docker/Compose and reproducible setup,26,16,0.67,15.33,yes,Independent no-AI implementation and tests; unresolved tasks carry forward,VIDEO PARTIAL; CODING UNMEASURED
+C24,"Docker, CI/CD, deployment","CI, deployment, backups and rollback",26,16,0.55,15.45,yes,Independent no-AI implementation and tests; unresolved tasks carry forward,VIDEO PARTIAL; CODING UNMEASURED
+C25,Product discovery and launch,Launch preparation and recruitment,27,16,0.39,15.61,yes,Independent no-AI implementation and tests; unresolved tasks carry forward,VIDEO PARTIAL; CODING UNMEASURED
+C26,Product discovery and launch,"User feedback, analytics and measurement",28,16,0.35,15.65,yes,Independent no-AI implementation and tests; unresolved tasks carry forward,VIDEO PARTIAL; CODING UNMEASURED
+C27,Product discovery and launch,Iteration and portfolio case study,29,16,0.89,15.11,yes,Independent no-AI implementation and tests; unresolved tasks carry forward,VIDEO PARTIAL; CODING UNMEASURED
+C28,Interviews and architecture,Timed frontend practice and design patterns,30,16,0.56,15.44,yes,Independent no-AI implementation and tests; unresolved tasks carry forward,VIDEO PARTIAL; CODING UNMEASURED
+C29,Interviews and architecture,API interview practice and system design,31,16,2.17,13.83,yes,Independent no-AI implementation and tests; unresolved tasks carry forward,VIDEO PARTIAL; CODING UNMEASURED
+C30,Interviews and architecture,"Unfamiliar code debugging, behavioural interviews",32,16,0.78,15.22,yes,Independent no-AI implementation and tests; unresolved tasks carry forward,VIDEO PARTIAL; CODING UNMEASURED
+C31,Interviews and architecture,Mock interviews and final competency gates,33,16,1.31,14.69,yes,Independent no-AI implementation and tests; unresolved tasks carry forward,VIDEO PARTIAL; CODING UNMEASURED
